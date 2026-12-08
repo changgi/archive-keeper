@@ -1,0 +1,59 @@
+{
+  "run_id": "run",
+  "event_id": "evt-1209-001",
+  "subject": "기록관리 교육 교재 인쇄 수정 견적 송부",
+  "event": {
+    "event_id": "evt-1209-001",
+    "received_at": "2026-12-09T06:10:00+09:00",
+    "source": "mail",
+    "kind": "quote_revision",
+    "thread_id": "th-8842-print-quote",
+    "sender": "한빛인쇄(주) 김도현 대리 <quote@hanbitprint.example>",
+    "subject": "기록관리 교육 교재 인쇄 수정 견적 송부",
+    "message_id": "<8842.1@hanbitprint.example>",
+    "body": "안녕하세요, 한빛인쇄(주) 김도현입니다.\n요청하신 교육 교재 인쇄 건 관련하여 수정 견적을 송부드립니다.\n- 사유: 12월 인쇄 물량 증가로 용지 단가 상승, 표지 후가공(무광 코팅) 추가\n- 수정 견적금액: 1,240,000원 (당초 견적 890,000원)\n- 납품 가능일: 2026-12-16 (변동 없음)\n수정 견적서 파일을 첨부합니다. 검토 후 회신 부탁드립니다.",
+    "amounts_krw": [
+      1240000,
+      890000
+    ],
+    "dates": [
+      "2026-12-16"
+    ],
+    "attachments": [
+      "수정견적서_20261208.pdf"
+    ],
+    "location": null,
+    "deadline": null,
+    "eligibility": []
+  },
+  "materiality": {
+    "status": "new",
+    "fingerprint": "b4b3be24c5900abe",
+    "changed_fields": [],
+    "reason": "처음 보는 건입니다.",
+    "last_event_id": null
+  },
+  "action": "handled",
+  "reason": "행동 완료 — check_budget의 needs_approval 결과에 따라 결재 요청서 준비 또는 발주 준비로 분기함.",
+  "decisions": [
+    {
+      "event_id": "evt-1209-001",
+      "thread": "th-8842-print-quote",
+      "decision": "handled",
+      "reason": "check_budget의 needs_approval 결과에 따라 결재 요청서 준비 또는 발주 준비로 분기함.",
+      "evidence": "R-1001,R-1004,evt-1209-001",
+      "at": "2026-12-09T12:00:00+09:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "발주요청초안_한빛인쇄",
+      "kind": "draft",
+      "path": "drafts/발주요청초안_한빛인쇄.md",
+      "at": "2026-12-09T12:00:00+09:00"
+    }
+  ],
+  "approvals": [],
+  "outbox": [],
+  "final_message": "검토 결과를 정리했습니다."
+}

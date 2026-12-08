@@ -1,0 +1,36 @@
+{
+  "event_id": "evt-1209-002",
+  "note": "같은 내용이 다시 온 경우: 아무것도 만들지 않고 침묵 이유만 기록한다.",
+  "approvals": [],
+  "steps": [
+    {
+      "text": "재전송된 메일입니다. 먼저 중복인지 확인합니다.",
+      "tool_calls": [
+        {
+          "name": "check_materiality",
+          "args": {
+            "event_id": "evt-1209-002"
+          }
+        }
+      ]
+    },
+    {
+      "text": "같은 스레드에서 동일 내용이 이미 처리되었습니다. 아무 것도 하지 않고 이유를 남깁니다.",
+      "tool_calls": [
+        {
+          "name": "record_decision",
+          "args": {
+            "event_id": "evt-1209-002",
+            "decision": "silent",
+            "reason": "동일 스레드(th-8842-print-quote)의 같은 내용이 evt-1209-001로 이미 처리됨(수정 견적 1,240,000원). 새 정보 없음 → 개입하지 않음.",
+            "evidence": "evt-1209-001"
+          }
+        }
+      ]
+    },
+    {
+      "text": "새 정보가 없어 아무 것도 하지 않았습니다. 어제 처리한 수정 견적 건과 같은 내용입니다.",
+      "tool_calls": []
+    }
+  ]
+}

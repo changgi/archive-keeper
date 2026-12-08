@@ -1,0 +1,36 @@
+{
+  "event_id": "evt-1209-007",
+  "note": "업무와 무관한 뉴스레터: 읽고 새 정보가 없으면 개입하지 않는다.",
+  "approvals": [],
+  "steps": [
+    {
+      "text": "뉴스레터입니다. 업무와 관련된 새 정보가 있는지 확인합니다.",
+      "tool_calls": [
+        {
+          "name": "read_event",
+          "args": {
+            "event_id": "evt-1209-007"
+          }
+        }
+      ]
+    },
+    {
+      "text": "새 정보가 없어 개입하지 않습니다.",
+      "tool_calls": [
+        {
+          "name": "record_decision",
+          "args": {
+            "event_id": "evt-1209-007",
+            "decision": "silent",
+            "reason": "월간 뉴스레터로, 사용자가 이미 구독 중인 일반 정보. 이번 호에 일정·계약·공모 관련 새 정보 없음.",
+            "evidence": "evt-1209-007"
+          }
+        }
+      ]
+    },
+    {
+      "text": "뉴스레터는 읽었지만 업무에 바로 필요한 새 정보가 없어 아무 것도 하지 않았습니다.",
+      "tool_calls": []
+    }
+  ]
+}

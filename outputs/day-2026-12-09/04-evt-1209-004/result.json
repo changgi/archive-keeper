@@ -1,0 +1,87 @@
+{
+  "run_id": "04-evt-1209-004",
+  "event_id": "evt-1209-004",
+  "subject": "오늘의 공모·교육 알림 4건",
+  "event": {
+    "event_id": "evt-1209-004",
+    "received_at": "2026-12-09T08:00:00+09:00",
+    "source": "digest",
+    "kind": "opportunity_digest",
+    "thread_id": "th-7001-contest-digest",
+    "sender": "공모 알림 서비스",
+    "subject": "오늘의 공모·교육 알림 4건",
+    "message_id": "digest-1209",
+    "body": "관심 분야(기록관리 교육·공공데이터·고문서) 공모 알림입니다.\n1) 2027 전국 대학생 공공기록 활용 아이디어 공모전 — 마감 2026-12-15 18:00\n2) 2026 기록관리 교육 콘텐츠 공모전(교육영상) — 마감 2026-12-18 18:00\n3) AI 기반 기록물 정리 아이디어 공모(기업 부문) — 마감 2026-12-14 18:00\n4) 2027 공공데이터 활용 경진대회 — 마감 2026-12-30 18:00",
+    "amounts_krw": [],
+    "dates": [],
+    "items": [
+      {
+        "title": "2027 전국 대학생 공공기록 활용 아이디어 공모전",
+        "deadline": "2026-12-15",
+        "eligibility": [
+          "대학생",
+          "대학원생"
+        ],
+        "record_id": "R-1007"
+      },
+      {
+        "title": "2026 기록관리 교육 콘텐츠 공모전(교육영상)",
+        "deadline": "2026-12-18",
+        "eligibility": [
+          "공공기관 재직자",
+          "기록물관리 전문요원"
+        ],
+        "record_id": "R-1008"
+      },
+      {
+        "title": "AI 기반 기록물 정리 아이디어 공모(기업 부문)",
+        "deadline": "2026-12-14",
+        "eligibility": [
+          "기업",
+          "법인"
+        ],
+        "record_id": "R-1009"
+      },
+      {
+        "title": "2027 공공데이터 활용 경진대회",
+        "deadline": "2026-12-30",
+        "eligibility": [],
+        "record_id": null
+      }
+    ],
+    "attachments": [],
+    "location": null,
+    "deadline": null,
+    "eligibility": []
+  },
+  "materiality": {
+    "status": "new",
+    "fingerprint": "607cc53ab48db0a5",
+    "changed_fields": [],
+    "reason": "처음 보는 건입니다.",
+    "last_event_id": null
+  },
+  "action": "handled",
+  "reason": "행동 완료 — 4건 중 R-1008만 자격(공공기관 재직자·전문요원) 충족 + 마감 9일 남아 리드타임(7일) 안. R-1007 대학생 한정, R-1009 기업·법인 한정으로 자격 미달, 공공데이터 경진대회는 마감 21일 남아 아직 리드타임 밖.",
+  "decisions": [
+    {
+      "event_id": "evt-1209-004",
+      "thread": "th-7001-contest-digest",
+      "decision": "handled",
+      "reason": "4건 중 R-1008만 자격(공공기관 재직자·전문요원) 충족 + 마감 9일 남아 리드타임(7일) 안. R-1007 대학생 한정, R-1009 기업·법인 한정으로 자격 미달, 공공데이터 경진대회는 마감 21일 남아 아직 리드타임 밖.",
+      "evidence": "R-1007,R-1008,R-1009",
+      "at": "2026-12-09T12:00:00+09:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "제출체크리스트_교육콘텐츠공모전",
+      "kind": "artifact",
+      "path": "artifacts/제출체크리스트_교육콘텐츠공모전.md",
+      "at": "2026-12-09T12:00:00+09:00"
+    }
+  ],
+  "approvals": [],
+  "outbox": [],
+  "final_message": "교육 콘텐츠 공모만 해당되어 체크리스트를 만들었습니다. 대학생·기업 부문은 자격이 맞지 않아 추천하지 않았고, 공공데이터 경진대회는 마감이 남아 다음 주에 다시 보겠습니다."
+}

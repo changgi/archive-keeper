@@ -1,0 +1,52 @@
+{
+  "run_id": "07-evt-1209-007",
+  "event_id": "evt-1209-007",
+  "subject": "월간 기록문화 12월호 — 고문서 보존 사례 특집",
+  "event": {
+    "event_id": "evt-1209-007",
+    "received_at": "2026-12-09T11:30:00+09:00",
+    "source": "mail",
+    "kind": "newsletter",
+    "thread_id": "th-9100-newsletter",
+    "sender": "기록문화 연구소 <news@records-culture.example>",
+    "subject": "월간 기록문화 12월호 — 고문서 보존 사례 특집",
+    "message_id": "<9100.12@records-culture.example>",
+    "body": "월간 기록문화 12월호가 발간되었습니다. 이번 호는 고문서 보존 처리 사례와 습도 관리 지침을 다룹니다. 구독 해지: 링크.",
+    "amounts_krw": [],
+    "dates": [],
+    "attachments": [],
+    "location": null,
+    "deadline": null,
+    "eligibility": []
+  },
+  "materiality": {
+    "status": "new",
+    "fingerprint": "3f48f58543f9458d",
+    "changed_fields": [],
+    "reason": "처음 보는 건입니다.",
+    "last_event_id": null
+  },
+  "action": "silent",
+  "reason": "침묵(개입하지 않음) — 월간 뉴스레터로, 사용자가 이미 구독 중인 일반 정보. 이번 호에 일정·계약·공모 관련 새 정보 없음.",
+  "decisions": [
+    {
+      "event_id": "evt-1209-007",
+      "thread": "th-9100-newsletter",
+      "decision": "silent",
+      "reason": "월간 뉴스레터로, 사용자가 이미 구독 중인 일반 정보. 이번 호에 일정·계약·공모 관련 새 정보 없음.",
+      "evidence": "evt-1209-007",
+      "at": "2026-12-09T12:00:00+09:00"
+    }
+  ],
+  "artifacts": [],
+  "approvals": [],
+  "outbox": [
+    {
+      "to": "edu@hanbitedu.example",
+      "subject": "[회신] 교육자료 사용 협조 요청 건",
+      "path": "outbox/075819_edu_hanbitedu_example.eml",
+      "at": "2026-12-09T12:00:00+09:00"
+    }
+  ],
+  "final_message": "뉴스레터는 읽었지만 업무에 바로 필요한 새 정보가 없어 아무 것도 하지 않았습니다."
+}

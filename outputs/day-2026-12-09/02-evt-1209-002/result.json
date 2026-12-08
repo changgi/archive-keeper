@@ -1,0 +1,52 @@
+{
+  "run_id": "02-evt-1209-002",
+  "event_id": "evt-1209-002",
+  "subject": "[재] 기록관리 교육 교재 인쇄 수정 견적 송부",
+  "event": {
+    "event_id": "evt-1209-002",
+    "received_at": "2026-12-09T06:40:00+09:00",
+    "source": "mail",
+    "kind": "quote_revision",
+    "thread_id": "th-8842-print-quote",
+    "sender": "한빛인쇄(주) 김도현 대리 <quote@hanbitprint.example>",
+    "subject": "[재] 기록관리 교육 교재 인쇄 수정 견적 송부",
+    "message_id": "<8842.2@hanbitprint.example>",
+    "body": "안녕하세요, 한빛인쇄(주) 김도현입니다.\n요청하신 교육 교재 인쇄 건 관련하여 수정 견적을 송부드립니다.\n- 사유: 12월 인쇄 물량 증가로 용지 단가 상승, 표지 후가공(무광 코팅) 추가\n- 수정 견적금액: 1,240,000원 (당초 견적 890,000원)\n- 납품 가능일: 2026-12-16 (변동 없음)\n수정 견적서 파일을 첨부합니다. 검토 후 회신 부탁드립니다.\n(메일이 정상 수신되지 않았다는 연락을 받아 동일 내용을 다시 송부드립니다.)",
+    "amounts_krw": [
+      1240000,
+      890000
+    ],
+    "dates": [
+      "2026-12-16"
+    ],
+    "attachments": [
+      "수정견적서_20261208.pdf"
+    ],
+    "location": null,
+    "deadline": null,
+    "eligibility": []
+  },
+  "materiality": {
+    "status": "resolved",
+    "fingerprint": "b4b3be24c5900abe",
+    "changed_fields": [],
+    "reason": "2026-12-09T12:00:00+09:00에 처리 완료된 건과 내용이 같습니다.",
+    "last_event_id": null
+  },
+  "action": "silent",
+  "reason": "침묵(개입하지 않음) — 동일 스레드(th-8842-print-quote)의 같은 내용이 evt-1209-001로 이미 처리됨(수정 견적 1,240,000원). 새 정보 없음 → 개입하지 않음.",
+  "decisions": [
+    {
+      "event_id": "evt-1209-002",
+      "thread": "th-8842-print-quote",
+      "decision": "silent",
+      "reason": "동일 스레드(th-8842-print-quote)의 같은 내용이 evt-1209-001로 이미 처리됨(수정 견적 1,240,000원). 새 정보 없음 → 개입하지 않음.",
+      "evidence": "evt-1209-001",
+      "at": "2026-12-09T12:00:00+09:00"
+    }
+  ],
+  "artifacts": [],
+  "approvals": [],
+  "outbox": [],
+  "final_message": "새 정보가 없어 아무 것도 하지 않았습니다. 어제 처리한 수정 견적 건과 같은 내용입니다."
+}

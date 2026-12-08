@@ -1,0 +1,29 @@
+{
+  "threads": {
+    "th-8842-print-quote": {
+      "status": "handled",
+      "resolved_at": "2026-12-09T12:00:00+09:00"
+    }
+  },
+  "events": {},
+  "decisions": [
+    {
+      "event_id": "evt-1209-001",
+      "thread": "th-8842-print-quote",
+      "decision": "handled",
+      "reason": "check_budget의 needs_approval 결과에 따라 결재 요청서 준비 또는 발주 준비로 분기함.",
+      "evidence": "R-1001,R-1004,evt-1209-001",
+      "at": "2026-12-09T12:00:00+09:00"
+    }
+  ],
+  "approvals": [],
+  "outbox": [],
+  "artifacts": [
+    {
+      "name": "발주요청초안_한빛인쇄",
+      "kind": "draft",
+      "path": "drafts/발주요청초안_한빛인쇄.md",
+      "at": "2026-12-09T12:00:00+09:00"
+    }
+  ]
+}

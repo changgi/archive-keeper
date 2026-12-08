@@ -1,0 +1,37 @@
+{
+  "threads": {
+    "th-8842-print-quote": {
+      "status": "handled",
+      "resolved_at": "2026-12-09T12:00:00+09:00"
+    }
+  },
+  "events": {},
+  "decisions": [
+    {
+      "event_id": "evt-1209-001",
+      "thread": "th-8842-print-quote",
+      "decision": "handled",
+      "reason": "check_budget의 needs_approval 결과에 따라 결재 요청서 준비 또는 발주 준비로 분기함.",
+      "evidence": "R-1001,R-1004,evt-1209-001",
+      "at": "2026-12-09T12:00:00+09:00"
+    }
+  ],
+  "approvals": [
+    {
+      "type": "internal",
+      "title": "교육 교재 인쇄 계약금액 변경(890,000원 → 1,240,000원)",
+      "amount_krw": 1240000,
+      "status": "pending",
+      "at": "2026-12-09T12:00:00+09:00"
+    }
+  ],
+  "outbox": [],
+  "artifacts": [
+    {
+      "name": "결재요청_교육_교재_인쇄_계약금액_변경_890_000원_1_240_000원_.md",
+      "kind": "approval",
+      "path": "artifacts/결재요청_교육_교재_인쇄_계약금액_변경_890_000원_1_240_000원_.md",
+      "at": "2026-12-09T12:00:00+09:00"
+    }
+  ]
+}

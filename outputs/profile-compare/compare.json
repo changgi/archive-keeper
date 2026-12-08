@@ -1,0 +1,22 @@
+[
+  {
+    "profile": "A_한도100만",
+    "approval_limit_krw": 1000000,
+    "action": "handled",
+    "reason": "행동 완료 — check_budget의 needs_approval 결과에 따라 결재 요청서 준비 또는 발주 준비로 분기함.",
+    "artifacts": [
+      "artifacts/결재요청_교육_교재_인쇄_계약금액_변경_890_000원_1_240_000원_.md"
+    ],
+    "trace": "/workspace/deliverables/langchain-hackathon-20261209/archive-keeper/outputs/profile-compare/A_한도100만/run/trace.json"
+  },
+  {
+    "profile": "B_한도300만",
+    "approval_limit_krw": 3000000,
+    "action": "handled",
+    "reason": "행동 완료 — check_budget의 needs_approval 결과에 따라 결재 요청서 준비 또는 발주 준비로 분기함.",
+    "artifacts": [
+      "drafts/발주요청초안_한빛인쇄.md"
+    ],
+    "trace": "/workspace/deliverables/langchain-hackathon-20261209/archive-keeper/outputs/profile-compare/B_한도300만/run/trace.json"
+  }
+]
