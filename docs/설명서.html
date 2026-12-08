@@ -354,7 +354,7 @@
 <!-- ═══════════════════ 8. 실행 기록 5건 ═══════════════════ -->
 <section class="page">
   <div class="kicker">07 · 핵심 실행 기록</div>
-  <h2>행동 3건 · 침묵 2건 · 승인/거절 2건</h2>
+  <h2>행동 4건 · 침묵 2건 · 승인 거절 1건</h2>
   <div class="rule"></div>
   <p class="lead">요구된 "핵심 실행 기록 5건 이상(행동 사례 + 침묵·보류·승인 거절 사례)"에 대해 <b>7건</b>을 남겼습니다.
   각 항목의 <code>trace.json</code>·<code>trace.md</code>·<code>result.json</code>이 저장소에 포함되어 있습니다.</p>
@@ -399,7 +399,7 @@
   <div class="rule"></div>
 
   <h3>실행</h3>
-  <p class="mono" style="line-height:2">
+  <p class="mono" style="line-height:1.62;font-size:8.6pt">
     python -m venv .venv &amp;&amp; source .venv/bin/activate<br>
     pip install -r requirements.txt<br>
     export PYTHONPATH=src<br>
@@ -410,7 +410,7 @@
   <p class="small">API 키가 필요 없습니다. <code>--mode live --model anthropic:claude-sonnet-4-5</code>로 실행하면
   같은 도구·정책으로 실제 모델이 판단하고, <code>LANGSMITH_API_KEY</code>가 있으면 실행이 LangSmith에 그대로 올라갑니다.</p>
 
-  <h3>저장소 구성</h3>
+  <h3 style="margin-top:4mm">저장소 구성</h3>
   <table>
     <tr><th style="width:34%">경로</th><th>내용</th></tr>
     <tr><td class="mono">src/archive_keeper/agent.py</td><td>Deep Agents 조립 · 시스템 프롬프트 · 승인 관문</td></tr>
@@ -424,7 +424,7 @@
     <tr><td class="mono">tests/test_policy.py</td><td>판단 규칙 회귀 테스트 11개</td></tr>
   </table>
 
-  <h3>기존 자산과 새로 구현한 범위</h3>
+  <h3 style="margin-top:4mm">기존 자산과 새로 구현한 범위</h3>
   <div class="grid2">
     <div class="box"><p style="margin:0 0 2mm"><b>재사용한 자산</b></p>
       <ul class="small" style="margin:0">
@@ -442,9 +442,6 @@
       </ul></div>
   </div>
 
-  <h3>기술 스택</h3>
-  <p class="small">Python 3.12 · langchain 1.5 · langgraph 1.2 · deepagents 0.7 · langsmith 0.16 ·
-  langchain-anthropic/openai/google-genai · pytest 11 tests</p>
   <div class="foot"><span>기록지기 · 2026 LangChain Personal Agent Hackathon</span><span>9 / 10</span></div>
 </section>
 
