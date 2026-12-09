@@ -113,15 +113,28 @@ def materiality(
             "reason": "다른 경로로 들어온 동일 내용이 이미 처리되었습니다.",
             "last_event_id": thread.get("last_event_id") if thread else None,
         }
-    changes = diff_digest(thread.get("last_digest") if thread else None, digest)
-    if thread and thread.get("resolved_at") and not changes:
-        return {
-            "status": "resolved",
-            "fingerprint": fp,
-            "changed_fields": [],
-            "reason": f"{thread['resolved_at']}에 처리 완료된 건과 내용이 같습니다.",
-            "last_event_id": thread.get("last_event_id"),
-        }
+    last_digest = thread.get("last_digest") if thread else None
+    changes = diff_digest(last_digest, digest)
+    if thread and thread.get("resolved_at"):
+        if not last_digest:
+            # 처리 완료 표시만 있고 비교할 지문이 없으면 '같은 내용'이라고 단정할 수
+            # 없습니다. 여기서 resolved를 돌려주면 금액·날짜·장소가 바뀐 후속 메일이
+            # 조용히 묻히므로(이슈 #1), 새 건으로 보고 확인하게 합니다.
+            return {
+                "status": "new",
+                "fingerprint": fp,
+                "changed_fields": [],
+                "reason": "처리 완료로 표시된 스레드지만 남아 있는 내용 지문이 없어 비교할 수 없습니다. 새 건으로 보고 확인합니다.",
+                "last_event_id": thread.get("last_event_id"),
+            }
+        if not changes:
+            return {
+                "status": "resolved",
+                "fingerprint": fp,
+                "changed_fields": [],
+                "reason": f"{thread['resolved_at']}에 처리 완료된 건과 내용이 같습니다.",
+                "last_event_id": thread.get("last_event_id"),
+            }
     if changes:
         return {
             "status": "changed",

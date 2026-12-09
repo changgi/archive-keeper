@@ -40,6 +40,26 @@ def test_different_amount_changes_fingerprint(events):
     assert any(d["field"] == "amounts" for d in diff)
 
 
+def test_resolved_requires_a_digest_to_compare(events):
+    """이슈 #1: resolved_at만 있고 last_digest가 없으면 'resolved'로 단정하지 않는다."""
+    changed = dict(events["evt-1209-001"], amounts_krw=[1400000, 890000], body="수정 견적 1,400,000원")
+    thread = {"resolved_at": "2026-12-09T10:00:00+09:00", "last_event_id": "evt-1209-001"}
+    result = policy.materiality(changed, thread, [])
+    assert result["status"] == "new"
+    assert result["status"] != "resolved"
+
+
+def test_resolved_still_returned_when_digest_recorded_and_nothing_material_changed(events):
+    ev = events["evt-1209-003"]
+    thread = {
+        "resolved_at": "2026-12-09T10:00:00+09:00",
+        "last_digest": policy.event_digest(ev),
+        "last_fingerprint": "fingerprint-of-an-earlier-message",
+        "last_event_id": "evt-1209-003",
+    }
+    assert policy.materiality(ev, thread, [])["status"] == "resolved"
+
+
 def test_materiality_duplicate(events):
     ev = events["evt-1209-002"]
     digest = policy.event_digest(events["evt-1209-001"])
@@ -89,6 +109,50 @@ def test_archive_search_finds_contract():
     index = ArchiveIndex(ROOT / "data" / "records")
     hits = index.search("교재 인쇄 계약", top_k=3)
     assert hits and any(h["record_id"] == "R-1001" for h in hits)
+
+
+def test_handled_decision_keeps_digest_so_a_changed_follow_up_is_not_ignored(tmp_path):
+    """이슈 #1 재현: record_decision("handled") 뒤 같은 스레드에 금액이 바뀐 메일이 오면
+    'resolved'가 아니라 'changed'로 판단해야 합니다."""
+    from archive_keeper.profile import load_profile
+    from archive_keeper.settings import RunPaths
+    from archive_keeper.store import Ledger
+    from archive_keeper.tools import Toolbox
+
+    events = load_events(ROOT / "data" / "events")
+    run = RunPaths(run_id="regression", root=tmp_path / "run").ensure()
+    ledger = Ledger(tmp_path / "ledger.json")
+    toolbox = Toolbox(
+        run=run,
+        ledger=ledger,
+        profile=load_profile(ROOT / "data" / "profile.yaml"),
+        index=ArchiveIndex(ROOT / "data" / "records"),
+        events=events,
+        now=datetime(2026, 12, 9, 12, 0, tzinfo=KST),
+    )
+    tools = {t.name: t for t in toolbox.build()}
+    first = events["evt-1209-001"]
+
+    tools["record_decision"].invoke(
+        {
+            "event_id": "evt-1209-001",
+            "decision": "handled",
+            "reason": "수정 견적 1,240,000원은 한도를 넘어 결재 요청서를 준비했습니다.",
+            "evidence": "R-1001",
+        }
+    )
+    thread = ledger.thread(policy.thread_key(first))
+    assert thread["last_digest"] and thread["last_fingerprint"], "handled 결정은 스레드에 내용 지문을 남겨야 합니다."
+
+    # 같은 내용의 재전송은 중복
+    assert json.loads(tools["check_materiality"].invoke({"event_id": "evt-1209-002"}))["status"] == "duplicate"
+
+    # 같은 스레드에 금액이 바뀐 후속 안내: 묻히지 않고 'changed'로 올라온다.
+    follow_up = dict(first, event_id="evt-1209-008", message_id="<follow-up@example>", amounts_krw=[1490000, 890000], body="수정 견적 1,490,000원으로 다시 보내드립니다.")
+    events["evt-1209-008"] = follow_up
+    result = json.loads(tools["check_materiality"].invoke({"event_id": "evt-1209-008"}))
+    assert result["status"] == "changed"
+    assert any(c["field"] == "amounts" for c in result["changed_fields"])
 
 
 def test_run_outputs_exist():

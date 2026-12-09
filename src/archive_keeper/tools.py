@@ -237,6 +237,18 @@ class Toolbox:
             ev = events.get(event_id, {})
             key = policy.thread_key(ev) if ev else event_id
             ledger.add_decision(event_id=event_id, thread=key, decision=decision, reason=reason, evidence=evidence, at=now.isoformat())
+            # 이 결정이 참조한 내용을 스레드의 '마지막 상태'로 남깁니다. 지문이 남지 않으면
+            # 다음 이벤트에서 비교할 기준이 없어 금액·날짜·장소가 바뀌어도 같은 건으로
+            # 처리되므로, record_event로 digest·fingerprint를 함께 저장합니다(이슈 #1).
+            if ev:
+                digest = policy.event_digest(ev)
+                ledger.record_event(
+                    ev,
+                    fingerprint=policy.fingerprint(digest),
+                    digest=digest,
+                    status=decision,
+                    at=now.isoformat(),
+                )
             if decision in ("silent", "hold"):
                 ledger.touch_thread(key, status=decision, resolved_at=now.isoformat() if decision == "silent" else None)
             elif decision == "handled":
