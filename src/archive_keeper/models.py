@@ -86,5 +86,11 @@ def build_model(mode: str, model_name: str, scenario: dict[str, Any] | None = No
     if mode == "live":
         from langchain.chat_models import init_chat_model
 
-        return init_chat_model(model_name)
+        # 망분리·로컬 sLLM: OpenAI 호환 엔드포인트를 가리키면 같은 코드가 그대로 돈다.
+        #   ARCHIVE_KEEPER_BASE_URL=http://127.0.0.1:11434/v1  ARCHIVE_KEEPER_MODEL=openai:qwen2.5:14b
+        import os
+
+        base_url = os.environ.get("ARCHIVE_KEEPER_BASE_URL", "").strip()
+        kwargs = {"base_url": base_url} if base_url else {}
+        return init_chat_model(model_name, **kwargs)
     raise ValueError(f"알 수 없는 mode: {mode}")

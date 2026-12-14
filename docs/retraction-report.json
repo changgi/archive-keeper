@@ -1,0 +1,51 @@
+{
+  "engine": "retraction-register",
+  "version": "1.0.0",
+  "generated": "2026-12-15T04:40:31",
+  "target": "archive-keeper · 기록지기 (2026 LangChain Personal Agent Hackathon 출품작)",
+  "items": [
+    {
+      "id": "A-01",
+      "item": "처리 완료된 스레드의 후속 메일 — 내용이 바뀌어도 «침묵»으로 판정",
+      "previous": "확실(resolved — 처리 완료로 간주)",
+      "current": "수정",
+      "class": "오탐",
+      "reason": "record_decision 이 last_digest 를 저장하지 않아, 다음 메일에서 diff_digest(None, …) 가 빈 목록이 되고 금액·날짜·장소가 바뀌어도 resolved 로 떨어졌다. 견적 수정 후속 메일이 버려지는 결함이었다 — 지문이 없으면 new 로 보게 고쳤다.",
+      "evidence": "github.com/changgi/archive-keeper/issues/1 · commit 939ba0a (policy.py·tools.py) · 회귀 테스트 3건 추가",
+      "observed_at": "2026-12-09",
+      "reviewer": "Matt Abate (외부 제보·검증, LangChain) — 이슈 #1"
+    },
+    {
+      "id": "A-02",
+      "item": "README 「9. 테스트」 의 «11 passed»",
+      "previous": "확실(문서에 11건)",
+      "current": "수정",
+      "class": "근거부족",
+      "reason": "외부 제보 수정으로 테스트 3건을 더한 뒤 문서를 고치지 않았다. 실제 실행은 14 passed — 문서 숫자를 실행 결과로 바꿨다.",
+      "evidence": "tests/test_policy.py · PYTHONPATH=src pytest -q tests → 14 passed (2026-12-15)",
+      "observed_at": "2026-12-15",
+      "reviewer": "AI 점검(pytest 14 passed 실측) — 창기님 확인 대기"
+    },
+    {
+      "id": "A-03",
+      "item": "「수정 견적 25~40분 → 30초」 시간 절감",
+      "previous": "확실(README 1절 사용 전→후 표)",
+      "current": "보류",
+      "class": "표본오류",
+      "reason": "합성 시나리오에서 잰 값이 아니라 사람이 하던 일의 추정값이다. 실제 기관 데이터로 측정하기 전에는 «30초»를 실측처럼 쓰지 않고, 라벨에서 측정불가로 뺀다.",
+      "evidence": "README §1 사용 전→후 표 · §8 알려진 한계 1(예제 데이터 합성)",
+      "observed_at": "2026-12-15",
+      "reviewer": "송창기(출품자) — README 게시 문구로 공개"
+    }
+  ],
+  "counts": {
+    "total": 3,
+    "by_state": {
+      "수정": 2,
+      "보류": 1
+    }
+  },
+  "findings_checked": 0,
+  "problems": [],
+  "verdict": "PASS"
+}

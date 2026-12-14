@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "engine": "public-sector-evidence",
+  "version": "1.0.0",
+  "target": "README.md",
+  "policy": {
+    "engine": "public-sector-gate",
+    "version": "1.0.0",
+    "gates": [
+      "frame",
+      "bench",
+      "offline"
+    ]
+  },
+  "steps": [
+    {
+      "n": 1,
+      "name": "check",
+      "at": "2026-12-15T04:41:38",
+      "target_sha256": "36ecddc6f084e6ffc046ed8d36e744f139204ead59ffa4e872f7e59531ddc086",
+      "result": {
+        "file": "README.md",
+        "score": 100.0,
+        "grade": "A+",
+        "passed": 3,
+        "total": 3,
+        "gates": [
+          {
+            "gate": "frame",
+            "ok": true,
+            "keys": [],
+            "notes": []
+          },
+          {
+            "gate": "bench",
+            "ok": true,
+            "keys": [],
+            "notes": []
+          },
+          {
+            "gate": "offline",
+            "ok": true,
+            "keys": [],
+            "notes": []
+          }
+        ]
+      },
+      "prev": "",
+      "hash": "b635fedbb7948dcd21dd62fcfedd2159d7700862faa1d97548c730c3a1ec7a6a"
+    },
+    {
+      "n": 2,
+      "name": "fix",
+      "at": "2026-12-15T04:41:38",
+      "applied": false,
+      "plan": [],
+      "note": "수정 생략(--apply 없음)",
+      "backup": "",
+      "prev": "b635fedbb7948dcd21dd62fcfedd2159d7700862faa1d97548c730c3a1ec7a6a",
+      "hash": "fc570ab3235e3f59def641a25a4348f7fe43626e6a2cdcca3fb490bf7dbbf2ec"
+    },
+    {
+      "n": 3,
+      "name": "recheck",
+      "at": "2026-12-15T04:41:38",
+      "target_sha256": "36ecddc6f084e6ffc046ed8d36e744f139204ead59ffa4e872f7e59531ddc086",
+      "result": {
+        "file": "README.md",
+        "score": 100.0,
+        "grade": "A+",
+        "passed": 3,
+        "total": 3,
+        "gates": [
+          {
+            "gate": "frame",
+            "ok": true,
+            "keys": [],
+            "notes": []
+          },
+          {
+            "gate": "bench",
+            "ok": true,
+            "keys": [],
+            "notes": []
+          },
+          {
+            "gate": "offline",
+            "ok": true,
+            "keys": [],
+            "notes": []
+          }
+        ]
+      },
+      "prev": "fc570ab3235e3f59def641a25a4348f7fe43626e6a2cdcca3fb490bf7dbbf2ec",
+      "hash": "4fc4d5ffdacabd883ffc4fef8799367372ac4434c0ca1440c67917236875e994"
+    }
+  ],
+  "outcome": "resolved",
+  "signature": {
+    "alg": "HMAC-SHA256",
+    "key_fingerprint": "8bdd53c4ed220bfe",
+    "value": "db1dc6a60ffa1ddda74565274c3f02f2cd571651fe44b2cc2a51c0b88bc5f1c9"
+  }
+}

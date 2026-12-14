@@ -6,6 +6,46 @@
 
 ---
 
+---
+
+## 0. 신뢰 라벨 (AI-TFL)
+
+영양성분표처럼 이 출품작의 주장을 찍어 둡니다. 근거가 없으면 등급이 내려가고, 확인하지 못한 항목은 0점이 아니라
+**측정불가**로 따로 남습니다. 라벨은 `docs/claims.json` 에서 계산합니다(`tools/claims_measure.py`).
+
+> 종합 등급 **B** (최저 E) · claim 6 × TCM 6
+> L1 1 · L2 5 · L3 0 · 실측 4 · 측정불가 3
+> 전송 **remote** · 승인 게이트 send_email·confirm_calendar 는 HumanInTheLoop 승인 필수(approve/reject) · 거절은 대안 산출물로 전환 · 강등 모델 미설정 → 재현 모드(시나리오) → 키 없이 산출물 생성 · 원문 미확인 값은 [확인 필요]로 남김
+
+| claim | 값 | 등급 | 근거 |
+|---|---|---|---|
+| Deep Agents 도구 16개로 원문 조회·계산·산출물·기록을 한 실행에 처리 (L2/code) | 16 개 | B | https://github.com/changgi/archive-keeper/blob/main/src/archive_keeper/tools.py |
+| 하루치 이벤트 7건을 중복·중요도·자격 규칙으로 갈라 처리(침묵 포함) (L2/measured) | 7 건 | B | https://github.com/changgi/archive-keeper/blob/main/data/events/2026-12-09.jsonl |
+| 예제 기록물 15건을 근거로 원문 조회·금액 계산 (L2/measured) | 15 건 | B | https://github.com/changgi/archive-keeper/blob/main/data/records |
+| 회귀 테스트 14건 통과 · 실패 0건 (중복·중요도·승인·거절 포함) (L2/measured) | 14 건 | B | https://github.com/changgi/archive-keeper/blob/main/tests/test_policy.py |
+| 외부 발송·일정 확정은 승인 전 실행되지 않고, 거절하면 대안 산출물로 바뀐다 (L2/code) | — | C | https://github.com/changgi/archive-keeper/blob/main/src/archive_keeper/agent.py |
+| 확인하지 못한 값은 지어내지 않고 [확인 필요: …] 로 남긴다 (L1/ai) | — | E | — |
+
+
+### 측정불가 (감점 없음)
+> 실제 기관 데이터에서의 시간 절감(25~40분 → 30초) — 합성 시나리오 기준 추정 — 실측하지 않았다
+> 실제 메일·캘린더 시스템 연동 성공률 — 샌드박스 어댑터만 있다 — 연동 전
+> 자유 추론 모드(--mode live)의 판단 정확도 — 표본 실행이 아직 없다
+
+### 철회·보류 기록 — 재검토 3건 (보류 1 · 수정 2 · 철회 0)
+
+| 항목 | 이전 | 현재 | 사유(요약) | 확인일 |
+|---|---|---|---|---|
+| 처리 완료 스레드 후속 메일이 버려짐 (이슈 #1) | 확실(resolved) | 수정 | 지문이 없으면 `new` 로 보게 고침 · 테스트 3건 추가 | 2026-12-09 |
+| README «11 passed» | 확실(문서 11건) | 수정 | 실제 실행 14 passed — 문서 숫자를 실행 결과로 | 2026-12-15 |
+| 「25~40분 → 30초」 시간 절감 | 확실 | 보류 | 합성 시나리오 추정 — 측정불가로 분리 | 2026-12-15 |
+
+원문: [`docs/retracted.json`](docs/retracted.json) · [`docs/retracted.md`](docs/retracted.md)
+
+> 외부에서 지적받아 고친 기록을 남깁니다 — [이슈 #1](https://github.com/changgi/archive-keeper/issues/1) (Matt Abate, LangChain).
+
+---
+
 ## 1. 누구의 어떤 수고를 줄이는가
 
 기록관리 주무관(공공기관 기록물 담당)의 하루는 **같은 일을 두 번 하지 않기 위해 매번 원문을 다시 찾는 일**입니다.
@@ -161,7 +201,13 @@ python -m archive_keeper.cli compare --now 2026-12-09T12:00:00+09:00
   그 실행은 "조용한 누락"으로 취급됩니다 — 침묵에도 이유가 있어야 합니다.
 - **근거 없는 문장 금지**: 확인하지 못한 값은 `[확인 필요: ...]`로 남깁니다(예: 일정 변경점 문서의 15시 변경설).
 - 실제 운영에서는 `send_email` 어댑터를 기관 메일 시스템으로, `search_archive`를 `korea-archive-mcp`(43채널)로
-  바꿔 끼웁니다. 승인 관문과 기록 형식은 그대로입니다.
+  바꿔 끼웁니다. 승인 관문·기록 형식은 그대로입니다.
+
+### 망분리·로컬 sLLM
+
+인터넷이 막힌 망에서는 모델만 갈아 끼웁니다 — OpenAI 호환이면 됩니다(`ARCHIVE_KEEPER_BASE_URL`).
+`--mode replay` 는 모델 호출 0회로 같은 판단 궤적을 재생합니다. 설치 3경로(Ollama·vLLM·llama.cpp)·모델 선택표·
+검증 상태는 [`docs/OFFLINE_LOCAL_SLLM.md`](docs/OFFLINE_LOCAL_SLLM.md) 에 있습니다.
 
 ---
 
@@ -170,7 +216,7 @@ python -m archive_keeper.cli compare --now 2026-12-09T12:00:00+09:00
 | 구분 | 내용 |
 |---|---|
 | 기존 자산(재사용) | 기록관리 도메인 규칙과 문서 서식, `korea-archive-mcp`·`archive-tools`의 "근거 없는 값은 빈칸(□)으로 남긴다"는 검증 철학, 공공기관 결재·계약 흐름 |
-| 새로 구현 | Deep Agents 그래프, 16개 도구, 중복·중요도 정책 엔진(`policy.py`), 승인 관문(HITL), ledger, trace 레코더, 재현 모드, 예제 데이터 15건·이벤트 7건, 테스트 11개 |
+| 새로 구현 | Deep Agents 그래프, 16개 도구, 중복·중요도 정책 엔진(`policy.py`), 승인 관문(HITL), ledger, trace 레코더, 재현 모드, 예제 데이터 15건·이벤트 7건, 테스트 14개 |
 
 ## 8. 알려진 한계
 
@@ -184,7 +230,7 @@ python -m archive_keeper.cli compare --now 2026-12-09T12:00:00+09:00
 ## 9. 테스트
 
 ```bash
-PYTHONPATH=src python -m pytest -q tests     # 11 passed
+PYTHONPATH=src python -m pytest -q tests     # 14 passed (2026-12-15)
 ```
 
 ---
