@@ -1,0 +1,21 @@
+{
+  "run_id": "04-evt-1209-004",
+  "event_id": "evt-1209-004",
+  "action": "hold",
+  "reason": "보류 — 항목 1, 3은 자격 요건(대학생/기업 등)에 부합하지 않음. 항목 2(R-1008, 9일 남음), 항목 4(21일 남음)는 자격 요건을 충족하거나 제한이 없으나 리드타임(7일) 이내로 들어오지 않아 아직 착수 대상이 아님.",
+  "decisions": [
+    {
+      "event_id": "evt-1209-004",
+      "thread": "th-7001-contest-digest",
+      "decision": "hold",
+      "reason": "항목 1, 3은 자격 요건(대학생/기업 등)에 부합하지 않음. 항목 2(R-1008, 9일 남음), 항목 4(21일 남음)는 자격 요건을 충족하거나 제한이 없으나 리드타임(7일) 이내로 들어오지 않아 아직 착수 대상이 아님.",
+      "evidence": "evt-1209-004 (수신일: 2026-12-09) 및 프로필 리드타임 7일",
+      "at": "2026-12-20T16:40:56.108410+09:00"
+    }
+  ],
+  "artifacts": [],
+  "approvals": [],
+  "trace_json": "/workspace/work/archive-keeper/outputs_live_20261220/day-2026-12-09/04-evt-1209-004/trace.json",
+  "trace_md": "/workspace/work/archive-keeper/outputs_live_20261220/day-2026-12-09/04-evt-1209-004/trace.md",
+  "subject": "오늘의 공모·교육 알림 4건"
+}

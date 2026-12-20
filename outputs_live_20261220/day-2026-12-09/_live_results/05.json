@@ -1,0 +1,28 @@
+{
+  "run_id": "05-evt-1209-005",
+  "event_id": "evt-1209-005",
+  "action": "hold",
+  "reason": "보류 — 대외 메일 발송은 사용자의 승인이 필요하므로 초안만 작성하여 보관함.",
+  "decisions": [
+    {
+      "event_id": "evt-1209-005",
+      "thread": "th-5511-edu-material",
+      "decision": "hold",
+      "reason": "대외 메일 발송은 사용자의 승인이 필요하므로 초안만 작성하여 보관함.",
+      "evidence": "R-1010 (공공저작물 이용 활성화 지침)",
+      "at": "2026-12-20T16:43:24.216649+09:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "draft_reply_edu_material_usage.txt",
+      "kind": "회신 초안",
+      "path": "artifacts/draft_reply_edu_material_usage.txt.md",
+      "at": "2026-12-20T16:43:24.216649+09:00"
+    }
+  ],
+  "approvals": [],
+  "trace_json": "/workspace/work/archive-keeper/outputs_live_20261220/day-2026-12-09/05-evt-1209-005/trace.json",
+  "trace_md": "/workspace/work/archive-keeper/outputs_live_20261220/day-2026-12-09/05-evt-1209-005/trace.md",
+  "subject": "교육자료 사용 협조 요청"
+}

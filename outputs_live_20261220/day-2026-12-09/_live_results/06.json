@@ -1,0 +1,28 @@
+{
+  "run_id": "06-evt-1209-006",
+  "event_id": "evt-1209-006",
+  "action": "needs_confirmation",
+  "reason": "확인 요청 — 요청받은 자료(만족도 조사 결과 등)가 12월 11일 제4차 운영회의 안건으로 예정되어 있어 현재 즉시 제공이 불가함. 대외 메일 발송은 승인(결재)이 필요하므로 발송 대기하고 회신 초안만 작성함.",
+  "decisions": [
+    {
+      "event_id": "evt-1209-006",
+      "thread": "th-6620-data-request",
+      "decision": "needs_confirmation",
+      "reason": "요청받은 자료(만족도 조사 결과 등)가 12월 11일 제4차 운영회의 안건으로 예정되어 있어 현재 즉시 제공이 불가함. 대외 메일 발송은 승인(결재)이 필요하므로 발송 대기하고 회신 초안만 작성함.",
+      "evidence": "R-1005",
+      "at": "2026-12-20T16:44:08.393101+09:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "draft_reply_evt-1209-006.txt",
+      "kind": "email_draft",
+      "path": "artifacts/draft_reply_evt-1209-006.txt.md",
+      "at": "2026-12-20T16:44:08.393101+09:00"
+    }
+  ],
+  "approvals": [],
+  "trace_json": "/workspace/work/archive-keeper/outputs_live_20261220/day-2026-12-09/06-evt-1209-006/trace.json",
+  "trace_md": "/workspace/work/archive-keeper/outputs_live_20261220/day-2026-12-09/06-evt-1209-006/trace.md",
+  "subject": "교육 운영 자료 협조 요청(2026년 기록관리 교육)"
+}

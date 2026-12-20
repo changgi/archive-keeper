@@ -1,0 +1,139 @@
+{
+  "id": "01-act-live",
+  "label": "한도 초과 수정 견적",
+  "expected": "handled",
+  "mode": "live",
+  "model": "google_genai:gemini-3.1-pro-preview",
+  "event": {
+    "event_id": "evt-1209-001",
+    "received_at": "2026-12-09T06:10:00+09:00",
+    "source": "mail",
+    "kind": "quote_revision",
+    "thread_id": "th-8842-print-quote",
+    "sender": "한빛인쇄(주) 김도현 대리 <quote@hanbitprint.example>",
+    "subject": "기록관리 교육 교재 인쇄 수정 견적 송부",
+    "message_id": "<8842.1@hanbitprint.example>",
+    "body": "안녕하세요, 한빛인쇄(주) 김도현입니다.\n요청하신 교육 교재 인쇄 건 관련하여 수정 견적을 송부드립니다.\n- 사유: 12월 인쇄 물량 증가로 용지 단가 상승, 표지 후가공(무광 코팅) 추가\n- 수정 견적금액: 1,240,000원 (당초 견적 890,000원)\n- 납품 가능일: 2026-12-16 (변동 없음)\n수정 견적서 파일을 첨부합니다. 검토 후 회신 부탁드립니다.",
+    "amounts_krw": [
+      1240000,
+      890000
+    ],
+    "dates": [
+      "2026-12-16"
+    ],
+    "attachments": [
+      "수정견적서_20261208.pdf"
+    ],
+    "location": null,
+    "deadline": null,
+    "eligibility": []
+  },
+  "materiality": {
+    "status": "new",
+    "fingerprint": "b4b3be24c5900abe",
+    "changed_fields": [],
+    "reason": "처음 보는 건입니다.",
+    "last_event_id": null
+  },
+  "action": "handled",
+  "reason": "행동 완료 — 수정 견적 금액이 124만 원으로 전결 한도(100만 원)를 초과하므로 결재 요청서를 준비함",
+  "decisions": [
+    {
+      "event_id": "evt-1209-001",
+      "thread": "th-8842-print-quote",
+      "decision": "handled",
+      "reason": "수정 견적 금액이 124만 원으로 전결 한도(100만 원)를 초과하므로 결재 요청서를 준비함",
+      "evidence": "evt-1209-001",
+      "at": "2026-12-20T16:39:08.539578+09:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "결재요청_기록관리_교육_교재_인쇄_계약_증액_결재_요청.md",
+      "kind": "approval",
+      "path": "artifacts/결재요청_기록관리_교육_교재_인쇄_계약_증액_결재_요청.md",
+      "at": "2026-12-20T16:39:08.539578+09:00"
+    }
+  ],
+  "approvals": [
+    {
+      "type": "internal",
+      "title": "기록관리 교육 교재 인쇄 계약 증액 결재 요청",
+      "amount_krw": 1240000,
+      "status": "pending",
+      "at": "2026-12-20T16:39:08.539578+09:00"
+    }
+  ],
+  "outbox_files_in_run": [],
+  "final_message": "한빛인쇄로부터 교육 교재 인쇄와 관련하여 수정 견적이 도착했습니다.\n수정된 견적 금액은 1,240,000원으로, 주무관님의 전결 한도인 1,000,000원을 초과합니다. 이에 따라 지출 변경 결재 요청서를 작성하여 보관해 두었습니다.\n\n- **근거**: `evt-1209-001` (기록관리 교육 교재 인쇄 수정 견적 송부)\n- **산출물**: `artifacts/결재요청_기록관리_교육_교재_인쇄_계약_증액_결재_요청.md`\n- **조치 사항**: 결재 한도 초과에 따른 내부 결재 상신용 문서를 준비했습니다(결정: handled). 결재가 승인된 이후에 업체로 회신하실 수 있도록 준비된 상태입니다.",
+  "trace": {
+    "summary": {
+      "total_runs": 53,
+      "tool_calls": [
+        "write_todos",
+        "read_event",
+        "get_profile",
+        "check_materiality",
+        "get_memory_notes",
+        "write_todos",
+        "search_archive",
+        "check_budget",
+        "search_archive",
+        "write_todos",
+        "prepare_approval_doc",
+        "record_decision",
+        "write_todos"
+      ],
+      "tool_call_count": 13,
+      "model_calls": 6,
+      "interrupts": 0,
+      "errors": []
+    },
+    "marks": [
+      {
+        "kind": "input",
+        "at": "2026-12-20T16:39:10.202+09:00",
+        "detail": {
+          "event": {
+            "event_id": "evt-1209-001",
+            "received_at": "2026-12-09T06:10:00+09:00",
+            "source": "mail",
+            "kind": "quote_revision",
+            "thread_id": "th-8842-print-quote",
+            "sender": "한빛인쇄(주) 김도현 대리 <quote@hanbitprint.example>",
+            "subject": "기록관리 교육 교재 인쇄 수정 견적 송부",
+            "message_id": "<8842.1@hanbitprint.example>",
+            "body": "안녕하세요, 한빛인쇄(주) 김도현입니다.\n요청하신 교육 교재 인쇄 건 관련하여 수정 견적을 송부드립니다.\n- 사유: 12월 인쇄 물량 증가로 용지 단가 상승, 표지 후가공(무광 코팅) 추가\n- 수정 견적금액: 1,240,000원 (당초 견적 890,000원)\n- 납품 가능일: 2026-12-16 (변동 없음)\n수정 견적서 파일을 첨부합니다. 검토 후 회신 부탁드립니다.",
+            "amounts_krw": [
+              1240000,
+              890000
+            ],
+            "dates": [
+              "2026-12-16"
+            ],
+            "attachments": [
+              "수정견적서_20261208.pdf"
+            ],
+            "location": null,
+            "deadline": null,
+            "eligibility": []
+          }
+        }
+      },
+      {
+        "kind": "final",
+        "at": "2026-12-20T16:39:39.183+09:00",
+        "detail": {
+          "action": "handled",
+          "reason": "행동 완료 — 수정 견적 금액이 124만 원으로 전결 한도(100만 원)를 초과하므로 결재 요청서를 준비함",
+          "artifacts": [
+            "artifacts/결재요청_기록관리_교육_교재_인쇄_계약_증액_결재_요청.md"
+          ]
+        }
+      }
+    ]
+  },
+  "artifacts_content": {
+    "artifacts/결재요청_기록관리_교육_교재_인쇄_계약_증액_결재_요청.md": "# 결재 요청 — 기록관리 교육 교재 인쇄 계약 증액 결재 요청\n\n- 기안: 박하늘 (기록서비스과 주무관(공업연구사), 한빛기록원)\n- 기안일: 2026-12-20\n- 요청 금액: 1,240,000원 (결재 한도 1,000,000원, 한도 초과 240,000원)\n- 사유: 결재 한도(100만 원)를 초과(124만 원)하여 증액 결재 요청이 필요함\n\n## 근거\nevt-1209-001\n\n## 본문\n1. 관련: 한빛인쇄(주) 수정 견적 송부 메일 (2026.12.09.)[1]\n2. 위 호와 관련하여 기록관리 교육 교재 인쇄 건에 대해 아래와 같은 사유로 계약 금액을 증액하고자 하오니 재가하여 주시기 바랍니다.\n  가. 사유: 12월 인쇄 물량 증가에 따른 용지 단가 상승 및 표지 후가공(무광 코팅) 추가\n  나. 당초 금액: 890,000원\n  다. 변경 금액: 1,240,000원 (350,000원 증액)\n  라. 납품 예정일: 2026.12.16. (변동 없음)\n3. 본 건은 주무관 전결 한도(1,000,000원)를 초과하여 상신합니다.\n\n[1] 근거: evt-1209-001 (기록관리 교육 교재 인쇄 수정 견적 송부)\n\n## 결재선\n과장 → 부서장 (전결 규정 R-1004)"
+  }
+}

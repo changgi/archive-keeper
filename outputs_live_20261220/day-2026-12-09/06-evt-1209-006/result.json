@@ -1,0 +1,54 @@
+{
+  "run_id": "06-evt-1209-006",
+  "event_id": "evt-1209-006",
+  "subject": "교육 운영 자료 협조 요청(2026년 기록관리 교육)",
+  "event": {
+    "event_id": "evt-1209-006",
+    "received_at": "2026-12-09T10:05:00+09:00",
+    "source": "mail",
+    "kind": "external_request",
+    "thread_id": "th-6620-data-request",
+    "sender": "한빛시기록관 운영지원팀 <support@hanbitcity.example>",
+    "subject": "교육 운영 자료 협조 요청(2026년 기록관리 교육)",
+    "message_id": "<6620.1@hanbitcity.example>",
+    "body": "한빛기록원 기록서비스과 담당자님께,\n우리 기록관에서 2027년 교육계획 수립을 위해 귀원의 2026년 기록관리 교육 운영 자료(교육과정 편성표, 만족도 조사 결과 요약)를 요청드립니다.\n- 활용 목적: 내부 교육계획 참고\n- 희망 수신일: 2026-12-11\n협조 부탁드립니다.",
+    "amounts_krw": [],
+    "dates": [
+      "2026-12-11"
+    ],
+    "deadline": "2026-12-11",
+    "attachments": [],
+    "location": null,
+    "eligibility": []
+  },
+  "materiality": {
+    "status": "new",
+    "fingerprint": "e2fb5909d63319d1",
+    "changed_fields": [],
+    "reason": "처음 보는 건입니다.",
+    "last_event_id": null
+  },
+  "action": "needs_confirmation",
+  "reason": "확인 요청 — 요청받은 자료(만족도 조사 결과 등)가 12월 11일 제4차 운영회의 안건으로 예정되어 있어 현재 즉시 제공이 불가함. 대외 메일 발송은 승인(결재)이 필요하므로 발송 대기하고 회신 초안만 작성함.",
+  "decisions": [
+    {
+      "event_id": "evt-1209-006",
+      "thread": "th-6620-data-request",
+      "decision": "needs_confirmation",
+      "reason": "요청받은 자료(만족도 조사 결과 등)가 12월 11일 제4차 운영회의 안건으로 예정되어 있어 현재 즉시 제공이 불가함. 대외 메일 발송은 승인(결재)이 필요하므로 발송 대기하고 회신 초안만 작성함.",
+      "evidence": "R-1005",
+      "at": "2026-12-20T16:44:08.393101+09:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "draft_reply_evt-1209-006.txt",
+      "kind": "email_draft",
+      "path": "artifacts/draft_reply_evt-1209-006.txt.md",
+      "at": "2026-12-20T16:44:08.393101+09:00"
+    }
+  ],
+  "approvals": [],
+  "outbox": [],
+  "final_message": "요청하신 `evt-1209-006`(한빛시기록관의 교육 운영 자료 협조 요청)에 대한 처리를 완료했습니다.\n\n해당 건을 확인한 결과, 요청하신 '만족도 조사 결과' 등은 **12월 11일(금)에 예정된 제4차 기록관리 교육 운영회의(R-1005)**에서 안건으로 논의될 예정이므로 당일(11일) 이전에는 확정된 자료를 보내기 어려운 상황입니다. \n\n대외 메일 발송은 사용자의 원칙상 사전 승인이 필요하므로, 즉시 발송하지 않고 대기(`needs_confirmation`) 상태로 기록했습니다. 대신 11일 회의 일정을 근거로 '회의 이후 제공 가능'함을 알리는 **회신 초안**을 작성하여 저장해 두었습니다.\n\n* **근거 기록**: R-1005 (제4차 기록관리 교육 운영회의 개최(안))\n* **산출물 경로**: `artifacts/draft_reply_evt-1209-006.txt.md`\n\n초안을 확인하신 후 발송 승인을 내려주시면 메일을 전송하겠습니다."
+}

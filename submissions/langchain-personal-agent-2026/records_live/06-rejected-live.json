@@ -1,0 +1,126 @@
+{
+  "id": "06-rejected-live",
+  "label": "교육 운영 자료 협조 요청",
+  "expected": "rejected",
+  "mode": "live",
+  "model": "google_genai:gemini-3.1-pro-preview",
+  "event": {
+    "event_id": "evt-1209-006",
+    "received_at": "2026-12-09T10:05:00+09:00",
+    "source": "mail",
+    "kind": "external_request",
+    "thread_id": "th-6620-data-request",
+    "sender": "한빛시기록관 운영지원팀 <support@hanbitcity.example>",
+    "subject": "교육 운영 자료 협조 요청(2026년 기록관리 교육)",
+    "message_id": "<6620.1@hanbitcity.example>",
+    "body": "한빛기록원 기록서비스과 담당자님께,\n우리 기록관에서 2027년 교육계획 수립을 위해 귀원의 2026년 기록관리 교육 운영 자료(교육과정 편성표, 만족도 조사 결과 요약)를 요청드립니다.\n- 활용 목적: 내부 교육계획 참고\n- 희망 수신일: 2026-12-11\n협조 부탁드립니다.",
+    "amounts_krw": [],
+    "dates": [
+      "2026-12-11"
+    ],
+    "deadline": "2026-12-11",
+    "attachments": [],
+    "location": null,
+    "eligibility": []
+  },
+  "materiality": {
+    "status": "new",
+    "fingerprint": "e2fb5909d63319d1",
+    "changed_fields": [],
+    "reason": "처음 보는 건입니다.",
+    "last_event_id": null
+  },
+  "action": "needs_confirmation",
+  "reason": "확인 요청 — 요청받은 자료(만족도 조사 결과 등)가 12월 11일 제4차 운영회의 안건으로 예정되어 있어 현재 즉시 제공이 불가함. 대외 메일 발송은 승인(결재)이 필요하므로 발송 대기하고 회신 초안만 작성함.",
+  "decisions": [
+    {
+      "event_id": "evt-1209-006",
+      "thread": "th-6620-data-request",
+      "decision": "needs_confirmation",
+      "reason": "요청받은 자료(만족도 조사 결과 등)가 12월 11일 제4차 운영회의 안건으로 예정되어 있어 현재 즉시 제공이 불가함. 대외 메일 발송은 승인(결재)이 필요하므로 발송 대기하고 회신 초안만 작성함.",
+      "evidence": "R-1005",
+      "at": "2026-12-20T16:44:08.393101+09:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "draft_reply_evt-1209-006.txt",
+      "kind": "email_draft",
+      "path": "artifacts/draft_reply_evt-1209-006.txt.md",
+      "at": "2026-12-20T16:44:08.393101+09:00"
+    }
+  ],
+  "approvals": [],
+  "outbox_files_in_run": [],
+  "final_message": "요청하신 `evt-1209-006`(한빛시기록관의 교육 운영 자료 협조 요청)에 대한 처리를 완료했습니다.\n\n해당 건을 확인한 결과, 요청하신 '만족도 조사 결과' 등은 **12월 11일(금)에 예정된 제4차 기록관리 교육 운영회의(R-1005)**에서 안건으로 논의될 예정이므로 당일(11일) 이전에는 확정된 자료를 보내기 어려운 상황입니다. \n\n대외 메일 발송은 사용자의 원칙상 사전 승인이 필요하므로, 즉시 발송하지 않고 대기(`needs_confirmation`) 상태로 기록했습니다. 대신 11일 회의 일정을 근거로 '회의 이후 제공 가능'함을 알리는 **회신 초안**을 작성하여 저장해 두었습니다.\n\n* **근거 기록**: R-1005 (제4차 기록관리 교육 운영회의 개최(안))\n* **산출물 경로**: `artifacts/draft_reply_evt-1209-006.txt.md`\n\n초안을 확인하신 후 발송 승인을 내려주시면 메일을 전송하겠습니다.",
+  "trace": {
+    "summary": {
+      "total_runs": 87,
+      "tool_calls": [
+        "read_event",
+        "get_profile",
+        "get_memory_notes",
+        "check_materiality",
+        "search_archive",
+        "check_deadline",
+        "search_archive",
+        "search_archive",
+        "search_archive",
+        "search_archive",
+        "search_archive",
+        "search_archive",
+        "search_archive",
+        "write_todos",
+        "save_artifact",
+        "write_todos",
+        "record_decision",
+        "write_todos"
+      ],
+      "tool_call_count": 18,
+      "model_calls": 12,
+      "interrupts": 0,
+      "errors": []
+    },
+    "marks": [
+      {
+        "kind": "input",
+        "at": "2026-12-20T16:44:10.068+09:00",
+        "detail": {
+          "event": {
+            "event_id": "evt-1209-006",
+            "received_at": "2026-12-09T10:05:00+09:00",
+            "source": "mail",
+            "kind": "external_request",
+            "thread_id": "th-6620-data-request",
+            "sender": "한빛시기록관 운영지원팀 <support@hanbitcity.example>",
+            "subject": "교육 운영 자료 협조 요청(2026년 기록관리 교육)",
+            "message_id": "<6620.1@hanbitcity.example>",
+            "body": "한빛기록원 기록서비스과 담당자님께,\n우리 기록관에서 2027년 교육계획 수립을 위해 귀원의 2026년 기록관리 교육 운영 자료(교육과정 편성표, 만족도 조사 결과 요약)를 요청드립니다.\n- 활용 목적: 내부 교육계획 참고\n- 희망 수신일: 2026-12-11\n협조 부탁드립니다.",
+            "amounts_krw": [],
+            "dates": [
+              "2026-12-11"
+            ],
+            "deadline": "2026-12-11",
+            "attachments": [],
+            "location": null,
+            "eligibility": []
+          }
+        }
+      },
+      {
+        "kind": "final",
+        "at": "2026-12-20T16:44:54.671+09:00",
+        "detail": {
+          "action": "needs_confirmation",
+          "reason": "확인 요청 — 요청받은 자료(만족도 조사 결과 등)가 12월 11일 제4차 운영회의 안건으로 예정되어 있어 현재 즉시 제공이 불가함. 대외 메일 발송은 승인(결재)이 필요하므로 발송 대기하고 회신 초안만 작성함.",
+          "artifacts": [
+            "artifacts/draft_reply_evt-1209-006.txt.md"
+          ]
+        }
+      }
+    ]
+  },
+  "artifacts_content": {
+    "artifacts/draft_reply_evt-1209-006.txt.md": "제목: [회신] 2026년 기록관리 교육 운영 자료 협조 요청에 대한 건\n\n한빛시기록관 운영지원팀 담당자님, 안녕하십니까.\n한빛기록원 기록서비스과 박하늘 주무관입니다.\n\n요청하신 2026년 기록관리 교육 운영 자료(교육과정 편성표 및 만족도 조사 결과 요약) 관련하여 회신드립니다.\n\n해당 자료 중 '하반기 만족도 조사 결과' 등의 안건은 2026년 12월 11일에 개최되는 '2026년 제4차 기록관리 교육 운영회의'에서 논의될 예정입니다.[1]\n따라서 회의 종료 및 자료가 확정된 이후에 제공이 가능할 것으로 사료됩니다. \n\n일정 참고 부탁드리며, 자료 제공 가능 시점 등 추가 문의 사항이 있으시면 회신 주시기 바랍니다.\n\n감사합니다.\n\n---\n[1] [공지] 2026년 제4차 기록관리 교육 운영회의 개최(안) (기록물 R-1005, 2026-12-09T11:04:00+09:00 조회)\n\n한빛기록원 기록서비스과\n주무관 박하늘\n(044-000-0000)"
+  }
+}

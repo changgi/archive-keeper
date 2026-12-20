@@ -15,27 +15,90 @@
     "host": "LangChain KR(랭체인코리아) 주최, AIFactory(인공지능팩토리) 주관, 한빛앤·Braincrew 후원"
   },
   "documents": [
-    { "label": "설명서(PDF)", "file": "submissions/langchain-personal-agent-2026/description.pdf" },
-    { "label": "영상(MP4)", "file": "submissions/langchain-personal-agent-2026/demo.mp4" },
-    { "label": "README", "file": "submissions/langchain-personal-agent-2026/README.md" },
-    { "label": "Description (EN)", "file": "submissions/langchain-personal-agent-2026/description.en.pdf" },
-    { "label": "Video (EN)", "file": "submissions/langchain-personal-agent-2026/demo.en.mp4" },
-    { "label": "README (EN)", "file": "submissions/langchain-personal-agent-2026/README.en.md" },
-    { "label": "실행 기록 01 한도 초과 수정 견적", "file": "submissions/langchain-personal-agent-2026/records/01-act.json" },
-    { "label": "실행 기록 02 같은 견적 재전송 (침묵)", "file": "submissions/langchain-personal-agent-2026/records/02-silent.json" },
-    { "label": "실행 기록 03 회의 장소·시간 변경 전달", "file": "submissions/langchain-personal-agent-2026/records/03-act.json" },
-    { "label": "실행 기록 04 공모·교육 알림 4건", "file": "submissions/langchain-personal-agent-2026/records/04-act.json" },
-    { "label": "실행 기록 05 교육자료 사용 협조 요청 (승인 후 발송)", "file": "submissions/langchain-personal-agent-2026/records/05-act.json" },
-    { "label": "실행 기록 06 외부기관 자료 제공 요청 (승인 거절)", "file": "submissions/langchain-personal-agent-2026/records/06-rejected.json" },
-    { "label": "실행 기록 07 월간 뉴스레터 (침묵)", "file": "submissions/langchain-personal-agent-2026/records/07-silent.json" },
-    { "label": "실행 기록 b1 한도 300만 프로필 비교", "file": "submissions/langchain-personal-agent-2026/records/b1-act.json" },
-    { "label": "재현 검사 결과", "file": "submissions/langchain-personal-agent-2026/eval/replay-result.json" },
-    { "label": "신뢰 라벨(AI-TFL) claim", "file": "submissions/langchain-personal-agent-2026/eval/claims.json" },
-    { "label": "철회·보류 기록", "file": "submissions/langchain-personal-agent-2026/eval/retracted.md" },
-    { "label": "회귀 테스트 결과", "file": "submissions/langchain-personal-agent-2026/eval/tests.txt" },
-    { "label": "재현 스크립트", "file": "submissions/langchain-personal-agent-2026/replay.py" },
-    { "label": "영상 나레이션·장면 계획", "file": "submissions/langchain-personal-agent-2026/build/video/narration.json" },
-    { "label": "영상 빌드 스크립트", "file": "submissions/langchain-personal-agent-2026/build/video/build_video.py" }
+    {
+      "label": "설명서(PDF)",
+      "file": "submissions/langchain-personal-agent-2026/description.pdf"
+    },
+    {
+      "label": "영상(MP4)",
+      "file": "submissions/langchain-personal-agent-2026/demo.mp4"
+    },
+    {
+      "label": "README",
+      "file": "submissions/langchain-personal-agent-2026/README.md"
+    },
+    {
+      "label": "Description (EN)",
+      "file": "submissions/langchain-personal-agent-2026/description.en.pdf"
+    },
+    {
+      "label": "Video (EN)",
+      "file": "submissions/langchain-personal-agent-2026/demo.en.mp4"
+    },
+    {
+      "label": "README (EN)",
+      "file": "submissions/langchain-personal-agent-2026/README.en.md"
+    },
+    {
+      "label": "실행 기록 01 한도 초과 수정 견적",
+      "file": "submissions/langchain-personal-agent-2026/records/01-act.json"
+    },
+    {
+      "label": "실행 기록 02 같은 견적 재전송 (침묵)",
+      "file": "submissions/langchain-personal-agent-2026/records/02-silent.json"
+    },
+    {
+      "label": "실행 기록 03 회의 장소·시간 변경 전달",
+      "file": "submissions/langchain-personal-agent-2026/records/03-act.json"
+    },
+    {
+      "label": "실행 기록 04 공모·교육 알림 4건",
+      "file": "submissions/langchain-personal-agent-2026/records/04-act.json"
+    },
+    {
+      "label": "실행 기록 05 교육자료 사용 협조 요청 (승인 후 발송)",
+      "file": "submissions/langchain-personal-agent-2026/records/05-act.json"
+    },
+    {
+      "label": "실행 기록 06 외부기관 자료 제공 요청 (승인 거절)",
+      "file": "submissions/langchain-personal-agent-2026/records/06-rejected.json"
+    },
+    {
+      "label": "실행 기록 07 월간 뉴스레터 (침묵)",
+      "file": "submissions/langchain-personal-agent-2026/records/07-silent.json"
+    },
+    {
+      "label": "실행 기록 b1 한도 300만 프로필 비교",
+      "file": "submissions/langchain-personal-agent-2026/records/b1-act.json"
+    },
+    {
+      "label": "재현 검사 결과",
+      "file": "submissions/langchain-personal-agent-2026/eval/replay-result.json"
+    },
+    {
+      "label": "신뢰 라벨(AI-TFL) claim",
+      "file": "submissions/langchain-personal-agent-2026/eval/claims.json"
+    },
+    {
+      "label": "철회·보류 기록",
+      "file": "submissions/langchain-personal-agent-2026/eval/retracted.md"
+    },
+    {
+      "label": "회귀 테스트 결과",
+      "file": "submissions/langchain-personal-agent-2026/eval/tests.txt"
+    },
+    {
+      "label": "재현 스크립트",
+      "file": "submissions/langchain-personal-agent-2026/replay.py"
+    },
+    {
+      "label": "영상 나레이션·장면 계획",
+      "file": "submissions/langchain-personal-agent-2026/build/video/narration.json"
+    },
+    {
+      "label": "영상 빌드 스크립트",
+      "file": "submissions/langchain-personal-agent-2026/build/video/build_video.py"
+    }
   ],
   "requirements": [
     {
@@ -105,7 +168,7 @@
     "예제 데이터는 합성입니다. 기관명·인물·문서번호는 모두 가상(한빛기록원)이며 실제 기록물이 아닙니다.",
     "메일과 캘린더는 샌드박스 어댑터입니다. 발송은 outbox/*.eml, 일정 확정은 artifacts/*.ics 파일로 남으며 실제 기관 시스템 연결은 이 저장소에 포함되지 않았습니다.",
     "재현 모드(--mode replay)에서는 모델 응답만 scenarios/의 순서를 재생합니다. 도구 실행·계산·승인 관문·산출물·기록은 실제 코드가 수행합니다.",
-    "실제 모델 호출(--mode live) 실행 기록은 이 제출물에 없으며, 자유 추론 모드의 판단 정확도는 측정하지 않았습니다(측정불가).",
+    "2026-12-20에 실제 모델(google_genai:gemini-3.1-pro-preview, 유료 Tier 1)로 하루 7건을 --mode live 실행해 records_live/에 남겼습니다. 단일 표본이라 자유 추론 모드의 판단 정확도는 주장하지 않습니다(측정불가).",
     "실제 기관 데이터에서의 시간 절감(25~40분 → 30초)은 합성 시나리오 기준 추정이며 실측하지 않았습니다(측정불가, 보류).",
     "PDF·HWP 첨부는 파일명만 참조하며 견적서 본문 파싱은 범위 밖입니다.",
     "승인자는 시나리오 파일로 지정합니다. 실제 앱·메신저 승인 버튼은 다음 단계입니다.",
@@ -116,7 +179,7 @@
     "The sample data is synthetic. All organisation names, people and document numbers are fictional (Hanbit Archives); no real record is included.",
     "Mail and calendar are sandbox adapters. Sending goes to outbox/*.eml and calendar confirmation to artifacts/*.ics; integration with real institutional systems is not included in this repository.",
     "In replay mode (--mode replay) only the model responses follow the order in scenarios/. Tool execution, calculation, the approval gate, outputs and records run in real code.",
-    "No live model run (--mode live) is included in this submission, and the accuracy of free reasoning in live mode was not measured (unmeasured).",
+    "On 2026-12-20 the same seven events were run with a live model (google_genai:gemini-3.1-pro-preview, paid Tier 1) and saved under records_live/. A single sample does not establish the accuracy of free reasoning (unmeasured).",
     "Time saved on real institutional data (25–40 min → 30 s) is an estimate on synthetic data and was not measured (unmeasured, held).",
     "PDF and HWP attachments are referenced by file name only; parsing a quote document is out of scope.",
     "The approver is set in the scenario file. A real app or messenger approval button is a next step.",

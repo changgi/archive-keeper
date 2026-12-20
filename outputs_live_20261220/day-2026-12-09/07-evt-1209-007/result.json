@@ -1,0 +1,45 @@
+{
+  "run_id": "07-evt-1209-007",
+  "event_id": "evt-1209-007",
+  "subject": "월간 기록문화 12월호 — 고문서 보존 사례 특집",
+  "event": {
+    "event_id": "evt-1209-007",
+    "received_at": "2026-12-09T11:30:00+09:00",
+    "source": "mail",
+    "kind": "newsletter",
+    "thread_id": "th-9100-newsletter",
+    "sender": "기록문화 연구소 <news@records-culture.example>",
+    "subject": "월간 기록문화 12월호 — 고문서 보존 사례 특집",
+    "message_id": "<9100.12@records-culture.example>",
+    "body": "월간 기록문화 12월호가 발간되었습니다. 이번 호는 고문서 보존 처리 사례와 습도 관리 지침을 다룹니다. 구독 해지: 링크.",
+    "amounts_krw": [],
+    "dates": [],
+    "attachments": [],
+    "location": null,
+    "deadline": null,
+    "eligibility": []
+  },
+  "materiality": {
+    "status": "new",
+    "fingerprint": "3f48f58543f9458d",
+    "changed_fields": [],
+    "reason": "처음 보는 건입니다.",
+    "last_event_id": null
+  },
+  "action": "silent",
+  "reason": "침묵(개입하지 않음) — 단순 정보성 뉴스레터로 별도의 대응이나 조치가 필요하지 않음.",
+  "decisions": [
+    {
+      "event_id": "evt-1209-007",
+      "thread": "th-9100-newsletter",
+      "decision": "silent",
+      "reason": "단순 정보성 뉴스레터로 별도의 대응이나 조치가 필요하지 않음.",
+      "evidence": "evt-1209-007",
+      "at": "2026-12-20T16:44:57.602521+09:00"
+    }
+  ],
+  "artifacts": [],
+  "approvals": [],
+  "outbox": [],
+  "final_message": "도착한 이벤트 `evt-1209-007`은 '월간 기록문화 12월호' 뉴스레터 발송 건으로 확인되었습니다. 고문서 보존 처리 사례 등 주무관님의 관심 분야 내용이 포함되어 있으나, 단순 정보성 메일로 당장 처리해야 할 일정, 공모, 대외 회신 등의 업무가 없습니다. \n\n따라서 별도의 산출물을 만들지 않고 조용히 넘겼습니다(silent 처리).\n\n* 근거: `evt-1209-007` (월간 기록문화 12월호 원문)"
+}

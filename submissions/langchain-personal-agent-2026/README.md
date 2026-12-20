@@ -61,13 +61,14 @@
 | 근거 기록물 | 예제 기록물 15건 (계약·예산·규정·공지·공모·선례) |
 | 개인화 | 같은 수정 견적, 결재 한도 1,000,000원이면 결재 요청서 / 3,000,000원이면 발주 요청 초안 |
 | 신뢰 라벨 | AI-TFL 종합 등급 B(최저 E), claim 6건, 측정불가 3건, 철회·보류 3건 |
-| 실행 기록 | `records/` 8건(하루 7건과 개인화 비교 1건), 모두 재현 모드 |
+| 실행 기록 | `records/` 8건(재현) + `records_live/` 7건(실모델 2026-12-20) |
 
 ## 제출 자료
 
 - **설명서(10쪽)**: [한국어](description.pdf), [English](description.en.pdf)
 - **시연 영상(음성 해설·자막)**: [한국어 demo.mp4](demo.mp4) 2분 25초(145.4초), [English demo.en.mp4](demo.en.mp4) 2분 17초(137.2초). 음성 해설은 제품 `speech` CLI 로 문장별 합성(한국어 `ko-kr-storyteller-9`, 영어 `Aoede`)했고, 자막은 나레이션 문장 그대로입니다. 화면은 모두 재현 모드 실행 출력이며 실시간 모델 호출(`--mode live`)은 포함하지 않았습니다.
 - **실행 기록 8건**: [records/](records) — 입력 원문, 판단과 근거, 도구 호출 요약, 산출물 내용, 최종 메시지
+- **실제 모델 실행 기록 7건**: [records_live/](records_live) — `google_genai:gemini-3.1-pro-preview`(유료 Tier 1, thinking_level=low)로 2026-12-20 같은 하루 7건을 실행. 도구 호출 90회·모델 호출 58회·오류 0건 ([build/facts_live.json](build/facts_live.json))
 - **검증 자료**: [eval/](eval) — `claims.json`, `claims.md`, `retracted.md`, `day-summary.md`, `tests.txt`, `replay-result.json`
 - **재현 스크립트**: [replay.py](replay.py)
 - **빌드**: [build/video/narration.json](build/video/narration.json), [build/video/build_video.py](build/video/build_video.py), [build/description.py](build/description.py), [build/shots.py](build/shots.py), [build/make_records.py](build/make_records.py)
@@ -252,7 +253,16 @@ write_todos → get_profile → read_event → check_materiality → search_arch
 
 ## 실행 기록과 신뢰 라벨
 
-요구된 핵심 실행 기록 5건 이상에 대해 `records/` 8건(하루 7건과 개인화 비교 1건)을 남겼습니다. 각 파일에는 입력 원문, 판단과 근거, 도구 호출 요약, 산출물 내용, 최종 메시지가 들어 있습니다. 모든 기록은 재현 모드(`--mode replay`)로 실행했으며, 실제 모델 호출(`--mode live`) 기록은 이 제출물에 포함하지 않았습니다.
+요구된 핵심 실행 기록 5건 이상에 대해 `records/` 8건(하루 7건과 개인화 비교 1건)을 남겼습니다. 각 파일에는 입력 원문, 판단과 근거, 도구 호출 요약, 산출물 내용, 최종 메시지가 들어 있습니다. `records/` 8건은 재현 모드(`--mode replay`)로 실행했고, 별도로 2026-12-20에 실제 모델(`google_genai:gemini-3.1-pro-preview`, 유료 Tier 1, thinking_level=low)로 같은 하루 7건을 `--mode live` 실행해 `records_live/`에 남겼습니다. 도구 호출 90회, 모델 호출 58회, 오류 0건 — handled 1 · needs_confirmation 2 · hold 2 · silent 2.
+
+### 실제 모델(live) 실행 — 2026-12-20
+
+같은 하루 7건을 `--mode live`로 실제 모델에 물었습니다. 재현 기록과 같은 `run_event`·같은 `ledger.json`을 쓰고 모델만 실제 API로 바꿨습니다.
+
+- 모델: `google_genai:gemini-3.1-pro-preview` (Gemini API 유료 Tier 1, thinking_level=low)
+- 기록: [records_live/](records_live) · 숫자: [build/facts_live.json](build/facts_live.json)
+- 결과: handled 1 · needs_confirmation 2 · hold 2 · silent 2 · 도구 호출 90회 · 모델 호출 58회 · 오류 0건
+- 재현 기록의 `expected`와 비교: 01·02·07은 같고, 03·04·05·06은 모델이 더 보수적으로 판단해 승인 요청·보류에서 멈췄습니다(외부 발송·일정 확정은 승인 관문 앞에서 멈춘다는 설계와 같은 방향).
 
 | 파일 | 사건 | 판단 | 도구 호출 | 산출물 |
 |---|---|---|---:|---|
@@ -282,7 +292,7 @@ write_todos → get_profile → read_event → check_materiality → search_arch
 
 - 실제 기관 데이터에서의 시간 절감(25~40분 → 30초) — 합성 시나리오 기준 추정, 실측하지 않음
 - 실제 메일·캘린더 시스템 연동 성공률 — 샌드박스 어댑터만 있음, 연동 전
-- 자유 추론 모드(`--mode live`)의 판단 정확도 — 표본 실행이 아직 없음
+- 자유 추론 모드(`--mode live`)의 판단 정확도 — 2026-12-20 7건 1회 실행(Gemini 3.1 Pro) 표본만 있어 정확도를 주장하지 않음
 
 ### 철회·보류 기록 (재검토 3건: 수정 2, 보류 1, 철회 0)
 
@@ -329,7 +339,7 @@ python -m archive_keeper.cli day --mode live --model anthropic:claude-sonnet-4-5
 |---|---|
 | 예제 데이터는 합성 | 기관명·인물·문서번호는 모두 가상(한빛기록원)이며 실제 기록물이 아님 |
 | 샌드박스 어댑터 | 발송은 `outbox/*.eml`, 일정 확정은 `artifacts/*.ics` 파일로 남음. 실제 메일·그룹웨어 연결은 어댑터 교체로 가능하지만 이 저장소에는 포함하지 않음 |
-| 재현 모드의 판단 순서 | 모델 응답 순서는 시나리오 파일을 따름. 자유로운 추론은 `--mode live` 에서만 일어나며, 이 제출물에는 live 실행 기록이 없음 |
+| 재현 모드의 판단 순서 | 모델 응답 순서는 시나리오 파일을 따름. 자유로운 추론은 `--mode live` 에서만 일어남 — 2026-12-20 live 실행 7건은 `records_live/` |
 | 첨부파일 본문 | PDF·HWP 첨부는 파일명만 참조. 견적서 본문 파싱은 범위 밖 |
 | 승인 UI | 승인자는 시나리오 파일로 지정. 실제 앱·메신저 승인 버튼은 다음 단계 |
 | 로컬 sLLM | OpenAI 호환 로컬 엔드포인트(`ARCHIVE_KEEPER_BASE_URL`) 코드 경로는 있고 `docs/OFFLINE_LOCAL_SLLM.md` 에 적었으나 실제로 돌려 보지 못함 |
@@ -343,5 +353,5 @@ python -m archive_keeper.cli day --mode live --model anthropic:claude-sonnet-4-5
 ### 검증하지 못한 것
 
 - **음성 해설**: 합성된 오디오를 사람이 직접 들어 발음·억양을 검수하지는 않았습니다. 영상 길이(3분 미만), 파일 크기(2MB 이하), 1초 초과 무음 없음, 자막과 나레이션 문장 일치는 `ffprobe`·`silencedetect`·빌드 스크립트로 확인했습니다.
-- **실제 모델 실행**: `--mode replay` 실행 기록만 있으며, `--mode live` 판단 정확도는 측정하지 않았습니다.
+- **실제 모델 실행**: 2026-12-20에 `google_genai:gemini-3.1-pro-preview`로 하루 7건을 1회 실행(`records_live/`)했지만 단일 표본이라 정확도는 주장하지 않습니다.
 - **실제 기관 연동**: 메일·캘린더·문서관리시스템 연동은 샌드박스 어댑터로만 확인했습니다.

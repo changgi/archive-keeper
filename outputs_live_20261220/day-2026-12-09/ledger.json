@@ -1,0 +1,426 @@
+{
+  "threads": {
+    "th-8842-print-quote": {
+      "last_event_id": "evt-1209-002",
+      "last_fingerprint": "b4b3be24c5900abe",
+      "last_digest": {
+        "kind": "quote_revision",
+        "subject": "기록관리 교육 교재 인쇄 수정 견적 송부",
+        "amounts": [
+          890000,
+          1240000
+        ],
+        "dates": [
+          "2026-12-16"
+        ],
+        "location": "",
+        "deadline": null,
+        "eligibility": [],
+        "items": []
+      },
+      "last_event_at": "2026-12-09T06:40:00+09:00",
+      "status": "silent",
+      "resolved_at": "2026-12-20T16:39:44.226526+09:00"
+    },
+    "th-4127-edu-meeting": {
+      "last_event_id": "evt-1209-003",
+      "last_fingerprint": "7b55916660111e14",
+      "last_digest": {
+        "kind": "schedule_change",
+        "subject": "제4차 교육 운영회의 장소·시간 변경",
+        "amounts": [],
+        "dates": [
+          "2026-12-11"
+        ],
+        "location": "세종청사 3동 302호",
+        "deadline": null,
+        "eligibility": [],
+        "items": []
+      },
+      "last_event_at": "2026-12-09T07:05:00+09:00",
+      "status": "needs_confirmation"
+    },
+    "th-7001-contest-digest": {
+      "last_event_id": "evt-1209-004",
+      "last_fingerprint": "607cc53ab48db0a5",
+      "last_digest": {
+        "kind": "opportunity_digest",
+        "subject": "오늘의 공모·교육 알림 4건",
+        "amounts": [],
+        "dates": [
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-18",
+          "2026-12-30"
+        ],
+        "location": "",
+        "deadline": null,
+        "eligibility": [],
+        "items": [
+          {
+            "title": "2027 전국 대학생 공공기록 활용 아이디어 공모전",
+            "deadline": "2026-12-15",
+            "eligibility": [
+              "대학생",
+              "대학원생"
+            ]
+          },
+          {
+            "title": "2026 기록관리 교육 콘텐츠 공모전",
+            "deadline": "2026-12-18",
+            "eligibility": [
+              "공공기관 재직자",
+              "기록물관리 전문요원"
+            ]
+          },
+          {
+            "title": "AI 기반 기록물 정리 아이디어 공모",
+            "deadline": "2026-12-14",
+            "eligibility": [
+              "기업",
+              "법인"
+            ]
+          },
+          {
+            "title": "2027 공공데이터 활용 경진대회",
+            "deadline": "2026-12-30",
+            "eligibility": []
+          }
+        ]
+      },
+      "last_event_at": "2026-12-09T08:00:00+09:00",
+      "status": "hold",
+      "resolved_at": null
+    },
+    "th-5511-edu-material": {
+      "last_event_id": "evt-1209-005",
+      "last_fingerprint": "c02fa8b618258668",
+      "last_digest": {
+        "kind": "external_request",
+        "subject": "교육자료 사용 협조 요청",
+        "amounts": [],
+        "dates": [
+          "2026-12-12",
+          "2027-03-01",
+          "2027-06-30"
+        ],
+        "location": "",
+        "deadline": "2026-12-12",
+        "eligibility": [],
+        "items": []
+      },
+      "last_event_at": "2026-12-09T09:20:00+09:00",
+      "status": "hold",
+      "resolved_at": null
+    },
+    "th-6620-data-request": {
+      "last_event_id": "evt-1209-006",
+      "last_fingerprint": "e2fb5909d63319d1",
+      "last_digest": {
+        "kind": "external_request",
+        "subject": "교육 운영 자료 협조 요청",
+        "amounts": [],
+        "dates": [
+          "2026-12-11"
+        ],
+        "location": "",
+        "deadline": "2026-12-11",
+        "eligibility": [],
+        "items": []
+      },
+      "last_event_at": "2026-12-09T10:05:00+09:00",
+      "status": "needs_confirmation"
+    },
+    "th-9100-newsletter": {
+      "last_event_id": "evt-1209-007",
+      "last_fingerprint": "3f48f58543f9458d",
+      "last_digest": {
+        "kind": "newsletter",
+        "subject": "월간 기록문화 12월호 — 고문서 보존 사례 특집",
+        "amounts": [],
+        "dates": [],
+        "location": "",
+        "deadline": null,
+        "eligibility": [],
+        "items": []
+      },
+      "last_event_at": "2026-12-09T11:30:00+09:00",
+      "status": "silent",
+      "resolved_at": "2026-12-20T16:44:57.602521+09:00"
+    }
+  },
+  "events": {
+    "evt-1209-001": {
+      "event_id": "evt-1209-001",
+      "thread": "th-8842-print-quote",
+      "fingerprint": "b4b3be24c5900abe",
+      "digest": {
+        "kind": "quote_revision",
+        "subject": "기록관리 교육 교재 인쇄 수정 견적 송부",
+        "amounts": [
+          890000,
+          1240000
+        ],
+        "dates": [
+          "2026-12-16"
+        ],
+        "location": "",
+        "deadline": null,
+        "eligibility": [],
+        "items": []
+      },
+      "status": "handled",
+      "processed_at": "2026-12-20T16:39:08.539578+09:00"
+    },
+    "evt-1209-002": {
+      "event_id": "evt-1209-002",
+      "thread": "th-8842-print-quote",
+      "fingerprint": "b4b3be24c5900abe",
+      "digest": {
+        "kind": "quote_revision",
+        "subject": "기록관리 교육 교재 인쇄 수정 견적 송부",
+        "amounts": [
+          890000,
+          1240000
+        ],
+        "dates": [
+          "2026-12-16"
+        ],
+        "location": "",
+        "deadline": null,
+        "eligibility": [],
+        "items": []
+      },
+      "status": "silent",
+      "processed_at": "2026-12-20T16:39:44.226526+09:00"
+    },
+    "evt-1209-003": {
+      "event_id": "evt-1209-003",
+      "thread": "th-4127-edu-meeting",
+      "fingerprint": "7b55916660111e14",
+      "digest": {
+        "kind": "schedule_change",
+        "subject": "제4차 교육 운영회의 장소·시간 변경",
+        "amounts": [],
+        "dates": [
+          "2026-12-11"
+        ],
+        "location": "세종청사 3동 302호",
+        "deadline": null,
+        "eligibility": [],
+        "items": []
+      },
+      "status": "needs_confirmation",
+      "processed_at": "2026-12-20T16:40:07.136259+09:00"
+    },
+    "evt-1209-004": {
+      "event_id": "evt-1209-004",
+      "thread": "th-7001-contest-digest",
+      "fingerprint": "607cc53ab48db0a5",
+      "digest": {
+        "kind": "opportunity_digest",
+        "subject": "오늘의 공모·교육 알림 4건",
+        "amounts": [],
+        "dates": [
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-18",
+          "2026-12-30"
+        ],
+        "location": "",
+        "deadline": null,
+        "eligibility": [],
+        "items": [
+          {
+            "title": "2027 전국 대학생 공공기록 활용 아이디어 공모전",
+            "deadline": "2026-12-15",
+            "eligibility": [
+              "대학생",
+              "대학원생"
+            ]
+          },
+          {
+            "title": "2026 기록관리 교육 콘텐츠 공모전",
+            "deadline": "2026-12-18",
+            "eligibility": [
+              "공공기관 재직자",
+              "기록물관리 전문요원"
+            ]
+          },
+          {
+            "title": "AI 기반 기록물 정리 아이디어 공모",
+            "deadline": "2026-12-14",
+            "eligibility": [
+              "기업",
+              "법인"
+            ]
+          },
+          {
+            "title": "2027 공공데이터 활용 경진대회",
+            "deadline": "2026-12-30",
+            "eligibility": []
+          }
+        ]
+      },
+      "status": "hold",
+      "processed_at": "2026-12-20T16:40:56.108410+09:00"
+    },
+    "evt-1209-005": {
+      "event_id": "evt-1209-005",
+      "thread": "th-5511-edu-material",
+      "fingerprint": "c02fa8b618258668",
+      "digest": {
+        "kind": "external_request",
+        "subject": "교육자료 사용 협조 요청",
+        "amounts": [],
+        "dates": [
+          "2026-12-12",
+          "2027-03-01",
+          "2027-06-30"
+        ],
+        "location": "",
+        "deadline": "2026-12-12",
+        "eligibility": [],
+        "items": []
+      },
+      "status": "hold",
+      "processed_at": "2026-12-20T16:43:24.216649+09:00"
+    },
+    "evt-1209-006": {
+      "event_id": "evt-1209-006",
+      "thread": "th-6620-data-request",
+      "fingerprint": "e2fb5909d63319d1",
+      "digest": {
+        "kind": "external_request",
+        "subject": "교육 운영 자료 협조 요청",
+        "amounts": [],
+        "dates": [
+          "2026-12-11"
+        ],
+        "location": "",
+        "deadline": "2026-12-11",
+        "eligibility": [],
+        "items": []
+      },
+      "status": "needs_confirmation",
+      "processed_at": "2026-12-20T16:44:08.393101+09:00"
+    },
+    "evt-1209-007": {
+      "event_id": "evt-1209-007",
+      "thread": "th-9100-newsletter",
+      "fingerprint": "3f48f58543f9458d",
+      "digest": {
+        "kind": "newsletter",
+        "subject": "월간 기록문화 12월호 — 고문서 보존 사례 특집",
+        "amounts": [],
+        "dates": [],
+        "location": "",
+        "deadline": null,
+        "eligibility": [],
+        "items": []
+      },
+      "status": "silent",
+      "processed_at": "2026-12-20T16:44:57.602521+09:00"
+    }
+  },
+  "decisions": [
+    {
+      "event_id": "evt-1209-001",
+      "thread": "th-8842-print-quote",
+      "decision": "handled",
+      "reason": "수정 견적 금액이 124만 원으로 전결 한도(100만 원)를 초과하므로 결재 요청서를 준비함",
+      "evidence": "evt-1209-001",
+      "at": "2026-12-20T16:39:08.539578+09:00"
+    },
+    {
+      "event_id": "evt-1209-002",
+      "thread": "th-8842-print-quote",
+      "decision": "silent",
+      "reason": "이전에 수신 및 처리된 메일과 완전히 동일한 내용을 재송부한 중복 메일이므로 추가 행동 없이 조용히 넘깁니다.",
+      "evidence": "check_materiality 결과 (status: duplicate, last_event_id: evt-1209-001) 및 원문에 기재된 '동일 내용을 다시 송부드립니다' 내용",
+      "at": "2026-12-20T16:39:44.226526+09:00"
+    },
+    {
+      "event_id": "evt-1209-003",
+      "thread": "th-4127-edu-meeting",
+      "decision": "needs_confirmation",
+      "reason": "공식 공지 확인 결과 장소 변경은 맞으나 시간은 변동 없음을 확인. 대외 발송 및 일정 변경은 승인 필요하므로 초안만 저장함.",
+      "evidence": "R-1006",
+      "at": "2026-12-20T16:40:07.136259+09:00"
+    },
+    {
+      "event_id": "evt-1209-004",
+      "thread": "th-7001-contest-digest",
+      "decision": "hold",
+      "reason": "항목 1, 3은 자격 요건(대학생/기업 등)에 부합하지 않음. 항목 2(R-1008, 9일 남음), 항목 4(21일 남음)는 자격 요건을 충족하거나 제한이 없으나 리드타임(7일) 이내로 들어오지 않아 아직 착수 대상이 아님.",
+      "evidence": "evt-1209-004 (수신일: 2026-12-09) 및 프로필 리드타임 7일",
+      "at": "2026-12-20T16:40:56.108410+09:00"
+    },
+    {
+      "event_id": "evt-1209-005",
+      "thread": "th-5511-edu-material",
+      "decision": "hold",
+      "reason": "대외 메일 발송은 사용자의 승인이 필요하므로 초안만 작성하여 보관함.",
+      "evidence": "R-1010 (공공저작물 이용 활성화 지침)",
+      "at": "2026-12-20T16:43:24.216649+09:00"
+    },
+    {
+      "event_id": "evt-1209-006",
+      "thread": "th-6620-data-request",
+      "decision": "needs_confirmation",
+      "reason": "요청받은 자료(만족도 조사 결과 등)가 12월 11일 제4차 운영회의 안건으로 예정되어 있어 현재 즉시 제공이 불가함. 대외 메일 발송은 승인(결재)이 필요하므로 발송 대기하고 회신 초안만 작성함.",
+      "evidence": "R-1005",
+      "at": "2026-12-20T16:44:08.393101+09:00"
+    },
+    {
+      "event_id": "evt-1209-007",
+      "thread": "th-9100-newsletter",
+      "decision": "silent",
+      "reason": "단순 정보성 뉴스레터로 별도의 대응이나 조치가 필요하지 않음.",
+      "evidence": "evt-1209-007",
+      "at": "2026-12-20T16:44:57.602521+09:00"
+    }
+  ],
+  "approvals": [
+    {
+      "type": "internal",
+      "title": "기록관리 교육 교재 인쇄 계약 증액 결재 요청",
+      "amount_krw": 1240000,
+      "status": "pending",
+      "at": "2026-12-20T16:39:08.539578+09:00"
+    }
+  ],
+  "outbox": [],
+  "artifacts": [
+    {
+      "name": "결재요청_기록관리_교육_교재_인쇄_계약_증액_결재_요청.md",
+      "kind": "approval",
+      "path": "artifacts/결재요청_기록관리_교육_교재_인쇄_계약_증액_결재_요청.md",
+      "at": "2026-12-20T16:39:08.539578+09:00"
+    },
+    {
+      "name": "reply_to_lee_jihoon.txt",
+      "kind": "email_draft",
+      "path": "artifacts/reply_to_lee_jihoon.txt.md",
+      "at": "2026-12-20T16:40:07.136259+09:00"
+    },
+    {
+      "name": "calendar_update_meeting.txt",
+      "kind": "calendar_update_draft",
+      "path": "artifacts/calendar_update_meeting.txt.md",
+      "at": "2026-12-20T16:40:07.136259+09:00"
+    },
+    {
+      "name": "draft_reply_edu_material_usage.txt",
+      "kind": "회신 초안",
+      "path": "artifacts/draft_reply_edu_material_usage.txt.md",
+      "at": "2026-12-20T16:43:24.216649+09:00"
+    },
+    {
+      "name": "draft_reply_evt-1209-006.txt",
+      "kind": "email_draft",
+      "path": "artifacts/draft_reply_evt-1209-006.txt.md",
+      "at": "2026-12-20T16:44:08.393101+09:00"
+    }
+  ]
+}

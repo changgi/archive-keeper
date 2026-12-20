@@ -1,0 +1,21 @@
+{
+  "run_id": "02-evt-1209-002",
+  "event_id": "evt-1209-002",
+  "action": "silent",
+  "reason": "침묵(개입하지 않음) — 이전에 수신 및 처리된 메일과 완전히 동일한 내용을 재송부한 중복 메일이므로 추가 행동 없이 조용히 넘깁니다.",
+  "decisions": [
+    {
+      "event_id": "evt-1209-002",
+      "thread": "th-8842-print-quote",
+      "decision": "silent",
+      "reason": "이전에 수신 및 처리된 메일과 완전히 동일한 내용을 재송부한 중복 메일이므로 추가 행동 없이 조용히 넘깁니다.",
+      "evidence": "check_materiality 결과 (status: duplicate, last_event_id: evt-1209-001) 및 원문에 기재된 '동일 내용을 다시 송부드립니다' 내용",
+      "at": "2026-12-20T16:39:44.226526+09:00"
+    }
+  ],
+  "artifacts": [],
+  "approvals": [],
+  "trace_json": "/workspace/work/archive-keeper/outputs_live_20261220/day-2026-12-09/02-evt-1209-002/trace.json",
+  "trace_md": "/workspace/work/archive-keeper/outputs_live_20261220/day-2026-12-09/02-evt-1209-002/trace.md",
+  "subject": "[재] 기록관리 교육 교재 인쇄 수정 견적 송부"
+}

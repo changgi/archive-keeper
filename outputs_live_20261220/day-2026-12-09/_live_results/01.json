@@ -1,0 +1,36 @@
+{
+  "run_id": "01-evt-1209-001",
+  "event_id": "evt-1209-001",
+  "action": "handled",
+  "reason": "행동 완료 — 수정 견적 금액이 124만 원으로 전결 한도(100만 원)를 초과하므로 결재 요청서를 준비함",
+  "decisions": [
+    {
+      "event_id": "evt-1209-001",
+      "thread": "th-8842-print-quote",
+      "decision": "handled",
+      "reason": "수정 견적 금액이 124만 원으로 전결 한도(100만 원)를 초과하므로 결재 요청서를 준비함",
+      "evidence": "evt-1209-001",
+      "at": "2026-12-20T16:39:08.539578+09:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "결재요청_기록관리_교육_교재_인쇄_계약_증액_결재_요청.md",
+      "kind": "approval",
+      "path": "artifacts/결재요청_기록관리_교육_교재_인쇄_계약_증액_결재_요청.md",
+      "at": "2026-12-20T16:39:08.539578+09:00"
+    }
+  ],
+  "approvals": [
+    {
+      "type": "internal",
+      "title": "기록관리 교육 교재 인쇄 계약 증액 결재 요청",
+      "amount_krw": 1240000,
+      "status": "pending",
+      "at": "2026-12-20T16:39:08.539578+09:00"
+    }
+  ],
+  "trace_json": "/workspace/work/archive-keeper/outputs_live_20261220/day-2026-12-09/01-evt-1209-001/trace.json",
+  "trace_md": "/workspace/work/archive-keeper/outputs_live_20261220/day-2026-12-09/01-evt-1209-001/trace.md",
+  "subject": "기록관리 교육 교재 인쇄 수정 견적 송부"
+}

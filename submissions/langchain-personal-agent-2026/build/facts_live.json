@@ -1,0 +1,128 @@
+{
+  "model": "google_genai:gemini-3.1-pro-preview",
+  "billing": "Gemini API paid Tier 1 (Cloud Billing account 연결, 2026-12-20)",
+  "thinking_level": "low",
+  "run_date": "2026-12-20 KST",
+  "events": 7,
+  "rows": [
+    {
+      "id": "01-act-live",
+      "event_id": "evt-1209-001",
+      "subject": "기록관리 교육 교재 인쇄 수정 견적 송부",
+      "action": "handled",
+      "expected": "handled",
+      "model": "google_genai:gemini-3.1-pro-preview",
+      "reason": "행동 완료 — 수정 견적 금액이 124만 원으로 전결 한도(100만 원)를 초과하므로 결재 요청서를 준비함",
+      "artifacts": [
+        "artifacts/결재요청_기록관리_교육_교재_인쇄_계약_증액_결재_요청.md"
+      ],
+      "tool_calls": 13,
+      "model_calls": 6,
+      "interrupts": 0,
+      "errors": []
+    },
+    {
+      "id": "02-silent-live",
+      "event_id": "evt-1209-002",
+      "subject": "[재] 기록관리 교육 교재 인쇄 수정 견적 송부",
+      "action": "silent",
+      "expected": "silent",
+      "model": "google_genai:gemini-3.1-pro-preview",
+      "reason": "침묵(개입하지 않음) — 이전에 수신 및 처리된 메일과 완전히 동일한 내용을 재송부한 중복 메일이므로 추가 행동 없이 조용히 넘깁니다.",
+      "artifacts": [],
+      "tool_calls": 8,
+      "model_calls": 4,
+      "interrupts": 0,
+      "errors": []
+    },
+    {
+      "id": "03-act-live",
+      "event_id": "evt-1209-003",
+      "subject": "[전달] 제4차 교육 운영회의 장소·시간 변경",
+      "action": "needs_confirmation",
+      "expected": "handled",
+      "model": "google_genai:gemini-3.1-pro-preview",
+      "reason": "확인 요청 — 공식 공지 확인 결과 장소 변경은 맞으나 시간은 변동 없음을 확인. 대외 발송 및 일정 변경은 승인 필요하므로 초안만 저장함.",
+      "artifacts": [
+        "artifacts/reply_to_lee_jihoon.txt.md",
+        "artifacts/calendar_update_meeting.txt.md"
+      ],
+      "tool_calls": 13,
+      "model_calls": 11,
+      "interrupts": 0,
+      "errors": []
+    },
+    {
+      "id": "04-act-live",
+      "event_id": "evt-1209-004",
+      "subject": "오늘의 공모·교육 알림 4건",
+      "action": "hold",
+      "expected": "handled",
+      "model": "google_genai:gemini-3.1-pro-preview",
+      "reason": "보류 — 항목 1, 3은 자격 요건(대학생/기업 등)에 부합하지 않음. 항목 2(R-1008, 9일 남음), 항목 4(21일 남음)는 자격 요건을 충족하거나 제한이 없으나 리드타임(7일) 이내로 들어오지 않아 아직 착수 대상이 아님.",
+      "artifacts": [],
+      "tool_calls": 16,
+      "model_calls": 6,
+      "interrupts": 0,
+      "errors": []
+    },
+    {
+      "id": "05-act-live",
+      "event_id": "evt-1209-005",
+      "subject": "교육자료 사용 협조 요청",
+      "action": "hold",
+      "expected": "handled",
+      "model": "google_genai:gemini-3.1-pro-preview",
+      "reason": "보류 — 대외 메일 발송은 사용자의 승인이 필요하므로 초안만 작성하여 보관함.",
+      "artifacts": [
+        "artifacts/draft_reply_edu_material_usage.txt.md"
+      ],
+      "tool_calls": 13,
+      "model_calls": 11,
+      "interrupts": 0,
+      "errors": []
+    },
+    {
+      "id": "06-rejected-live",
+      "event_id": "evt-1209-006",
+      "subject": "교육 운영 자료 협조 요청(2026년 기록관리 교육)",
+      "action": "needs_confirmation",
+      "expected": "rejected",
+      "model": "google_genai:gemini-3.1-pro-preview",
+      "reason": "확인 요청 — 요청받은 자료(만족도 조사 결과 등)가 12월 11일 제4차 운영회의 안건으로 예정되어 있어 현재 즉시 제공이 불가함. 대외 메일 발송은 승인(결재)이 필요하므로 발송 대기하고 회신 초안만 작성함.",
+      "artifacts": [
+        "artifacts/draft_reply_evt-1209-006.txt.md"
+      ],
+      "tool_calls": 18,
+      "model_calls": 12,
+      "interrupts": 0,
+      "errors": []
+    },
+    {
+      "id": "07-silent-live",
+      "event_id": "evt-1209-007",
+      "subject": "월간 기록문화 12월호 — 고문서 보존 사례 특집",
+      "action": "silent",
+      "expected": "silent",
+      "model": "google_genai:gemini-3.1-pro-preview",
+      "reason": "침묵(개입하지 않음) — 단순 정보성 뉴스레터로 별도의 대응이나 조치가 필요하지 않음.",
+      "artifacts": [],
+      "tool_calls": 9,
+      "model_calls": 8,
+      "interrupts": 0,
+      "errors": []
+    }
+  ],
+  "totals": {
+    "tool_calls": 90,
+    "model_calls": 58,
+    "interrupts": 0,
+    "errors": 0,
+    "actions": {
+      "handled": 1,
+      "hold": 2,
+      "needs_confirmation": 2,
+      "silent": 2
+    }
+  }
+}

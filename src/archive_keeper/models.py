@@ -92,5 +92,9 @@ def build_model(mode: str, model_name: str, scenario: dict[str, Any] | None = No
 
         base_url = os.environ.get("ARCHIVE_KEEPER_BASE_URL", "").strip()
         kwargs = {"base_url": base_url} if base_url else {}
+        # Gemini 3.x thinking 수준 제어(선택): ARCHIVE_KEEPER_THINKING_LEVEL=low|medium|high
+        thinking_level = os.environ.get("ARCHIVE_KEEPER_THINKING_LEVEL", "").strip()
+        if thinking_level and model_name.startswith("google_genai:"):
+            kwargs["thinking_level"] = thinking_level
         return init_chat_model(model_name, **kwargs)
     raise ValueError(f"알 수 없는 mode: {mode}")

@@ -348,7 +348,7 @@ def pages_ko() -> list[dict]:
     ("근거 기록물", f"예제 기록물 {F['records_total']}건 (계약·예산·규정·공지·공모·선례)"),
     ("개인화", "같은 수정 견적, 결재 한도 1,000,000원이면 결재 요청서 / 3,000,000원이면 발주 요청 초안"),
     ("신뢰 라벨", "AI-TFL 종합 등급 B (최저 E), claim 6건, 측정불가 3건, 철회·보류 3건"),
-    ("실행 기록", "records/ 8건(하루 7건과 개인화 비교 1건), 모두 재현 모드"),
+    ("실행 기록", "records/ 8건(재현) + records_live/ 7건(실모델 2026-12-20)"),
 ])}
 """))
 
@@ -507,7 +507,7 @@ def pages_ko() -> list[dict]:
 
     # 9 실행 기록과 신뢰 라벨
     P.append(dict(title="실행 기록과 신뢰 라벨", html=f"""
-<p>요구된 핵심 실행 기록 5건 이상에 대해 <code>records/</code> 8건(하루 7건과 개인화 비교 1건)을 남겼습니다. 각 파일에는 입력 원문, 판단과 근거, 도구 호출 요약, 산출물 내용, 최종 메시지가 들어 있습니다. 모든 기록은 재현 모드(<code>--mode replay</code>)로 실행했으며, 실제 모델 호출(<code>--mode live</code>) 기록은 이 제출물에 포함하지 않았습니다.</p>
+<p>요구된 핵심 실행 기록 5건 이상에 대해 <code>records/</code> 8건(하루 7건과 개인화 비교 1건)을 남겼습니다. 각 파일에는 입력 원문, 판단과 근거, 도구 호출 요약, 산출물 내용, 최종 메시지가 들어 있습니다. 8건은 재현 모드(<code>--mode replay</code>)로 실행했고, 별도로 2026-12-20에 실제 모델(<code>google_genai:gemini-3.1-pro-preview</code>, 유료 Tier 1)로 같은 하루 7건을 <code>--mode live</code> 실행해 <code>records_live/</code>에 남겼습니다(도구 호출 90회, 모델 호출 58회, 오류 0건).</p>
 {records_table("ko")}
 <h2>신뢰 라벨 (AI-TFL)</h2>
 <p>영양성분표처럼 이 출품작의 주장을 등급으로 찍어 둡니다. <code>docs/claims.json</code>을 <code>tools/claims_measure.py</code>로 저장소에서 다시 세어 만들었고, 종합 등급은 <b>B</b>(최저 E), claim 6건, 측정불가 3건입니다.</p>
@@ -551,7 +551,7 @@ python -m archive_keeper.cli day --mode live --model anthropic:claude-sonnet-4-5
 {table(["한계", "내용"], [
     ["예제 데이터는 합성", "기관명·인물·문서번호는 모두 가상(한빛기록원)이며 실제 기록물이 아님"],
     ["샌드박스 어댑터", "발송은 outbox/*.eml, 일정 확정은 artifacts/*.ics 파일로 남음. 실제 메일·그룹웨어 연결은 어댑터 교체로 가능하지만 이 저장소에는 포함하지 않음"],
-    ["재현 모드의 판단 순서", "모델 응답 순서는 시나리오 파일을 따름. 자유로운 추론은 --mode live에서만 일어나며, 이 제출물에는 live 실행 기록이 없음"],
+    ["재현 모드의 판단 순서", "모델 응답 순서는 시나리오 파일을 따름. 자유로운 추론은 --mode live에서만 일어남 — 2026-12-20 live 실행 7건은 records_live/"],
     ["첨부파일 본문", "PDF·HWP 첨부는 파일명만 참조. 견적서 본문 파싱은 범위 밖"],
     ["승인 UI", "승인자는 시나리오 파일로 지정. 실제 앱·메신저 승인 버튼은 다음 단계"],
     ["로컬 sLLM", "OpenAI 호환 로컬 엔드포인트(ARCHIVE_KEEPER_BASE_URL) 코드 경로는 있고 docs/OFFLINE_LOCAL_SLLM.md에 적었으나 실제로 돌려 보지 못함"],
@@ -620,7 +620,7 @@ def pages_en() -> list[dict]:
     ("Source records", f"{F['records_total']} sample records (contracts, budgets, rules, notices, contests, precedents)"),
     ("Personalisation", "Same revised quote: 1,000,000 KRW limit gives an approval request; 3,000,000 KRW gives a purchase order draft"),
     ("Trust label", "AI-TFL grade B (lowest E), 6 claims, 3 unmeasured, 3 retracted or held"),
-    ("Run records", "8 files under records/ (7 for the day, 1 for the comparison), all in replay mode"),
+    ("Run records", "8 files under records/ (replay) + 7 under records_live/ (live model, 2026-12-20)"),
 ])}
 """))
 
@@ -772,7 +772,7 @@ def pages_en() -> list[dict]:
 """))
 
     P.append(dict(title="Run records and trust label", html=f"""
-<p>For the required minimum of five key run records, <code>records/</code> holds eight files (seven for the day and one for the profile comparison). Each file contains the input text, decision and evidence, a summary of tool calls, output content and the final message. All records were produced in replay mode (<code>--mode replay</code>); no live model run (<code>--mode live</code>) is included in this submission.</p>
+<p>For the required minimum of five key run records, <code>records/</code> holds eight files (seven for the day and one for the profile comparison). Each file contains the input text, decision and evidence, a summary of tool calls, output content and the final message. The eight files under <code>records/</code> are replay runs. Seven live runs (2026-12-20, <code>gemini-3.1-pro-preview</code>, paid Tier 1) are in <code>records_live/</code>.</p>
 {records_table("en")}
 <h2>Trust label (AI-TFL)</h2>
 <p>Like a nutrition label, each claim of this submission carries a grade. The label is computed from the repository by <code>tools/claims_measure.py</code> into <code>docs/claims.json</code>: overall grade <b>B</b> (lowest E), 6 claims and 3 unmeasured items.</p>
@@ -816,7 +816,7 @@ python -m archive_keeper.cli day --mode live --model anthropic:claude-sonnet-4-5
 {table(["Limit", "Detail"], [
     ["Synthetic data", "All names, organisations and document numbers are fictional (Hanbit Archives); no real record is included"],
     ["Sandbox adapters", "Sending goes to outbox/*.eml and calendar confirmation to artifacts/*.ics. Real systems need adapter replacement, not included here"],
-    ["Replay decisions", "Model response order follows scenarios/. Free reasoning is only in --mode live, and no live run is included here"],
+    ["Replay decisions", "Model response order follows scenarios/. Free reasoning is only in --mode live — 7 live records from 2026-12-20 are in records_live/"],
     ["Attachments", "PDF and HWP attachments are referenced by name only. Parsing a quote document is out of scope"],
     ["Approval UI", "The approver is set in the scenario file. A real app or messenger approval button is a next step"],
     ["Local sLLM", "An OpenAI-compatible local endpoint (ARCHIVE_KEEPER_BASE_URL) is coded and documented in docs/OFFLINE_LOCAL_SLLM.md, but was not executed"],

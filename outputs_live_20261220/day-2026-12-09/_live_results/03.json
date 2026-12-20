@@ -1,0 +1,34 @@
+{
+  "run_id": "03-evt-1209-003",
+  "event_id": "evt-1209-003",
+  "action": "needs_confirmation",
+  "reason": "확인 요청 — 공식 공지 확인 결과 장소 변경은 맞으나 시간은 변동 없음을 확인. 대외 발송 및 일정 변경은 승인 필요하므로 초안만 저장함.",
+  "decisions": [
+    {
+      "event_id": "evt-1209-003",
+      "thread": "th-4127-edu-meeting",
+      "decision": "needs_confirmation",
+      "reason": "공식 공지 확인 결과 장소 변경은 맞으나 시간은 변동 없음을 확인. 대외 발송 및 일정 변경은 승인 필요하므로 초안만 저장함.",
+      "evidence": "R-1006",
+      "at": "2026-12-20T16:40:07.136259+09:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "reply_to_lee_jihoon.txt",
+      "kind": "email_draft",
+      "path": "artifacts/reply_to_lee_jihoon.txt.md",
+      "at": "2026-12-20T16:40:07.136259+09:00"
+    },
+    {
+      "name": "calendar_update_meeting.txt",
+      "kind": "calendar_update_draft",
+      "path": "artifacts/calendar_update_meeting.txt.md",
+      "at": "2026-12-20T16:40:07.136259+09:00"
+    }
+  ],
+  "approvals": [],
+  "trace_json": "/workspace/work/archive-keeper/outputs_live_20261220/day-2026-12-09/03-evt-1209-003/trace.json",
+  "trace_md": "/workspace/work/archive-keeper/outputs_live_20261220/day-2026-12-09/03-evt-1209-003/trace.md",
+  "subject": "[전달] 제4차 교육 운영회의 장소·시간 변경"
+}

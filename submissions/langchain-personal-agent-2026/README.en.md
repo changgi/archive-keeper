@@ -61,13 +61,14 @@ Archive Keeper is a personal agent for one person: a records officer who handles
 | Source records | 15 sample records (contracts, budgets, rules, notices, contests, precedents) |
 | Personalisation | Same revised quote: 1,000,000 KRW limit gives an approval request; 3,000,000 KRW gives a purchase order draft |
 | Trust label | AI-TFL grade B (lowest E), 6 claims, 3 unmeasured, 3 retracted or held |
-| Run records | 8 files under `records/` (7 for the day, 1 for the comparison), all in replay mode |
+| Run records | 8 files under `records/` (replay) + 7 under `records_live/` (live model run, 2026-12-20) |
 
 ## Submission materials
 
 - **Description (10 pages)**: [Korean](description.pdf), [English](description.en.pdf)
 - **Demo videos (narration and subtitles)**: [Korean demo.mp4](demo.mp4) 2 min 25 s (145.4 s), [English demo.en.mp4](demo.en.mp4) 2 min 17 s (137.2 s). Narration was synthesised sentence by sentence with the product `speech` CLI (Korean `ko-kr-storyteller-9`, English `Aoede`) and subtitles are the narration sentences themselves. Every screen is actual output from replay mode; no live model call (`--mode live`) is included.
 - **Run records (8)**: [records/](records) — input text, decision and evidence, tool call summary, output content, final message
+- **Live model run records (7)**: [records_live/](records_live) — the same day run with `google_genai:gemini-3.1-pro-preview` (paid Tier 1, thinking_level=low) on 2026-12-20. 90 tool calls, 58 model calls, 0 errors ([build/facts_live.json](build/facts_live.json))
 - **Verification**: [eval/](eval) — `claims.json`, `claims.md`, `retracted.md`, `day-summary.md`, `tests.txt`, `replay-result.json`
 - **Replay script**: [replay.py](replay.py)
 - **Build**: [build/video/narration.json](build/video/narration.json), [build/video/build_video.py](build/video/build_video.py), [build/description.py](build/description.py), [build/shots.py](build/shots.py), [build/make_records.py](build/make_records.py)
@@ -252,7 +253,16 @@ The two outbound actions (sending mail and confirming a calendar event) stop at 
 
 ## Run records and trust label
 
-For the required minimum of five key run records, `records/` holds eight files (seven for the day and one for the profile comparison). Each file contains the input text, decision and evidence, a summary of tool calls, output content and the final message. All records were produced in replay mode (`--mode replay`); no live model run (`--mode live`) is included in this submission.
+For the required minimum of five key run records, `records/` holds eight files (seven for the day and one for the profile comparison). Each file contains the input text, decision and evidence, a summary of tool calls, output content and the final message. The eight files under `records/` were produced in replay mode (`--mode replay`). Separately, the same seven events were run with a live model (`google_genai:gemini-3.1-pro-preview`, paid Tier 1, thinking_level=low) on 2026-12-20 and saved under `records_live/` (90 tool calls, 58 model calls, 0 errors; handled 1 · needs_confirmation 2 · hold 2 · silent 2).
+
+### Live model run — 2026-12-20
+
+The same seven events were run with `--mode live`. It uses the same `run_event` and the same `ledger.json` as the replay records; only the model is the real API.
+
+- Model: `google_genai:gemini-3.1-pro-preview` (Gemini API paid Tier 1, thinking_level=low)
+- Records: [records_live/](records_live) · figures: [build/facts_live.json](build/facts_live.json)
+- Result: handled 1 · needs_confirmation 2 · hold 2 · silent 2 · 90 tool calls · 58 model calls · 0 errors
+- Against `expected` in the replay records: 01, 02 and 07 match; on 03, 04, 05 and 06 the model stopped more conservatively at an approval request or hold.
 
 | File | Case | Decision | Tool calls | Output |
 |---|---|---|---:|---|
@@ -282,7 +292,7 @@ Like a nutrition label, each claim of this submission carries a grade. The label
 
 - Time saved on real institutional data (25–40 min → 30 s): estimate on synthetic data, not measured
 - Integration success rate with real mail and calendar systems: sandbox adapter only, not integrated
-- Judgement accuracy of free reasoning (`--mode live`): no sample run yet
+- Judgement accuracy of free reasoning (`--mode live`): one 7-event live run on 2026-12-20 (Gemini 3.1 Pro) — a single sample, so we do not claim an accuracy figure
 
 ### Retracted and held items (3 reviewed: 2 corrected, 1 held, 0 withdrawn)
 
@@ -329,7 +339,7 @@ python -m archive_keeper.cli day --mode live --model anthropic:claude-sonnet-4-5
 |---|---|
 | Synthetic data | All names, organisations and document numbers are fictional (Hanbit Archives); no real record is included |
 | Sandbox adapters | Sending goes to `outbox/*.eml` and calendar confirmation to `artifacts/*.ics`. Real systems need adapter replacement, not included here |
-| Replay decisions | Model response order follows `scenarios/`. Free reasoning is only in `--mode live`, and no live run is included here |
+| Replay decisions | Model response order follows `scenarios/`. Free reasoning is only in `--mode live` — 7 live records from 2026-12-20 are in `records_live/` |
 | Attachments | PDF and HWP attachments are referenced by name only. Parsing a quote document is out of scope |
 | Approval UI | The approver is set in the scenario file. A real app or messenger approval button is a next step |
 | Local sLLM | An OpenAI-compatible local endpoint (`ARCHIVE_KEEPER_BASE_URL`) is coded and documented in `docs/OFFLINE_LOCAL_SLLM.md`, but was not executed |
@@ -343,5 +353,5 @@ python -m archive_keeper.cli day --mode live --model anthropic:claude-sonnet-4-5
 ### What was not verified
 
 - **Narration audio**: no person listened to the synthesised audio to check pronunciation or intonation. Video length (under 3 minutes), file size (under 2 MB), no silence longer than 1 second, and subtitles matching the narration sentences were checked with `ffprobe`, `silencedetect` and the build script.
-- **Live model run**: only `--mode replay` run records exist; accuracy of `--mode live` judgement was not measured.
+- **Live model run**: the seven events were run once with a live model (`google_genai:gemini-3.1-pro-preview`) on 2026-12-20 (`records_live/`), but a single sample does not establish accuracy.
 - **Institutional integration**: mail, calendar and document management were exercised only with sandbox adapters.
