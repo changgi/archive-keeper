@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 590" width="1120" height="590" font-family="'Noto Sans KR','Noto Sans CJK KR',sans-serif">
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#64748b"/></marker></defs>
+<rect x="0" y="0" width="1120" height="590" fill="#f8fafc"/>
+<rect x="20" y="18" width="330" height="66" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="185" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">User profile</text>
+<text x="185" y="69" text-anchor="middle" font-size="14" fill="#475569">profile.yaml</text>
+<line x1="185" y1="84" x2="185" y2="110" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="395" y="18" width="330" height="66" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="560" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Record index</text>
+<text x="560" y="69" text-anchor="middle" font-size="14" fill="#475569">records/ 15 files</text>
+<line x1="560" y1="84" x2="560" y2="110" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="770" y="18" width="330" height="66" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="935" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Events</text>
+<text x="935" y="69" text-anchor="middle" font-size="14" fill="#475569">events/ 7 items</text>
+<line x1="935" y1="84" x2="935" y2="110" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="20" y="112" width="1080" height="284" rx="14" fill="#ffffff" stroke="#1e40af" stroke-width="2"/>
+<rect x="20" y="112" width="1080" height="40" rx="14" fill="#1e40af"/>
+<text x="40" y="139" font-size="18" font-weight="700" fill="#ffffff">Deep Agents (create_deep_agent)</text>
+<text x="1070" y="139" text-anchor="end" font-size="15" fill="#dbeafe">Plan  write_todos</text>
+<rect x="40" y="168" width="140" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="110" y="195" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">Read 8</text>
+<text x="196" y="195" font-size="14.5" fill="#1e293b">read_event · list_inbox · check_materiality · search_archive · get_record · get_profile · get_memory_notes · read_calendar</text>
+<rect x="40" y="226" width="140" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="110" y="253" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">Calculate 3</text>
+<text x="196" y="253" font-size="14.5" fill="#1e293b">check_budget · check_deadline · check_eligibility</text>
+<rect x="40" y="284" width="140" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="110" y="311" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">Write 3</text>
+<text x="196" y="311" font-size="14.5" fill="#1e293b">save_artifact · prepare_approval_doc · record_decision</text>
+<rect x="40" y="336" width="620" height="46" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="56" y="355" font-size="15" font-weight="700" fill="#92400e">HumanInTheLoop approval gate  interrupt</text>
+<text x="56" y="375" font-size="13" fill="#92400e">approve → run   reject → not run, alternative output</text>
+<rect x="676" y="336" width="404" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="692" y="355" font-size="14" font-weight="700" fill="#334155">External 2 (behind approval gate)</text>
+<text x="692" y="375" font-size="13" fill="#475569">send_email · confirm_calendar</text>
+<line x1="185" y1="396" x2="185" y2="424" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="20" y="426" width="330" height="78" rx="10" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.5"/>
+<text x="185" y="458" text-anchor="middle" font-size="17" font-weight="700" fill="#14532d">Outputs</text>
+<text x="185" y="484" text-anchor="middle" font-size="13" fill="#166534">approval request · schedule (ICS) · checklist · reply draft</text>
+<line x1="560" y1="396" x2="560" y2="424" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="395" y="426" width="330" height="78" rx="10" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.5"/>
+<text x="560" y="458" text-anchor="middle" font-size="17" font-weight="700" fill="#14532d">ledger.json</text>
+<text x="560" y="484" text-anchor="middle" font-size="13" fill="#166534">thread state · decisions · approvals</text>
+<line x1="935" y1="396" x2="935" y2="424" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="770" y="426" width="330" height="78" rx="10" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.5"/>
+<text x="935" y="458" text-anchor="middle" font-size="17" font-weight="700" fill="#14532d">trace.json · trace.md</text>
+<text x="935" y="484" text-anchor="middle" font-size="13" fill="#166534">run record in LangSmith run tree format</text>
+<text x="560" y="546" text-anchor="middle" font-size="15" fill="#475569">Replay mode: only model responses are scripted. Tool calls, calculations, the approval gate, outputs and records run in real code.</text>
+</svg>

@@ -54,6 +54,6 @@ export ARCHIVE_KEEPER_MODEL=openai:EXAONE-3.5-7.8B-Instruct
 
 ## 5. 이 문서의 검증 상태
 
-- 원격 모델 3종(Anthropic·OpenAI·Google)으로 `--mode live` 를 실행한 기록은 `outputs/` 와 LangSmith trace 에 있습니다.
+- 이 저장소의 `outputs/` 에 있는 실행 기록(7건과 프로필 비교 2건)은 모두 `--mode replay`(재현 모드, 모델 호출 0회)입니다. `--mode live` 실행 기록은 포함되어 있지 않으며, `docs/claims.json` 에도 «자유 추론 모드(--mode live)의 판단 정확도 — 표본 실행이 아직 없음»으로 측정불가 처리했습니다.
 - **로컬 경로는 구성 예시입니다.** 이 저장소를 만든 환경에는 GPU·모델 파일이 없어 실제로 돌려 보지 못했습니다.
   기관 망에서 처음 돌릴 때는 `--mode replay` 로 산출물 형식을 먼저 확인하고, `--mode live` 로 도구 호출이 되는지 1건만 시험하는 순서를 권합니다.

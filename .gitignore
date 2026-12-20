@@ -5,6 +5,9 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 build/
+# 제출 자료의 빌드 스크립트·장면 계획·그림은 저장소에 포함한다
+!submissions/langchain-personal-agent-2026/build/
+.video-work/
 
 # 서명 키는 공개 저장소에 두지 않는다
 docs/evidence/evidence.key

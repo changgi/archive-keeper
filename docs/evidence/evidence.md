@@ -6,9 +6,9 @@
 
 | 단계 | 시각 | 내용 | 해시(앞 12) |
 |---|---|---|---|
-| 1 check | 2026-12-15T04:41:38 | frame 통과, bench 통과, offline 통과 | `b635fedbb794` |
-| 2 fix | 2026-12-15T04:41:38 | 틀 0개 · 제안만 | `fc570ab3235e` |
-| 3 recheck | 2026-12-15T04:41:38 | frame 통과, bench 통과, offline 통과 | `4fc4d5ffdaca` |
+| 1 check | 2026-12-20T16:00:26 | frame 통과, bench 통과, offline 통과 | `32f0a5c933d3` |
+| 2 fix | 2026-12-20T16:00:26 | 틀 0개 · 제안만 | `b65437052fc5` |
+| 3 recheck | 2026-12-20T16:00:26 | frame 통과, bench 통과, offline 통과 | `5b51b6d21488` |
 
 ## 검증
 

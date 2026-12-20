@@ -1,0 +1,125 @@
+{
+  "ok": true,
+  "mode": "replay",
+  "now": "2026-12-09T12:00:00+09:00",
+  "checks": [
+    {
+      "name": "cli day exit 0",
+      "ok": true,
+      "detail": "  · evt-1209-007     silent     침묵(개입하지 않음) — 월간 뉴스레터로, 사용자가 이미 구독 중인 일반 정보. 이번 호에 일정·계약·공모 관련 새 정보 없음"
+    },
+    {
+      "name": "cli compare exit 0",
+      "ok": true
+    },
+    {
+      "name": "01-evt-1209-001 handled",
+      "ok": true,
+      "detail": {
+        "action": "handled",
+        "artifacts": [
+          "artifacts/결재요청_교육_교재_인쇄_계약금액_변경_890_000원_1_240_000원_.md",
+          "drafts/회신초안_한빛인쇄_수정견적.md"
+        ],
+        "outbox_files": 0
+      }
+    },
+    {
+      "name": "02-evt-1209-002 silent",
+      "ok": true,
+      "detail": {
+        "action": "silent",
+        "artifacts": [],
+        "outbox_files": 0
+      }
+    },
+    {
+      "name": "03-evt-1209-003 handled",
+      "ok": true,
+      "detail": {
+        "action": "handled",
+        "artifacts": [
+          "artifacts/일정변경점_20261211_교육운영회의.md"
+        ],
+        "outbox_files": 0
+      }
+    },
+    {
+      "name": "04-evt-1209-004 handled",
+      "ok": true,
+      "detail": {
+        "action": "handled",
+        "artifacts": [
+          "artifacts/제출체크리스트_교육콘텐츠공모전.md"
+        ],
+        "outbox_files": 0
+      }
+    },
+    {
+      "name": "05-evt-1209-005 handled",
+      "ok": true,
+      "detail": {
+        "action": "handled",
+        "artifacts": [
+          "drafts/회신초안_한빛교육원_자료사용.md"
+        ],
+        "outbox_files": 1
+      }
+    },
+    {
+      "name": "06-evt-1209-006 rejected",
+      "ok": true,
+      "detail": {
+        "action": "rejected",
+        "artifacts": [
+          "drafts/회신초안_한빛시기록관_자료협조.md",
+          "artifacts/결재요청_한빛시기록관_자료제공.md"
+        ],
+        "outbox_files": 0
+      }
+    },
+    {
+      "name": "07-evt-1209-007 silent",
+      "ok": true,
+      "detail": {
+        "action": "silent",
+        "artifacts": [],
+        "outbox_files": 0
+      }
+    },
+    {
+      "name": "03 ICS created after calendar approval",
+      "ok": true
+    },
+    {
+      "name": "profile A over limit -> approval request",
+      "ok": true
+    },
+    {
+      "name": "profile B within limit -> purchase order draft",
+      "ok": true
+    },
+    {
+      "name": "pytest",
+      "ok": true,
+      "detail": {
+        "passed": 14,
+        "failed": 0
+      }
+    },
+    {
+      "name": "records >= 5",
+      "ok": true,
+      "detail": [
+        "01-act.json",
+        "02-silent.json",
+        "03-act.json",
+        "04-act.json",
+        "05-act.json",
+        "06-rejected.json",
+        "07-silent.json",
+        "b1-act.json"
+      ]
+    }
+  ]
+}

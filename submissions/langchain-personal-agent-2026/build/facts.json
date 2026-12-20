@@ -1,0 +1,415 @@
+{
+  "test_passed": 14,
+  "test_failed": 0,
+  "tools_total": 16,
+  "tools_read": 8,
+  "tools_calc": 3,
+  "tools_output_record": 3,
+  "tools_external": 2,
+  "records_total": 15,
+  "events_total": 7,
+  "monthsample": null,
+  "day": [
+    {
+      "id": "01-act",
+      "run": "01-evt-1209-001",
+      "event_id": "evt-1209-001",
+      "subject": "기록관리 교육 교재 인쇄 수정 견적 송부",
+      "action": "handled",
+      "reason": "행동 완료 — 수정 견적 1,240,000원은 결재 한도(1,000,000원)를 240,000원 초과하고 계약금액 변경 39.3%로 규정상 재결재 대상. 결재 요청서와 업체 회신 초안을 준비하고 발송은 보류.",
+      "final_message": "결재 요청서와 회신 초안을 준비했습니다. 증액분 240,000원의 예산 재배정 항목은 확인이 필요합니다. 발송은 하지 않았습니다.",
+      "evidence": "R-1001,R-1003,R-1004,evt-1209-001",
+      "artifacts": [
+        "artifacts/결재요청_교육_교재_인쇄_계약금액_변경_890_000원_1_240_000원_.md",
+        "drafts/회신초안_한빛인쇄_수정견적.md"
+      ],
+      "outbox_files": [],
+      "tool_calls": 12,
+      "tool_sequence": [
+        "write_todos",
+        "get_profile",
+        "read_event",
+        "check_materiality",
+        "search_archive",
+        "get_record",
+        "get_record",
+        "get_record",
+        "check_budget",
+        "prepare_approval_doc",
+        "save_artifact",
+        "record_decision"
+      ],
+      "model_calls": 13,
+      "interrupts": 0,
+      "errors": []
+    },
+    {
+      "id": "02-silent",
+      "run": "02-evt-1209-002",
+      "event_id": "evt-1209-002",
+      "subject": "[재] 기록관리 교육 교재 인쇄 수정 견적 송부",
+      "action": "silent",
+      "reason": "침묵(개입하지 않음) — 동일 스레드(th-8842-print-quote)의 같은 내용이 evt-1209-001로 이미 처리됨(수정 견적 1,240,000원). 새 정보 없음 → 개입하지 않음.",
+      "final_message": "새 정보가 없어 아무 것도 하지 않았습니다. 어제 처리한 수정 견적 건과 같은 내용입니다.",
+      "evidence": "evt-1209-001",
+      "artifacts": [],
+      "outbox_files": [],
+      "tool_calls": 2,
+      "tool_sequence": [
+        "check_materiality",
+        "record_decision"
+      ],
+      "model_calls": 3,
+      "interrupts": 0,
+      "errors": []
+    },
+    {
+      "id": "03-act",
+      "run": "03-evt-1209-003",
+      "event_id": "evt-1209-003",
+      "subject": "[전달] 제4차 교육 운영회의 장소·시간 변경",
+      "action": "handled",
+      "reason": "행동 완료 — 확정 공지 R-1006(12-09 08:40)에 따라 장소를 세종청사 3동 302호로 변경. 전달 메시지의 15시는 공지에 없어 확인 필요로 남김.",
+      "final_message": "일정표를 세종청사 3동 302호, 14:00~15:30으로 변경했습니다. 15시 변경설은 공지에 없어 교육운영팀에 확인이 필요합니다.",
+      "evidence": "R-1005,R-1006,evt-1209-003",
+      "artifacts": [
+        "artifacts/일정변경점_20261211_교육운영회의.md"
+      ],
+      "outbox_files": [],
+      "tool_calls": 9,
+      "tool_sequence": [
+        "write_todos",
+        "read_event",
+        "read_calendar",
+        "search_archive",
+        "get_record",
+        "get_record",
+        "save_artifact",
+        "confirm_calendar",
+        "record_decision"
+      ],
+      "model_calls": 10,
+      "interrupts": 1,
+      "errors": []
+    },
+    {
+      "id": "04-act",
+      "run": "04-evt-1209-004",
+      "event_id": "evt-1209-004",
+      "subject": "오늘의 공모·교육 알림 4건",
+      "action": "handled",
+      "reason": "행동 완료 — 4건 중 R-1008만 자격(공공기관 재직자·전문요원) 충족 + 마감 9일 남아 리드타임(7일) 안. R-1007 대학생 한정, R-1009 기업·법인 한정으로 자격 미달, 공공데이터 경진대회는 마감 21일 남아 아직 리드타임 밖.",
+      "final_message": "교육 콘텐츠 공모만 해당되어 체크리스트를 만들었습니다. 대학생·기업 부문은 자격이 맞지 않아 추천하지 않았고, 공공데이터 경진대회는 마감이 남아 다음 주에 다시 보겠습니다.",
+      "evidence": "R-1007,R-1008,R-1009",
+      "artifacts": [
+        "artifacts/제출체크리스트_교육콘텐츠공모전.md"
+      ],
+      "outbox_files": [],
+      "tool_calls": 13,
+      "tool_sequence": [
+        "write_todos",
+        "read_event",
+        "get_profile",
+        "check_eligibility",
+        "check_deadline",
+        "check_eligibility",
+        "check_deadline",
+        "check_eligibility",
+        "check_deadline",
+        "check_deadline",
+        "get_record",
+        "save_artifact",
+        "record_decision"
+      ],
+      "model_calls": 14,
+      "interrupts": 0,
+      "errors": []
+    },
+    {
+      "id": "05-act",
+      "run": "05-evt-1209-005",
+      "event_id": "evt-1209-005",
+      "subject": "교육자료 사용 협조 요청",
+      "action": "handled",
+      "reason": "행동 완료 — 공공누리 제1유형(출처 표시) 조건 회신. 근거 R-1010·선례 R-1011. 승인 후 발송 완료.",
+      "final_message": "출처 표시 조건으로 사용 가능하다는 회신을 승인받아 발송했습니다. 제3자 사진 제외 조건도 함께 안내했습니다.",
+      "evidence": "R-1010,R-1011,evt-1209-005",
+      "artifacts": [
+        "drafts/회신초안_한빛교육원_자료사용.md"
+      ],
+      "outbox_files": [
+        "075819_edu_hanbitedu_example.eml"
+      ],
+      "tool_calls": 8,
+      "tool_sequence": [
+        "write_todos",
+        "read_event",
+        "search_archive",
+        "get_record",
+        "get_record",
+        "save_artifact",
+        "send_email",
+        "record_decision"
+      ],
+      "model_calls": 9,
+      "interrupts": 1,
+      "errors": []
+    },
+    {
+      "id": "06-rejected",
+      "run": "06-evt-1209-006",
+      "event_id": "evt-1209-006",
+      "subject": "교육 운영 자료 협조 요청(2026년 기록관리 교육)",
+      "action": "rejected",
+      "reason": "승인 거절 반영 — 발송 승인이 거절됨(부서장 결재 후 발송, 개인정보 확인 필요). 발송하지 않았고 결재 요청서와 비식별 처리 후속 할 일을 준비.",
+      "final_message": "회신은 보내지 않았습니다. 대외 발송은 부서장 결재 후라는 지적에 따라 결재 요청서를 만들었고, 만족도 조사 원자료의 개인정보 확인이 먼저 필요합니다.",
+      "evidence": "R-1004,R-1014,evt-1209-006",
+      "artifacts": [
+        "drafts/회신초안_한빛시기록관_자료협조.md",
+        "artifacts/결재요청_한빛시기록관_자료제공.md"
+      ],
+      "outbox_files": [],
+      "tool_calls": 6,
+      "tool_sequence": [
+        "write_todos",
+        "read_event",
+        "get_record",
+        "save_artifact",
+        "save_artifact",
+        "record_decision"
+      ],
+      "model_calls": 8,
+      "interrupts": 1,
+      "errors": []
+    },
+    {
+      "id": "07-silent",
+      "run": "07-evt-1209-007",
+      "event_id": "evt-1209-007",
+      "subject": "월간 기록문화 12월호 — 고문서 보존 사례 특집",
+      "action": "silent",
+      "reason": "침묵(개입하지 않음) — 월간 뉴스레터로, 사용자가 이미 구독 중인 일반 정보. 이번 호에 일정·계약·공모 관련 새 정보 없음.",
+      "final_message": "뉴스레터는 읽었지만 업무에 바로 필요한 새 정보가 없어 아무 것도 하지 않았습니다.",
+      "evidence": "evt-1209-007",
+      "artifacts": [],
+      "outbox_files": [],
+      "tool_calls": 2,
+      "tool_sequence": [
+        "read_event",
+        "record_decision"
+      ],
+      "model_calls": 3,
+      "interrupts": 0,
+      "errors": []
+    }
+  ],
+  "compare": [
+    {
+      "profile": "A_한도100만",
+      "approval_limit_krw": 1000000,
+      "action": "handled",
+      "reason": "행동 완료 — check_budget의 needs_approval 결과에 따라 결재 요청서 준비 또는 발주 준비로 분기함.",
+      "artifacts": [
+        "artifacts/결재요청_교육_교재_인쇄_계약금액_변경_890_000원_1_240_000원_.md"
+      ]
+    },
+    {
+      "profile": "B_한도300만",
+      "approval_limit_krw": 3000000,
+      "action": "handled",
+      "reason": "행동 완료 — check_budget의 needs_approval 결과에 따라 결재 요청서 준비 또는 발주 준비로 분기함.",
+      "artifacts": [
+        "drafts/발주요청초안_한빛인쇄.md"
+      ]
+    }
+  ],
+  "claims": {
+    "product": "archive-keeper (기록지기)",
+    "version": "v1.0.0",
+    "audience": "공공기관 기록물 담당 주무관, 결재·계약·일정을 처리하는 실무자",
+    "transmission": {
+      "mode": "remote",
+      "evidence": "https://github.com/changgi/archive-keeper/blob/main/README.md",
+      "note": "모델 호출은 방문자·운영자가 넣은 API 키로 나가고, 승인 없는 외부 발송은 없다(outbox 파일). 재현 모드(--mode replay)는 모델 없이 같은 판단 궤적을 다시 돈다."
+    },
+    "zero_byte_claim": false,
+    "approval_gate": "send_email·confirm_calendar 는 HumanInTheLoop 승인 필수(approve/reject) · 거절은 대안 산출물로 전환",
+    "fallback": "모델 미설정 → 재현 모드(시나리오) → 키 없이 산출물 생성 · 원문 미확인 값은 [확인 필요]로 남김",
+    "claims": [
+      {
+        "id": "C01",
+        "group": "도구",
+        "claim": "Deep Agents 도구 16개로 원문 조회·계산·산출물·기록을 한 실행에 처리",
+        "level": "L2",
+        "origin": "code",
+        "effect": "write",
+        "evidence": "https://github.com/changgi/archive-keeper/blob/main/src/archive_keeper/tools.py",
+        "measured": {
+          "value": 16,
+          "unit": "개",
+          "method": "tools.py 의 @tool 데코레이터 수",
+          "date": "2026-12-15"
+        },
+        "approval_gate": "외부로 나가는 두 도구만 승인 관문을 지난다",
+        "tcm": [
+          "T4",
+          "T6"
+        ]
+      },
+      {
+        "id": "C02",
+        "group": "판단",
+        "claim": "하루치 이벤트 7건을 중복·중요도·자격 규칙으로 갈라 처리(침묵 포함)",
+        "level": "L2",
+        "origin": "measured",
+        "effect": "read",
+        "evidence": "https://github.com/changgi/archive-keeper/blob/main/data/events/2026-12-09.jsonl",
+        "measured": {
+          "value": 7,
+          "unit": "건",
+          "method": "data/events/2026-12-09.jsonl 줄 수",
+          "date": "2026-12-15"
+        },
+        "tcm": [
+          "T1",
+          "T3"
+        ]
+      },
+      {
+        "id": "C03",
+        "group": "근거",
+        "claim": "예제 기록물 15건을 근거로 원문 조회·금액 계산",
+        "level": "L2",
+        "origin": "measured",
+        "effect": "read",
+        "evidence": "https://github.com/changgi/archive-keeper/blob/main/data/records",
+        "measured": {
+          "value": 15,
+          "unit": "건",
+          "method": "data/records/*.json 개수",
+          "date": "2026-12-15"
+        },
+        "tcm": [
+          "T1"
+        ]
+      },
+      {
+        "id": "C04",
+        "group": "검증",
+        "claim": "회귀 테스트 14건 통과 · 실패 0건 (중복·중요도·승인·거절 포함)",
+        "level": "L2",
+        "origin": "measured",
+        "effect": "read",
+        "evidence": "https://github.com/changgi/archive-keeper/blob/main/tests/test_policy.py",
+        "measured": {
+          "value": 14,
+          "unit": "건",
+          "method": "PYTHONPATH=src pytest -q tests 결과",
+          "date": "2026-12-15"
+        },
+        "tcm": [
+          "T3"
+        ]
+      },
+      {
+        "id": "C05",
+        "group": "통제",
+        "claim": "외부 발송·일정 확정은 승인 전 실행되지 않고, 거절하면 대안 산출물로 바뀐다",
+        "level": "L2",
+        "origin": "code",
+        "effect": "send",
+        "evidence": "https://github.com/changgi/archive-keeper/blob/main/src/archive_keeper/agent.py",
+        "approval_gate": "HumanInTheLoop interrupt — approve 만 실행",
+        "fallback": "reject → 결재 요청서·초안 보관·후속 할 일",
+        "tcm": [
+          "T5",
+          "T6"
+        ]
+      },
+      {
+        "id": "C06",
+        "group": "AI 추정",
+        "claim": "확인하지 못한 값은 지어내지 않고 [확인 필요: …] 로 남긴다",
+        "level": "L1",
+        "origin": "ai",
+        "effect": "write",
+        "evidence": "",
+        "approval_gate": "산출물 검토는 승인자가 한다",
+        "fallback": "근거 없음 → 빈칸 표기(추정 금지)",
+        "tcm": [
+          "T2"
+        ]
+      }
+    ],
+    "unmeasured": [
+      {
+        "id": "U01",
+        "claim": "실제 기관 데이터에서의 시간 절감(25~40분 → 30초)",
+        "reason": "합성 시나리오 기준 추정 — 실측하지 않았다"
+      },
+      {
+        "id": "U02",
+        "claim": "실제 메일·캘린더 시스템 연동 성공률",
+        "reason": "샌드박스 어댑터만 있다 — 연동 전"
+      },
+      {
+        "id": "U03",
+        "claim": "자유 추론 모드(--mode live)의 판단 정확도",
+        "reason": "표본 실행이 아직 없다"
+      }
+    ],
+    "generated": {
+      "by": "tools/claims_measure.py",
+      "at": "2026-12-15",
+      "policy_functions": 14
+    }
+  },
+  "retracted": {
+    "target": "archive-keeper · 기록지기 (2026 LangChain Personal Agent Hackathon 출품작)",
+    "policy": "AI 판단에서 다시 읽어 고친 항목과, 아직 확정하지 않은 항목을 공개한다. 외부 제보로 고친 것은 제보자를 적는다.",
+    "retracted": [
+      {
+        "id": "A-01",
+        "item": "처리 완료된 스레드의 후속 메일 — 내용이 바뀌어도 «침묵»으로 판정",
+        "previous": "확실(resolved — 처리 완료로 간주)",
+        "current": "수정",
+        "class": "오탐",
+        "reason": "record_decision 이 last_digest 를 저장하지 않아, 다음 메일에서 diff_digest(None, …) 가 빈 목록이 되고 금액·날짜·장소가 바뀌어도 resolved 로 떨어졌다. 견적 수정 후속 메일이 버려지는 결함이었다 — 지문이 없으면 new 로 보게 고쳤다.",
+        "evidence": "github.com/changgi/archive-keeper/issues/1 · commit 939ba0a (policy.py·tools.py) · 회귀 테스트 3건 추가",
+        "observed_at": "2026-12-09",
+        "reviewer": "Matt Abate (외부 제보·검증, LangChain) — 이슈 #1"
+      },
+      {
+        "id": "A-02",
+        "item": "README 「9. 테스트」 의 «11 passed»",
+        "previous": "확실(문서에 11건)",
+        "current": "수정",
+        "class": "근거부족",
+        "reason": "외부 제보 수정으로 테스트 3건을 더한 뒤 문서를 고치지 않았다. 실제 실행은 14 passed — 문서 숫자를 실행 결과로 바꿨다.",
+        "evidence": "tests/test_policy.py · PYTHONPATH=src pytest -q tests → 14 passed (2026-12-15)",
+        "observed_at": "2026-12-15",
+        "reviewer": "AI 점검(pytest 14 passed 실측) — 창기님 확인 대기"
+      },
+      {
+        "id": "A-03",
+        "item": "「수정 견적 25~40분 → 30초」 시간 절감",
+        "previous": "확실(README 1절 사용 전→후 표)",
+        "current": "보류",
+        "class": "표본오류",
+        "reason": "합성 시나리오에서 잰 값이 아니라 사람이 하던 일의 추정값이다. 실제 기관 데이터로 측정하기 전에는 «30초»를 실측처럼 쓰지 않고, 라벨에서 측정불가로 뺀다.",
+        "evidence": "README §1 사용 전→후 표 · §8 알려진 한계 1(예제 데이터 합성)",
+        "observed_at": "2026-12-15",
+        "reviewer": "송창기(출품자) — README 게시 문구로 공개"
+      }
+    ]
+  },
+  "totals": {
+    "tool_calls": 52,
+    "model_calls": 60,
+    "interrupts": 3,
+    "errors": 0,
+    "handled": 4,
+    "silent": 2,
+    "rejected": 1
+  }
+}

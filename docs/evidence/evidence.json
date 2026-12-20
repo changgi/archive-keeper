@@ -16,8 +16,8 @@
     {
       "n": 1,
       "name": "check",
-      "at": "2026-12-15T04:41:38",
-      "target_sha256": "36ecddc6f084e6ffc046ed8d36e744f139204ead59ffa4e872f7e59531ddc086",
+      "at": "2026-12-20T16:00:26",
+      "target_sha256": "e9724162ba79a8f2d83f3064f1449cdbd3e284ad776040d33f0d9050f9607541",
       "result": {
         "file": "README.md",
         "score": 100.0,
@@ -46,24 +46,24 @@
         ]
       },
       "prev": "",
-      "hash": "b635fedbb7948dcd21dd62fcfedd2159d7700862faa1d97548c730c3a1ec7a6a"
+      "hash": "32f0a5c933d3efeb3b6f512163d718d1e49d5c4f20f1ce9a16d42ca9f42ac5ee"
     },
     {
       "n": 2,
       "name": "fix",
-      "at": "2026-12-15T04:41:38",
+      "at": "2026-12-20T16:00:26",
       "applied": false,
       "plan": [],
       "note": "수정 생략(--apply 없음)",
       "backup": "",
-      "prev": "b635fedbb7948dcd21dd62fcfedd2159d7700862faa1d97548c730c3a1ec7a6a",
-      "hash": "fc570ab3235e3f59def641a25a4348f7fe43626e6a2cdcca3fb490bf7dbbf2ec"
+      "prev": "32f0a5c933d3efeb3b6f512163d718d1e49d5c4f20f1ce9a16d42ca9f42ac5ee",
+      "hash": "b65437052fc5aaf0503358bc410524f369bd6f9da76bd28953ea8d2e0cfcc637"
     },
     {
       "n": 3,
       "name": "recheck",
-      "at": "2026-12-15T04:41:38",
-      "target_sha256": "36ecddc6f084e6ffc046ed8d36e744f139204ead59ffa4e872f7e59531ddc086",
+      "at": "2026-12-20T16:00:26",
+      "target_sha256": "e9724162ba79a8f2d83f3064f1449cdbd3e284ad776040d33f0d9050f9607541",
       "result": {
         "file": "README.md",
         "score": 100.0,
@@ -91,14 +91,14 @@
           }
         ]
       },
-      "prev": "fc570ab3235e3f59def641a25a4348f7fe43626e6a2cdcca3fb490bf7dbbf2ec",
-      "hash": "4fc4d5ffdacabd883ffc4fef8799367372ac4434c0ca1440c67917236875e994"
+      "prev": "b65437052fc5aaf0503358bc410524f369bd6f9da76bd28953ea8d2e0cfcc637",
+      "hash": "5b51b6d21488a1256e4d1d620d0b5e759ef4fc6ca29331ad91c8bcfcde34de9e"
     }
   ],
   "outcome": "resolved",
   "signature": {
     "alg": "HMAC-SHA256",
     "key_fingerprint": "8bdd53c4ed220bfe",
-    "value": "db1dc6a60ffa1ddda74565274c3f02f2cd571651fe44b2cc2a51c0b88bc5f1c9"
+    "value": "d056194eb923f8ee18629a0bd7cb7846ab66ad6610099f5176175a17b3166fd9"
   }
 }

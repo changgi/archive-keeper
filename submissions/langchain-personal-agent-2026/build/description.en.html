@@ -1,0 +1,265 @@
+<!doctype html><html lang="en" class="en"><head><meta charset="utf-8"><title>Archive Keeper — description (en)</title><style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Noto Sans KR", "Noto Sans CJK KR", "Liberation Sans", sans-serif; color: #1e293b;
+       font-size: 12px; line-height: 1.54; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 794px; height: 1123px; padding: 42px 54px 46px; position: relative; overflow: hidden;
+        page-break-after: always; background: #ffffff; }
+body.en { font-size: 11.2px; line-height: 1.48; }
+.page:last-child { page-break-after: auto; }
+.kicker { font-size: 11.5px; letter-spacing: .06em; color: #2563eb; font-weight: 700; margin-bottom: 4px; }
+h1.title { font-size: 25.5px; line-height: 1.22; margin: 0 0 7px; color: #0f172a; letter-spacing: -0.01em; }
+.lede { font-size: 12.5px; color: #334155; margin: 0 0 10px; }
+h2 { font-size: 14.2px; margin: 13px 0 5px; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 8px; }
+h3 { font-size: 12.2px; margin: 9px 0 3px; color: #1e3a8a; }
+p { margin: 0 0 7px; }
+ul, ol { margin: 3px 0 6px; padding-left: 19px; }
+li { margin-bottom: 2px; }
+table { width: 100%; border-collapse: collapse; margin: 4px 0 7px; font-size: 10.4px; line-height: 1.44; }
+th { background: #eff6ff; color: #1e3a8a; font-weight: 700; text-align: left; padding: 4px 7px; border-bottom: 1.5px solid #93c5fd; }
+td { padding: 4px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+tr:nth-child(even) td { background: #f8fafc; }
+table.kv td:first-child { width: 100px; }
+table.kv td:first-child b { color: #1e3a8a; }
+.chip { display: inline-block; padding: 1px 8px; border-radius: 99px; font-size: 10.3px; font-weight: 700;
+        background: #dcfce7; color: #166534; white-space: nowrap; }
+.chip.warn { background: #fef3c7; color: #92400e; }
+.chip.gray { background: #e2e8f0; color: #334155; }
+.chip.blue { background: #dbeafe; color: #1e40af; }
+.chip.red { background: #fee2e2; color: #991b1b; }
+.callout { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 11px; margin: 6px 0 7px; }
+.callout.blue { background: #eff6ff; border-color: #bfdbfe; }
+.callout.amber { background: #fffbeb; border-color: #fde68a; }
+.callout .q { font-weight: 700; color: #0f172a; font-size: 12.4px; margin-bottom: 4px; }
+.callout p { margin-bottom: 3px; }
+pre { background: #0f172a; color: #e2e8f0; border-radius: 8px; padding: 7px 10px; font-size: 9.8px; line-height: 1.48;
+      font-family: "Noto Sans Mono CJK KR", "Liberation Mono", monospace; white-space: pre-wrap; margin: 4px 0 7px; }
+pre.light { background: #f8fafc; color: #0f172a; border: 1px solid #cbd5e1; }
+code { font-family: "Noto Sans Mono CJK KR", "Liberation Mono", monospace; font-size: 10px; background: #f1f5f9; padding: 1px 3px; border-radius: 3px; }
+.foot { position: absolute; left: 54px; right: 54px; bottom: 18px; display: flex; justify-content: space-between;
+        font-size: 9.2px; color: #94a3b8; border-top: 1px solid #e2e8f0; padding-top: 6px; }
+.fig { margin: 4px 0 6px; text-align: center; }
+.fig svg, .fig img { width: 100%; height: auto; display: block; }
+.fig img { border-radius: 8px; border: 1px solid #cbd5e1; }
+.cap { font-size: 10px; color: #64748b; margin-top: 3px; text-align: left; }
+.cover h1 { font-size: 46px; margin: 4px 0 6px; color: #0f172a; letter-spacing: -0.02em; }
+.cover .sub { font-size: 15px; color: #334155; margin-bottom: 16px; line-height: 1.55; }
+.cover .shots { margin: 8px 0 14px; border-radius: 10px; overflow: hidden; border: 1px solid #cbd5e1; }
+.cover .shots img { width: 100%; display: block; }
+.cover table.kv td:first-child { width: 96px; }
+.statement { font-size: 10.6px; color: #64748b; margin-top: 12px; }
+.two { display: flex; gap: 14px; }
+.two > div { flex: 1; }
+.num { font-size: 22px; font-weight: 800; color: #1e40af; line-height: 1.1; }
+.stat { display: flex; gap: 8px; margin: 8px 0 10px; }
+.stat div { flex: 1; border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 9px; background: #f8fafc; }
+.stat .lb { font-size: 9.8px; color: #64748b; }
+.small { font-size: 10.4px; color: #64748b; }
+.checks { columns: 2; column-gap: 22px; font-size: 11px; }
+.checks div { break-inside: avoid; margin-bottom: 2px; }
+.ok { color: #166534; font-weight: 700; }
+</style></head><body class="en"><section class="page cover">
+<div class="kicker">Submission to the 2026 LangChain Personal Agent Hackathon</div>
+<h1>Archive Keeper</h1>
+<div class="sub">A personal agent that reads what arrives today against<br>the original records and the rules, then prepares the next step:<br>approval requests, schedules, checklists and reply drafts</div>
+<div class="shots"><img src="shots/cover-en.png" alt="Actual run output"></div>
+<table class="kv"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td><b>Team</b></td><td>ChanggiChanggi (창기창기)</td></tr><tr><td><b>User</b></td><td>A records officer in a public institution</td></tr><tr><td><b>Core</b></td><td>Source lookup, rule calculation, output generation, approval gate, run records</td></tr><tr><td><b>Built on</b></td><td>LangChain Deep Agents (Python), LangSmith, Python 3.12</td></tr><tr><td><b>Repository</b></td><td>github.com/changgi/archive-keeper</td></tr><tr><td><b>Submission</b></td><td>submissions/langchain-personal-agent-2026</td></tr></tbody></table>
+<div class="statement">This work was prepared as a submission to the 2026 LangChain Personal Agent Hackathon, hosted by LangChain KR and organized by AIFactory.</div>
+<div class="foot"><span>Archive Keeper (Team ChanggiChanggi), submission to the 2026 LangChain Personal Agent Hackathon</span><span>1 / 10</span></div></section><section class="page "><div class="kicker">Archive Keeper · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">Overview</h1>
+<p>Archive Keeper is a personal agent for one person: a records officer who handles contracts, budgets, schedules and external requests in a public institution. Each day it reads the mail, forwarded messages, contest notices and newsletters that arrive, and checks them against the original text, the record index and the user profile to decide whether any action is needed now. When action is needed it writes real deliverables (approval request, schedule with the marked change, submission checklist, reply draft with citations); otherwise it creates nothing and records only the reason. The example uses synthetic data (the fictional Hanbit Archives) and replays seven events from 9 December 2026 in replay mode: 4 produced outputs, 2 stayed silent and 1 reflected a rejected approval.</p>
+<h2>Service summary</h2>
+<table class="kv"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td><b>Main functions</b></td><td>Day replay, source and evidence lookup, duplicate and materiality checks, budget/deadline/eligibility calculation, outputs, approval gate, run records</td></tr><tr><td><b>Input</b></td><td>7 events, 15 indexed records, 2 user profiles</td></tr><tr><td><b>Decision</b></td><td>16 Deep Agents tools (read 8, calculate 3, write 3, external 2) and rules in policy.py</td></tr><tr><td><b>Control</b></td><td>send_email and confirm_calendar run only behind the HumanInTheLoop approval gate. A rejection turns into an alternative output</td></tr><tr><td><b>Reproduce</b></td><td>Replay mode (--mode replay) rebuilds the same decision path and outputs without any API key</td></tr></tbody></table>
+<div class="callout blue">
+  <div class="q">Theme: Can an agent notice what needs to be done without being asked, and prepare a next step that actually helps?</div>
+  <ul>
+    <li>Noticing: event text is compared with earlier decisions (ledger.json). Only new information and material changes are handled; duplicates and newsletters stay silent with a recorded reason.</li>
+    <li>Next step: approval requests, schedules (ICS), checklists and reply drafts, with anything leaving the organisation stopped at the approval gate.</li>
+  </ul>
+</div>
+<h2>How each requirement is implemented</h2>
+<table class=""><thead><tr><th>Requirement</th><th>Implementation</th><th>Page</th></tr></thead><tbody><tr><td>User</td><td>One records officer. Personalised by limits, lead time, eligibility, interests, tone and approval rules</td><td>7</td></tr><tr><td>Input</td><td>7 events for one day and 15 records. Replay mode follows the model responses in scenarios/</td><td>3, 6</td></tr><tr><td>Decision</td><td>Deep Agents calls 16 tools to read the event and evidence; budget, deadline and eligibility are calculated in policy.py</td><td>4, 6</td></tr><tr><td>Output</td><td>Approval request, schedule with marked change and ICS, checklist, reply draft with citations</td><td>5, 8</td></tr><tr><td>Control</td><td>Sending and calendar confirmation run only after approval. A rejection switches to an alternative output</td><td>8</td></tr><tr><td>Records</td><td>ledger.json, trace.json (LangSmith run tree format), trace.md, 8 files under records/</td><td>8, 9</td></tr></tbody></table>
+<h2>Results at a glance</h2>
+<table class="kv"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td><b>Day replay</b></td><td>7 events: action 4, silent 2, rejected 1; 52 tool calls, 60 model calls, 3 approval interrupts, 0 errors</td></tr><tr><td><b>Regression tests</b></td><td>14 passed, 0 failed (pytest, 15 December 2026)</td></tr><tr><td><b>Tools</b></td><td>16 Deep Agents tools (read 8, calculate 3, write 3, external 2)</td></tr><tr><td><b>Source records</b></td><td>15 sample records (contracts, budgets, rules, notices, contests, precedents)</td></tr><tr><td><b>Personalisation</b></td><td>Same revised quote: 1,000,000 KRW limit gives an approval request; 3,000,000 KRW gives a purchase order draft</td></tr><tr><td><b>Trust label</b></td><td>AI-TFL grade B (lowest E), 6 claims, 3 unmeasured, 3 retracted or held</td></tr><tr><td><b>Run records</b></td><td>8 files under records/ (7 for the day, 1 for the comparison), all in replay mode</td></tr></tbody></table>
+<div class="foot"><span>Archive Keeper (Team ChanggiChanggi), submission to the 2026 LangChain Personal Agent Hackathon</span><span>2 / 10</span></div></section><section class="page "><div class="kicker">Archive Keeper · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">Service architecture</h1>
+<p>Archive Keeper is one Python package with a command-line runner. A single agent created with create_deep_agent receives each event and chooses and calls its tools on its own. Numbers such as budget limits, deadlines and eligibility are calculated by policy.py rather than by the language model, and the two tools that leave the organisation sit behind the HumanInTheLoop approval gate.</p>
+<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 590" width="1120" height="590" font-family="'Noto Sans KR','Noto Sans CJK KR',sans-serif">
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#64748b"/></marker></defs>
+<rect x="0" y="0" width="1120" height="590" fill="#f8fafc"/>
+<rect x="20" y="18" width="330" height="66" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="185" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">User profile</text>
+<text x="185" y="69" text-anchor="middle" font-size="14" fill="#475569">profile.yaml</text>
+<line x1="185" y1="84" x2="185" y2="110" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="395" y="18" width="330" height="66" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="560" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Record index</text>
+<text x="560" y="69" text-anchor="middle" font-size="14" fill="#475569">records/ 15 files</text>
+<line x1="560" y1="84" x2="560" y2="110" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="770" y="18" width="330" height="66" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="935" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Events</text>
+<text x="935" y="69" text-anchor="middle" font-size="14" fill="#475569">events/ 7 items</text>
+<line x1="935" y1="84" x2="935" y2="110" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="20" y="112" width="1080" height="284" rx="14" fill="#ffffff" stroke="#1e40af" stroke-width="2"/>
+<rect x="20" y="112" width="1080" height="40" rx="14" fill="#1e40af"/>
+<text x="40" y="139" font-size="18" font-weight="700" fill="#ffffff">Deep Agents (create_deep_agent)</text>
+<text x="1070" y="139" text-anchor="end" font-size="15" fill="#dbeafe">Plan  write_todos</text>
+<rect x="40" y="168" width="140" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="110" y="195" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">Read 8</text>
+<text x="196" y="195" font-size="14.5" fill="#1e293b">read_event · list_inbox · check_materiality · search_archive · get_record · get_profile · get_memory_notes · read_calendar</text>
+<rect x="40" y="226" width="140" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="110" y="253" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">Calculate 3</text>
+<text x="196" y="253" font-size="14.5" fill="#1e293b">check_budget · check_deadline · check_eligibility</text>
+<rect x="40" y="284" width="140" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="110" y="311" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">Write 3</text>
+<text x="196" y="311" font-size="14.5" fill="#1e293b">save_artifact · prepare_approval_doc · record_decision</text>
+<rect x="40" y="336" width="620" height="46" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="56" y="355" font-size="15" font-weight="700" fill="#92400e">HumanInTheLoop approval gate  interrupt</text>
+<text x="56" y="375" font-size="13" fill="#92400e">approve → run   reject → not run, alternative output</text>
+<rect x="676" y="336" width="404" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="692" y="355" font-size="14" font-weight="700" fill="#334155">External 2 (behind approval gate)</text>
+<text x="692" y="375" font-size="13" fill="#475569">send_email · confirm_calendar</text>
+<line x1="185" y1="396" x2="185" y2="424" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="20" y="426" width="330" height="78" rx="10" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.5"/>
+<text x="185" y="458" text-anchor="middle" font-size="17" font-weight="700" fill="#14532d">Outputs</text>
+<text x="185" y="484" text-anchor="middle" font-size="13" fill="#166534">approval request · schedule (ICS) · checklist · reply draft</text>
+<line x1="560" y1="396" x2="560" y2="424" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="395" y="426" width="330" height="78" rx="10" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.5"/>
+<text x="560" y="458" text-anchor="middle" font-size="17" font-weight="700" fill="#14532d">ledger.json</text>
+<text x="560" y="484" text-anchor="middle" font-size="13" fill="#166534">thread state · decisions · approvals</text>
+<line x1="935" y1="396" x2="935" y2="424" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="770" y="426" width="330" height="78" rx="10" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.5"/>
+<text x="935" y="458" text-anchor="middle" font-size="17" font-weight="700" fill="#14532d">trace.json · trace.md</text>
+<text x="935" y="484" text-anchor="middle" font-size="13" fill="#166534">run record in LangSmith run tree format</text>
+<text x="560" y="546" text-anchor="middle" font-size="15" fill="#475569">Replay mode: only model responses are scripted. Tool calls, calculations, the approval gate, outputs and records run in real code.</text>
+</svg><div class="cap">Service diagram. In replay mode only the model responses follow the scenario; everything else is executed by real code.</div></div>
+<h2>Components</h2>
+<table class=""><thead><tr><th>Component</th><th>Role</th><th>File</th></tr></thead><tbody><tr><td>Agent</td><td>Deep Agents assembly, system prompt, interrupt_on approval gate</td><td><code>src/archive_keeper/agent.py</code></td></tr><tr><td>Policy engine</td><td>Fingerprints, duplicate and material change checks, limit/deadline/eligibility calculation (no LLM)</td><td><code>src/archive_keeper/policy.py</code></td></tr><tr><td>16 tools</td><td>Read 8, calculate 3, write 3, external 2</td><td><code>src/archive_keeper/tools.py</code></td></tr><tr><td>Runner</td><td>Day replay, interrupt and resume, result collection, profile comparison</td><td><code>runner.py</code>, <code>cli.py</code></td></tr><tr><td>State</td><td>Atomic storage of thread state, decisions, approvals and sending history (ledger.json)</td><td><code>src/archive_keeper/store.py</code></td></tr><tr><td>Tracing</td><td>LangChain callbacks recorded as trace.json and trace.md in LangSmith run tree format</td><td><code>src/archive_keeper/trace.py</code></td></tr><tr><td>Data</td><td>2 profiles, 15 records, 7 events, 7 replay scenarios</td><td><code>data/</code>, <code>scenarios/</code></td></tr></tbody></table>
+<h2>Processing steps</h2>
+<ol>
+  <li>Receive: read the seven events for the day in <code>data/events</code> in order.</li>
+  <li>Read the original: <code>read_event</code> reads the text; <code>check_materiality</code> checks the thread fingerprint and material change.</li>
+  <li>Evidence: <code>search_archive</code> finds records; <code>get_record</code> reads contracts, budgets, rules and notices.</li>
+  <li>Calculate: <code>check_budget</code> (limit, increase ratio), <code>check_deadline</code> (deadline, lead time), <code>check_eligibility</code> (eligibility).</li>
+  <li>Outputs: <code>prepare_approval_doc</code> writes an approval request; <code>save_artifact</code> writes the schedule (ICS), checklist and reply draft as real files.</li>
+  <li>Approval gate: <code>send_email</code> and <code>confirm_calendar</code> stop at an interrupt; approval runs them, rejection produces an alternative output.</li>
+  <li>Record: <code>record_decision</code> stores the decision and reason; ledger.json and trace.json/trace.md keep the run.</li>
+</ol>
+<div class="foot"><span>Archive Keeper (Team ChanggiChanggi), submission to the 2026 LangChain Personal Agent Hackathon</span><span>3 / 10</span></div></section><section class="page "><div class="kicker">Archive Keeper · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">Use of Deep Agents</h1>
+<p>Archive Keeper is built with LangChain Deep Agents: <code>create_deep_agent</code> supplies the plan, tools, approval gate and checkpointer. The model makes the judgement, while numbers and rules are computed in <code>policy.py</code>, and only the two outbound tools are stopped by <code>interrupt_on</code>. Every run record in this submission was produced with <code>--mode replay</code>: only the model responses are replayed from the scenario files, while tool calls, calculations, the approval gate, outputs and records are all executed by real code.</p>
+<table class=""><thead><tr><th>Feature</th><th>How it is used</th><th>Code</th></tr></thead><tbody><tr><td>create_deep_agent</td><td>Agent name <code>archive-keeper</code>, system prompt, 16 tools, <code>interrupt_on</code>, InMemorySaver checkpointer</td><td><code>agent.py</code></td></tr><tr><td>Planning</td><td>TodoListMiddleware creates and updates the to-do list on each run (<code>write_todos</code>)</td><td><code>agent.py</code></td></tr><tr><td>Tools — read 8</td><td><code>read_event</code>, <code>list_inbox</code>, <code>check_materiality</code>, <code>search_archive</code>, <code>get_record</code>, <code>get_profile</code>, <code>get_memory_notes</code>, <code>read_calendar</code></td><td><code>tools.py</code></td></tr><tr><td>Tools — calculate 3</td><td><code>check_budget</code>, <code>check_deadline</code>, <code>check_eligibility</code></td><td><code>tools.py</code></td></tr><tr><td>Tools — write 3</td><td><code>save_artifact</code>, <code>prepare_approval_doc</code>, <code>record_decision</code></td><td><code>tools.py</code></td></tr><tr><td>Tools — external 2</td><td><code>send_email</code>, <code>confirm_calendar</code>. Run only behind the HumanInTheLoop approval gate</td><td><code>agent.py</code></td></tr><tr><td>HumanInTheLoop</td><td>Both external tools are listed in <code>interrupt_on</code>. Only approve runs them; reject does not</td><td><code>agent.py</code></td></tr><tr><td>Tracing</td><td>A LangChain callback (TraceRecorder) stores each run in LangSmith run tree format with id, parent_id, run_type, inputs, outputs and status. With LANGSMITH_API_KEY the same run is sent to LangSmith</td><td><code>trace.py</code></td></tr><tr><td>Personalisation</td><td>Organisation, role, name, goals and tone in the system prompt come from <code>data/profile.yaml</code></td><td><code>agent.py</code>, <code>profile.py</code></td></tr></tbody></table>
+<h3>Actual tool order of one run (run 01, 12 calls)</h3>
+<pre class="light">write_todos → get_profile → read_event → check_materiality → search_archive → get_record → get_record → get_record → check_budget → prepare_approval_doc → save_artifact → record_decision</pre>
+<p class="small">Inputs, outputs and times of every call are stored in <code>outputs/day-2026-12-09/01-evt-1209-001/trace.json</code>, and the same content is shown as a readable timeline in <code>trace.md</code>.</p>
+<div class="callout">
+<p><b>Why no subagents.</b> Records work depends on one person's line of reasoning continuing without a break, and the hackathon scoring has no item for the number of subagents or connected channels. The design is therefore one deep agent with 16 tools and deterministic rules. Each tool works on real source files and the ledger state, and leaves a trace on every run.</p>
+</div>
+<div class="foot"><span>Archive Keeper (Team ChanggiChanggi), submission to the 2026 LangChain Personal Agent Hackathon</span><span>4 / 10</span></div></section><section class="page "><div class="kicker">Archive Keeper · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">A day replayed</h1>
+<p>This is the result of replaying seven events from 9 December 2026 with <code>python -m archive_keeper.cli day --now 2026-12-09T12:00:00+09:00</code>. Each run follows the same order: read the event, collect evidence, calculate rules, write outputs, record. Where no action is needed the agent stays silent and records only the reason. Four events produced outputs, two stayed silent and one reflected a rejected approval.</p>
+<table class="day"><thead><tr><th>#</th><th>What arrived</th><th>Decision</th><th>Result</th></tr></thead><tbody><tr><td>1</td><td>Revised quote 1,240,000 KRW (original 890,000)</td><td><span class="chip ">Action</span></td><td>Approval request and reply draft; sending held</td></tr><tr><td>2</td><td>Same quote mail resent</td><td><span class="chip gray">Silent</span></td><td>Same thread, same fingerprint: nothing created, reason recorded</td></tr><tr><td>3</td><td>[Forward] Meeting place and time change</td><td><span class="chip ">Action</span></td><td>Checked against confirmed notice R-1006; place changed only. The unconfirmed 15:00 change stays [to confirm]. Schedule and ICS</td></tr><tr><td>4</td><td>Four contest and training notices</td><td><span class="chip ">Action</span></td><td>Eligibility and deadline filter: checklist for R-1008 only; three excluded with reasons</td></tr><tr><td>5</td><td>Request to use training material</td><td><span class="chip ">Action</span></td><td>Draft reply citing R-1010 and precedent R-1011; sent once after approval</td></tr><tr><td>6</td><td>External request for training material</td><td><span class="chip warn">Rejected</span></td><td>Approval rejected: not sent; approval request and follow-up created</td></tr><tr><td>7</td><td>Monthly newsletter</td><td><span class="chip gray">Silent</span></td><td>No new information for the work: no intervention</td></tr></tbody></table>
+<h2>Run statistics</h2>
+<table class=""><thead><tr><th>Run</th><th>Tool calls</th><th>Model calls</th><th>Interrupts</th><th>Errors</th><th>Final action</th></tr></thead><tbody><tr><td>01</td><td>12</td><td>13</td><td>0</td><td>0</td><td>handled</td></tr><tr><td>02</td><td>2</td><td>3</td><td>0</td><td>0</td><td>silent</td></tr><tr><td>03</td><td>9</td><td>10</td><td>1</td><td>0</td><td>handled</td></tr><tr><td>04</td><td>13</td><td>14</td><td>0</td><td>0</td><td>handled</td></tr><tr><td>05</td><td>8</td><td>9</td><td>1</td><td>0</td><td>handled</td></tr><tr><td>06</td><td>6</td><td>8</td><td>1</td><td>0</td><td>rejected</td></tr><tr><td>07</td><td>2</td><td>3</td><td>0</td><td>0</td><td>silent</td></tr><tr><td><b>Total</b></td><td><b>52</b></td><td><b>60</b></td><td><b>3</b></td><td><b>0</b></td><td><b>4 / 2 / 1</b></td></tr></tbody></table>
+<ul>
+  <li>Both silent cases have a reason stored by <code>record_decision(decision="silent")</code>.</li>
+  <li>The three approval interrupts (03 calendar confirmation, 05 mail send, 06 mail send) all finished normally after a decision.</li>
+  <li>The only sent copy (.eml) in <code>outbox</code> comes from the approved run 05; run 06's outbox folder is empty.</li>
+  <li>All runs completed with zero errors.</li>
+</ul>
+<h2>Example output: schedule with the marked change (run 03)</h2>
+<pre class="light"># 일정 변경점 — 제4차 기록관리 교육 운영회의 (2026-12-11)
+
+| 항목 | 기존 일정표 | 확정 공지 기준 | 조치 |
+|---|---|---|---|
+| 장소 | 대전 본원 2동 대회의실 | **세종청사 3동 302호** | 변경 |
+| 시각 | 14:00~15:30 | **14:00~15:30** | 변경 없음 |
+| 안건 | 2027 교육과정 편성(안) 외 2건 | 동일 | - |
+
+근거
+- 확정 공지: R-1006 (문서관리시스템 제2026-412호, 2026-12-09 08:40 게시)
+- 기존 공지: R-1005 (2026-12-05)
+- 전달 메시지: evt-1209-003 — &quot;15시로 바뀐 것 같다&quot;는 내용은 공지에 없음
+  → [확인 필요: 시각 변경 여부, 교육운영팀 이지훈 주무관에게 확인]
+</pre>
+<div class="foot"><span>Archive Keeper (Team ChanggiChanggi), submission to the 2026 LangChain Personal Agent Hackathon</span><span>5 / 10</span></div></section><section class="page "><div class="kicker">Archive Keeper · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">Decision rules</h1>
+<p>The core question is whether an event is new, the same, or changed. This is not left to the model's improvisation: it is computed by the rules in <code>policy.py</code>, whose 14 public functions are pinned by 14 regression tests (15 December 2026, 0 failed).</p>
+<h3>1. Content fingerprint</h3>
+<p>Reply prefixes (Re:, Fwd:) are removed from the subject, and only amounts, dates, places, deadlines and eligibility are extracted and normalised before a SHA-256 fingerprint is made. Values that differ on every resend, such as the message ID and received time, are excluded.</p>
+<table class=""><thead><tr><th>Two events</th><th>Fingerprint</th><th>Decision</th></tr></thead><tbody><tr><td>evt-1209-001 / evt-1209-002: “revised quote” vs “[resend] revised quote”</td><td>same</td><td>duplicate — nothing is created</td></tr><tr><td>Same quote with only the amount changed to 1,400,000 KRW</td><td>different</td><td>changed — amount change detected, judged again</td></tr><tr><td>Meeting place changed from Daejeon to Sejong only</td><td>different</td><td>changed — only the place change is extracted</td></tr></tbody></table>
+<h3>2. Three gates</h3>
+<table class=""><thead><tr><th>Gate</th><th>Rule</th></tr></thead><tbody><tr><td>Duplicate</td><td>Same as the thread's last fingerprint, or the same fingerprint was already handled by another route → duplicate</td></tr><tr><td>Resolved</td><td>With resolved_at and a recorded digest, resolved only when nothing material changed. Without a digest it is treated as new (fix for issue #1)</td></tr><tr><td>Material change</td><td>Only when one of amount, date, place, deadline or eligibility changed → changed, judged again</td></tr></tbody></table>
+<h3>3. Contest eligibility, deadline and interest filter (evt-1209-004)</h3>
+<table class=""><thead><tr><th>Contest</th><th>Deadline</th><th>Eligibility</th><th>Result</th></tr></thead><tbody><tr><td>2027 National Student Public Records Idea Contest</td><td>15 Dec (6 days)</td><td>Students, graduate students</td><td>Not recommended — ineligible</td></tr><tr><td>2026 Records Management Training Content Contest</td><td>18 Dec (9 days)</td><td>Public-sector staff, records specialists</td><td>Started — eligible, within 7-day lead time</td></tr><tr><td>AI Records Organising Idea Contest</td><td>14 Dec (5 days)</td><td>Companies, corporations</td><td>Not recommended — individuals cannot enter</td></tr><tr><td>2027 Public Data Contest</td><td>30 Dec (21 days)</td><td>Open</td><td>Held — outside lead time</td></tr></tbody></table>
+<h3>4. Amount, deadline and eligibility calculation, and open items</h3>
+<ul>
+  <li><code>check_budget</code> computes the difference and ratio between the amount and the baseline, and marks <code>needs_approval</code> when the profile's <code>approval_limit_krw</code> is exceeded or the increase exceeds 10%.</li>
+  <li><code>check_deadline</code> compares days left with the profile's <code>deadline_lead_days</code>.</li>
+  <li><code>check_eligibility</code> matches contest requirements against the profile's <code>eligibility</code>.</li>
+  <li>A value that cannot be confirmed is never filled in; it stays as <code>[to confirm: what, with whom]</code>, for example the unconfirmed 15:00 change in the schedule note.</li>
+</ul>
+<div class="checks">
+  <div>· Subject normalisation</div><div>· Resend fingerprint</div><div>· Amount change fingerprint</div><div>· Resolved without digest</div>
+  <div>· Resolved judgment</div><div>· Duplicate judgment</div><div>· New and changed judgment</div><div>· Limit over and under</div>
+  <div>· Increase ratio</div><div>· Deadline and lead time</div><div>· Eligibility gate</div><div>· Record search</div>
+  <div>· Follow-up on a handled thread</div><div>· Run outputs exist</div>
+</div>
+<div class="foot"><span>Archive Keeper (Team ChanggiChanggi), submission to the 2026 LangChain Personal Agent Hackathon</span><span>6 / 10</span></div></section><section class="page "><div class="kicker">Archive Keeper · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">Personalisation</h1>
+<p>Personalisation is shown by a change in behaviour, not by wording on a screen. Changing one value in the profile produces a different output for the same revised-quote event. Running <code>python -m archive_keeper.cli compare</code> compares two profiles with the same event, the same tools and the same rules; the branch is driven by the actual result of <code>check_budget</code>, not by the scenario.</p>
+<table class=""><thead><tr><th>Profile</th><th>Approval limit</th><th>check_budget result</th><th>Action</th><th>Output</th></tr></thead><tbody><tr><td>A — default<br><code>data/profile.yaml</code></td><td>1,000,000 KRW</td><td>240,000 KRW over · needs_approval</td><td>Write approval request</td><td><code>artifacts/결재요청_…md</code></td></tr><tr><td>B — delegated limit 3,000,000<br><code>data/profile_limit300.yaml</code></td><td>3,000,000 KRW</td><td>Within limit</td><td>Write purchase order draft</td><td><code>drafts/발주요청초안_한빛인쇄.md</code></td></tr></tbody></table>
+<div class="fig"><img src="shots/compare-en.png" alt="Profile comparison output"><div class="cap">The two runs in outputs/profile-compare/compare.json and profile B's purchase order draft (actual output).</div></div>
+<h2>Values used for personalisation</h2>
+<table class=""><thead><tr><th>Profile field</th><th>Example value</th><th>What changes</th></tr></thead><tbody><tr><td><code>approval_limit_krw</code></td><td>1,000,000</td><td>Approval request vs purchase order draft (verified by 2 run records)</td></tr><tr><td><code>deadline_lead_days</code></td><td>7</td><td>Start a contest now or look again next week (verified by tests)</td></tr><tr><td><code>eligibility</code></td><td>Public-sector staff, individual, adult, records specialist</td><td>Whether an ineligible contest is recommended</td></tr><tr><td><code>interests</code></td><td>Records training, public data, old documents, digital archives</td><td>Order in which four notices are reviewed</td></tr><tr><td><code>tone</code></td><td>Concise official style, polite, cited</td><td>Tone of the reply draft</td></tr><tr><td><code>never_without_approval</code></td><td>External mail, calendar confirmation or change notice, spending or contract change</td><td>Actions held at the approval gate</td></tr><tr><td>Personal note <code>data/notes/2026-12.md</code></td><td>“External sending goes draft → approval → send”</td><td>Follows the same order as earlier decisions</td></tr></tbody></table>
+<p class="small">Of these, the approval limit is the axis whose branch is confirmed by run records (compare.json). The other fields are reflected in the profile, the prompt and tests, but no separate run record was kept for each axis.</p>
+<div class="foot"><span>Archive Keeper (Team ChanggiChanggi), submission to the 2026 LangChain Personal Agent Hackathon</span><span>7 / 10</span></div></section><section class="page "><div class="kicker">Archive Keeper · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">Control and trace</h1>
+<p>The two outbound actions (sending mail and confirming a calendar event) stop at the HumanInTheLoop approval gate. The approval request carries the recipients, subject, body and tool name as they are, and the approver answers approve or reject. No tool runs before approval; on rejection the agent reads the reason and produces an alternative output. Every run is stored in LangSmith run tree format.</p>
+<h2>Approval gate (verified by run records)</h2>
+<table class=""><thead><tr><th>Record</th><th>Request</th><th>Decision</th><th>Result</th></tr></thead><tbody><tr><td>03-act</td><td>Schedule change → <code>confirm_calendar</code></td><td><span class="chip ">approve</span></td><td>Calendar confirmed; change note and ICS created</td></tr><tr><td>05-act</td><td>Reply on public licence → <code>send_email</code></td><td><span class="chip ">approve</span></td><td>Sent; one <code>outbox/*.eml</code> created</td></tr><tr><td>06-rejected</td><td>Reply on data request → <code>send_email</code></td><td><span class="chip warn">reject</span></td><td>Not executed. Approval request and follow-up created; outbox folder empty</td></tr></tbody></table>
+<h2>Representative case — evt-1209-001 revised quote</h2>
+<div class="callout">
+<p>When the print vendor raised a quote from 890,000 KRW to 1,240,000 KRW, Archive Keeper read contract R-1001, budget R-1003 and rule R-1004, and <code>check_budget</code> calculated that it exceeds the 1,000,000 KRW approval limit by 240,000 KRW (a 39.3% increase). It wrote an approval request and a reply draft and did not send anything. Because the 110,000 KRW budget balance cannot cover the increase, that part stays as <code>[to confirm: budget line for reallocation]</code>.</p>
+</div>
+<h2>Trace of one case — evt-1209-006 (rejected approval)</h2>
+<table class=""><thead><tr><th>Step</th><th>Content</th></tr></thead><tbody><tr><td>Input</td><td>Hanbit City Archives requests training material (received 10:05, requested by 11 Dec)</td></tr><tr><td>Evidence read</td><td>R-1014 division of duties: approval line staff → manager → director; external mail goes after director approval</td></tr><tr><td>Tool calls (6)</td><td><code>write_todos → read_event → get_record → save_artifact → save_artifact → record_decision</code></td></tr><tr><td>Approval result</td><td>reject — “External sending goes after director approval. First check whether the raw survey data contains personal information.”</td></tr><tr><td>Final action</td><td>Not sent. Approval request (<code>artifacts/결재요청_한빛시기록관_자료제공.md</code>), held draft and a de-identification follow-up</td></tr><tr><td>Verification</td><td><code>outbox/</code> folder is empty — file evidence that nothing was sent</td></tr></tbody></table>
+<h2>Record format</h2>
+<ul>
+  <li><code>trace.json</code>: per run <code>id</code>, <code>parent_id</code>, <code>run_type</code> (chain/llm/tool), <code>name</code>, <code>inputs</code>, <code>outputs</code>, <code>start_time</code>, <code>end_time</code>, <code>status</code></li>
+  <li><code>marks</code>: input, approval_request, approval_decision, final — events during the run with timestamps</li>
+  <li><code>ledger.json</code>: thread state, content fingerprints, decisions, approvals and sending history — the basis for duplicate and materiality checks on the next event</li>
+</ul>
+<div class="foot"><span>Archive Keeper (Team ChanggiChanggi), submission to the 2026 LangChain Personal Agent Hackathon</span><span>8 / 10</span></div></section><section class="page "><div class="kicker">Archive Keeper · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">Run records and trust label</h1>
+<p>For the required minimum of five key run records, <code>records/</code> holds eight files (seven for the day and one for the profile comparison). Each file contains the input text, decision and evidence, a summary of tool calls, output content and the final message. All records were produced in replay mode (<code>--mode replay</code>); no live model run (<code>--mode live</code>) is included in this submission.</p>
+<table class=""><thead><tr><th>File</th><th>Case</th><th>Decision</th><th>Tool calls</th><th>Output</th></tr></thead><tbody><tr><td><code>01-act.json</code></td><td>Over-limit revised quote</td><td>handled</td><td>12</td><td>approval request, reply draft</td></tr><tr><td><code>02-silent.json</code></td><td>Same quote resent</td><td>silent</td><td>2</td><td>—</td></tr><tr><td><code>03-act.json</code></td><td>Meeting place and time change</td><td>handled</td><td>9</td><td>schedule change note, ICS</td></tr><tr><td><code>04-act.json</code></td><td>Four contest and training notices</td><td>handled</td><td>13</td><td>submission checklist</td></tr><tr><td><code>05-act.json</code></td><td>Request to use training material</td><td>handled</td><td>8</td><td>reply draft, sent copy (.eml)</td></tr><tr><td><code>06-rejected.json</code></td><td>External request for training material</td><td>rejected</td><td>6</td><td>approval request, held draft</td></tr><tr><td><code>07-silent.json</code></td><td>Monthly newsletter</td><td>silent</td><td>2</td><td>—</td></tr><tr><td><code>b1-act.json</code></td><td>Same quote, 3M KRW limit profile</td><td>handled</td><td>7</td><td>purchase order draft</td></tr></tbody></table>
+<h2>Trust label (AI-TFL)</h2>
+<p>Like a nutrition label, each claim of this submission carries a grade. The label is computed from the repository by <code>tools/claims_measure.py</code> into <code>docs/claims.json</code>: overall grade <b>B</b> (lowest E), 6 claims and 3 unmeasured items.</p>
+<table class=""><thead><tr><th>ID</th><th>Claim</th><th>Value</th><th>Grade</th><th>Evidence</th></tr></thead><tbody><tr><td><b>C01</b></td><td>16 Deep Agents tools handle source lookup, calculation, outputs and records in one run</td><td>16</td><td>L2/code · <b>B</b></td><td><code>src/archive_keeper/tools.py</code></td></tr><tr><td><b>C02</b></td><td>7 events in one day are sorted by duplicate, materiality and eligibility rules (silence included)</td><td>7</td><td>L2/measured · <b>B</b></td><td><code>data/events/2026-12-09.jsonl</code></td></tr><tr><td><b>C03</b></td><td>Lookup and amount calculation grounded on 15 sample records</td><td>15</td><td>L2/measured · <b>B</b></td><td><code>data/records</code></td></tr><tr><td><b>C04</b></td><td>14 regression tests passed, 0 failed (duplicates, materiality, approval, rejection included)</td><td>14</td><td>L2/measured · <b>B</b></td><td><code>tests/test_policy.py</code></td></tr><tr><td><b>C05</b></td><td>External sending and calendar confirmation do not run before approval; rejection switches to an alternative output</td><td>—</td><td>L2/code · <b>C</b></td><td><code>src/archive_keeper/agent.py</code></td></tr><tr><td><b>C06</b></td><td>Values that cannot be confirmed are never invented; they stay as [to confirm: …]</td><td>—</td><td>L1/ai · <b>E</b></td><td><code>—</code></td></tr></tbody></table>
+<h3>Unmeasured (no penalty)</h3>
+<ul class="small">
+  <li>Time saved on real institutional data (25–40 min → 30 s): estimate on synthetic data, not measured</li>
+  <li>Integration success rate with real mail and calendar systems: sandbox adapter only, not integrated</li>
+  <li>Judgement accuracy of free reasoning (--mode live): no sample run yet</li>
+</ul>
+<h2>Retracted and held items (3 reviewed: 2 corrected, 1 held, 0 withdrawn)</h2>
+<table class=""><thead><tr><th>Item</th><th>Before</th><th>Now</th><th>Reason</th><th>Checked</th></tr></thead><tbody><tr><td>A follow-up on a handled thread was judged silent</td><td>확실(resolved — 처리 완료로 간주)</td><td><span class="chip ">수정</span></td><td>Fixed: missing digest now counts as new. Issue #1, three tests added</td><td>2026-12-09</td></tr><tr><td>README said “11 passed”</td><td>확실(문서에 11건)</td><td><span class="chip ">수정</span></td><td>Actual run is 14 passed; document now follows the run</td><td>2026-12-15</td></tr><tr><td>“25–40 min → 30 s” time saving</td><td>확실(README 1절 사용 전→후 표)</td><td><span class="chip warn">보류</span></td><td>Estimate on synthetic data; moved to unmeasured</td><td>2026-12-15</td></tr></tbody></table>
+<p class="small">Corrections made after outside feedback are recorded — see issue #1 (Matt Abate, LangChain). Source: <code>docs/retracted.json</code>, <code>docs/retracted.md</code>.</p>
+<div class="foot"><span>Archive Keeper (Team ChanggiChanggi), submission to the 2026 LangChain Personal Agent Hackathon</span><span>9 / 10</span></div></section><section class="page "><div class="kicker">Archive Keeper · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">Reproduction and limits</h1>
+<p>The same results can be reproduced without any API key. In replay mode only the model responses follow the order in <code>scenarios/</code>; tool execution, calculation, the approval gate and output generation are performed by real code. What was not verified is listed under limits below.</p>
+<h2>Commands</h2>
+<pre>git clone https://github.com/changgi/archive-keeper &amp;&amp; cd archive-keeper
+pip install -r requirements.txt
+export PYTHONPATH=src
+python -m archive_keeper.cli day --now 2026-12-09T12:00:00+09:00      # replay 7 events
+python -m archive_keeper.cli compare --now 2026-12-09T12:00:00+09:00  # compare profiles
+python -m pytest -q tests                                             # 14 passed
+python submissions/langchain-personal-agent-2026/replay.py            # replay check
+
+# live model and LangSmith tracing (needs a key)
+cp .env.example .env    # enter ANTHROPIC_API_KEY etc.
+python -m archive_keeper.cli day --mode live --model anthropic:claude-sonnet-4-5</pre>
+<h2>Repository layout</h2>
+<table class=""><thead><tr><th>Path</th><th>Content</th></tr></thead><tbody><tr><td><code>src/archive_keeper/agent.py</code></td><td>Deep Agents assembly, prompt, interrupt_on approval gate</td></tr><tr><td><code>src/archive_keeper/policy.py</code></td><td>Fingerprints, duplicate and material change, limit/deadline/eligibility rules</td></tr><tr><td><code>src/archive_keeper/tools.py</code> · <code>trace.py</code></td><td>16 tools (8/3/3/2) · callbacks to LangSmith run tree format</td></tr><tr><td><code>data/profile.yaml</code> · <code>data/records/</code> (15) · <code>events</code> (7)</td><td>Single source of personalisation · sample records · one day of events</td></tr><tr><td><code>outputs/day-2026-12-09/</code></td><td>Outputs, 7 traces and results, ledger, outbox</td></tr><tr><td><code>docs/claims.json</code> · <code>retracted.json</code></td><td>Trust label · retracted and held items</td></tr><tr><td><code>submissions/langchain-personal-agent-2026/</code></td><td>Description, demo videos, run records, replay script</td></tr></tbody></table>
+<h2>Known limits</h2>
+<table class=""><thead><tr><th>Limit</th><th>Detail</th></tr></thead><tbody><tr><td>Synthetic data</td><td>All names, organisations and document numbers are fictional (Hanbit Archives); no real record is included</td></tr><tr><td>Sandbox adapters</td><td>Sending goes to outbox/*.eml and calendar confirmation to artifacts/*.ics. Real systems need adapter replacement, not included here</td></tr><tr><td>Replay decisions</td><td>Model response order follows scenarios/. Free reasoning is only in --mode live, and no live run is included here</td></tr><tr><td>Attachments</td><td>PDF and HWP attachments are referenced by name only. Parsing a quote document is out of scope</td></tr><tr><td>Approval UI</td><td>The approver is set in the scenario file. A real app or messenger approval button is a next step</td></tr><tr><td>Local sLLM</td><td>An OpenAI-compatible local endpoint (ARCHIVE_KEEPER_BASE_URL) is coded and documented in docs/OFFLINE_LOCAL_SLLM.md, but was not executed</td></tr></tbody></table>
+<h2>Next steps</h2>
+<ol>
+  <li>Real integration: replace document management, mail and calendar adapters. The approval gate and ledger format stay.</li>
+  <li>Approval UI: approve, reject or edit-and-run on a mobile card.</li>
+  <li>Attachment parsing: extract amounts and items from quote PDFs and HWP files.</li>
+</ol>
+<div class="foot"><span>Archive Keeper (Team ChanggiChanggi), submission to the 2026 LangChain Personal Agent Hackathon</span><span>10 / 10</span></div></section></body></html>

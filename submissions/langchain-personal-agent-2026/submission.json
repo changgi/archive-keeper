@@ -1,0 +1,126 @@
+{
+  "title": "기록지기",
+  "titleEn": "Archive Keeper",
+  "team": "창기창기",
+  "teamEn": "ChanggiChanggi",
+  "statement": "본 산출물은 LangChain KR(랭체인코리아)이 주최하고 AIFactory(인공지능팩토리)가 주관하는 “2026 LangChain Personal Agent Hackathon”에 제출하기 위해 작성했습니다.",
+  "statementEn": "This work was prepared as a submission to the 2026 LangChain Personal Agent Hackathon, hosted by LangChain KR and organized by AIFactory.",
+  "summary": "공공기관 기록물 담당 주무관 한 사람을 위한 개인 에이전트입니다. 하루 동안 도착한 메일, 전달 메시지, 공모 알림, 뉴스레터를 원문과 기록물 색인, 사용자 프로필에 비추어 판단해 지금 필요한 행동이 있는지 알아차립니다. 행동이 필요하면 결재 요청서, 변경점이 표시된 일정표, 제출 체크리스트, 근거 각주가 붙은 회신 초안을 실제 파일로 만들고, 필요 없으면 아무것도 만들지 않은 채 이유만 기록합니다. 외부로 나가는 메일 발송과 일정 확정은 HumanInTheLoop 승인 관문 뒤에만 있습니다. LangChain Deep Agents(Python)로 만들었고, 모든 run을 LangSmith run tree 형식 trace.json으로 남깁니다.",
+  "summaryEn": "A personal agent for one person: a records officer in a public institution. Each day it reads the mail, forwarded messages, contest notices and newsletters that arrive, and checks them against the original text, the record index and the user profile to notice whether any action is needed now. When action is needed it writes real deliverables — an approval request, a schedule with the marked change, a submission checklist, a reply draft with citations; otherwise it creates nothing and records only the reason. External mail sending and calendar confirmation sit behind the HumanInTheLoop approval gate. It is built with LangChain Deep Agents (Python), and every run is kept in a LangSmith run tree format trace.json.",
+  "user": "공공기관 기록물 담당 주무관 한 사람. 결재·계약·일정·대외 협조를 하루에 함께 처리하는 실무자",
+  "competition": {
+    "name": "2026 LangChain Personal Agent Hackathon",
+    "url": "https://aifactory.space/ko/competitions/9326",
+    "deadline": "2026-12-22T20:00:00+09:00",
+    "host": "LangChain KR(랭체인코리아) 주최, AIFactory(인공지능팩토리) 주관, 한빛앤·Braincrew 후원"
+  },
+  "documents": [
+    { "label": "설명서(PDF)", "file": "submissions/langchain-personal-agent-2026/description.pdf" },
+    { "label": "영상(MP4)", "file": "submissions/langchain-personal-agent-2026/demo.mp4" },
+    { "label": "README", "file": "submissions/langchain-personal-agent-2026/README.md" },
+    { "label": "Description (EN)", "file": "submissions/langchain-personal-agent-2026/description.en.pdf" },
+    { "label": "Video (EN)", "file": "submissions/langchain-personal-agent-2026/demo.en.mp4" },
+    { "label": "README (EN)", "file": "submissions/langchain-personal-agent-2026/README.en.md" },
+    { "label": "실행 기록 01 한도 초과 수정 견적", "file": "submissions/langchain-personal-agent-2026/records/01-act.json" },
+    { "label": "실행 기록 02 같은 견적 재전송 (침묵)", "file": "submissions/langchain-personal-agent-2026/records/02-silent.json" },
+    { "label": "실행 기록 03 회의 장소·시간 변경 전달", "file": "submissions/langchain-personal-agent-2026/records/03-act.json" },
+    { "label": "실행 기록 04 공모·교육 알림 4건", "file": "submissions/langchain-personal-agent-2026/records/04-act.json" },
+    { "label": "실행 기록 05 교육자료 사용 협조 요청 (승인 후 발송)", "file": "submissions/langchain-personal-agent-2026/records/05-act.json" },
+    { "label": "실행 기록 06 외부기관 자료 제공 요청 (승인 거절)", "file": "submissions/langchain-personal-agent-2026/records/06-rejected.json" },
+    { "label": "실행 기록 07 월간 뉴스레터 (침묵)", "file": "submissions/langchain-personal-agent-2026/records/07-silent.json" },
+    { "label": "실행 기록 b1 한도 300만 프로필 비교", "file": "submissions/langchain-personal-agent-2026/records/b1-act.json" },
+    { "label": "재현 검사 결과", "file": "submissions/langchain-personal-agent-2026/eval/replay-result.json" },
+    { "label": "신뢰 라벨(AI-TFL) claim", "file": "submissions/langchain-personal-agent-2026/eval/claims.json" },
+    { "label": "철회·보류 기록", "file": "submissions/langchain-personal-agent-2026/eval/retracted.md" },
+    { "label": "회귀 테스트 결과", "file": "submissions/langchain-personal-agent-2026/eval/tests.txt" },
+    { "label": "재현 스크립트", "file": "submissions/langchain-personal-agent-2026/replay.py" },
+    { "label": "영상 나레이션·장면 계획", "file": "submissions/langchain-personal-agent-2026/build/video/narration.json" },
+    { "label": "영상 빌드 스크립트", "file": "submissions/langchain-personal-agent-2026/build/video/build_video.py" }
+  ],
+  "requirements": [
+    {
+      "name": "10쪽 설명서",
+      "done": true,
+      "note": "한국어 description.pdf, 영어 description.en.pdf — 각 10쪽. 숫자는 records/·outputs/·docs/claims.json 에서 생성(build/description.py)"
+    },
+    {
+      "name": "3분 이내 영상",
+      "done": true,
+      "note": "demo.mp4(한국어 145.4초, 1.7MB), demo.en.mp4(영어 137.2초, 1.9MB). 음성 해설과 같은 문장의 자막. 화면은 재현 모드(replay) 실제 실행 출력이며 live 호출은 없음"
+    },
+    {
+      "name": "소스 저장소",
+      "done": true,
+      "note": "github.com/changgi/archive-keeper (public). 고정 커밋은 푸시 후 확정"
+    },
+    {
+      "name": "핵심 실행 기록 5건 이상",
+      "done": true,
+      "note": "records/ 8건: 하루 7건(행동 4, 침묵 2, 승인 거절 1)과 개인화 비교 1건. 승인 1건·거절 1건·일정 확정 1건 포함"
+    },
+    {
+      "name": "단계·범위·한계",
+      "done": true,
+      "note": "설명서 10쪽과 README의 알려진 한계, 검증하지 못한 것 항목"
+    },
+    {
+      "name": "팀명",
+      "done": true,
+      "note": "창기창기 (ChanggiChanggi)"
+    },
+    {
+      "name": "참가 신청과 제출",
+      "done": false,
+      "note": "AIFactory 9326 제출 탭에 ZIP 업로드 (메인 에이전트가 진행)"
+    }
+  ],
+  "criteria": [
+    {
+      "name": "실제 유용성",
+      "points": 30,
+      "evidence": "결재 요청서, 변경점 표시 일정표와 ICS, 제출 체크리스트, 근거 각주가 붙은 회신 초안을 실제 파일로 만듦. outputs/day-2026-12-09/ 와 records/ 8건에 산출물 경로와 내용이 있음"
+    },
+    {
+      "name": "판단 정확성",
+      "points": 25,
+      "evidence": "내용 지문 중복 판정, 처리 완료 스레드 후속 메일 처리, 확정 공지 대조, 자격·마감·금액 한도 계산을 policy.py 규칙으로 고정. 회귀 테스트 14건 통과(실패 0). 실제 모델(live) 정확도는 표본이 없어 측정하지 않았고 측정불가로 표시"
+    },
+    {
+      "name": "작업 완수",
+      "points": 20,
+      "evidence": "이벤트 → 원문 확인 → 근거 조회 → 규칙 계산 → 산출물 → 승인 관문 → 기록을 한 실행으로 처리. Deep Agents 도구 16개, HumanInTheLoop 승인, LangSmith run tree 형식 trace. replay.py 로 API 키 없이 같은 결과를 재현"
+    },
+    {
+      "name": "개인화",
+      "points": 15,
+      "evidence": "같은 수정 견적에 결재 한도 1,000,000원 프로필은 결재 요청서, 3,000,000원 프로필은 발주 요청 초안을 만듦(check_budget 실제 계산 결과로 분기, compare 실행 기록 2건)"
+    },
+    {
+      "name": "통제·추적",
+      "points": 10,
+      "evidence": "send_email·confirm_calendar 는 interrupt_on 승인 관문 뒤에만 있어 승인 전 실행되지 않음. 거절은 실행되지 않고 대안 산출물로 바뀜(outbox 폴더 비어 있음으로 확인). 모든 run 을 id·parent_id·run_type·inputs·outputs·status 와 marks 로 기록"
+    }
+  ],
+  "limits": [
+    "예제 데이터는 합성입니다. 기관명·인물·문서번호는 모두 가상(한빛기록원)이며 실제 기록물이 아닙니다.",
+    "메일과 캘린더는 샌드박스 어댑터입니다. 발송은 outbox/*.eml, 일정 확정은 artifacts/*.ics 파일로 남으며 실제 기관 시스템 연결은 이 저장소에 포함되지 않았습니다.",
+    "재현 모드(--mode replay)에서는 모델 응답만 scenarios/의 순서를 재생합니다. 도구 실행·계산·승인 관문·산출물·기록은 실제 코드가 수행합니다.",
+    "실제 모델 호출(--mode live) 실행 기록은 이 제출물에 없으며, 자유 추론 모드의 판단 정확도는 측정하지 않았습니다(측정불가).",
+    "실제 기관 데이터에서의 시간 절감(25~40분 → 30초)은 합성 시나리오 기준 추정이며 실측하지 않았습니다(측정불가, 보류).",
+    "PDF·HWP 첨부는 파일명만 참조하며 견적서 본문 파싱은 범위 밖입니다.",
+    "승인자는 시나리오 파일로 지정합니다. 실제 앱·메신저 승인 버튼은 다음 단계입니다.",
+    "로컬 sLLM(ARCHIVE_KEEPER_BASE_URL) 코드 경로는 있고 docs/OFFLINE_LOCAL_SLLM.md 에 적었으나 실제로 돌려 보지 못했습니다.",
+    "음성 해설은 합성 오디오이며 사람이 직접 들어 발음·억양을 검수하지 않았습니다. 길이·크기·무음(1초 초과 없음)은 ffprobe·silencedetect 로 확인했습니다."
+  ],
+  "limitsEn": [
+    "The sample data is synthetic. All organisation names, people and document numbers are fictional (Hanbit Archives); no real record is included.",
+    "Mail and calendar are sandbox adapters. Sending goes to outbox/*.eml and calendar confirmation to artifacts/*.ics; integration with real institutional systems is not included in this repository.",
+    "In replay mode (--mode replay) only the model responses follow the order in scenarios/. Tool execution, calculation, the approval gate, outputs and records run in real code.",
+    "No live model run (--mode live) is included in this submission, and the accuracy of free reasoning in live mode was not measured (unmeasured).",
+    "Time saved on real institutional data (25–40 min → 30 s) is an estimate on synthetic data and was not measured (unmeasured, held).",
+    "PDF and HWP attachments are referenced by file name only; parsing a quote document is out of scope.",
+    "The approver is set in the scenario file. A real app or messenger approval button is a next step.",
+    "A code path for a local sLLM (ARCHIVE_KEEPER_BASE_URL) exists and is documented in docs/OFFLINE_LOCAL_SLLM.md, but it was not executed.",
+    "Narration audio is synthesised and no person listened to it to check pronunciation or intonation. Length, size and silence (none over 1 second) were checked with ffprobe and silencedetect."
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "voice": "Aoede",
+  "duration": 136.845,
+  "segments": [
+    {
+      "id": "n1",
+      "start": 0.0,
+      "end": 6.94,
+      "sentences": [
+        {
+          "start": 0.0,
+          "end": 1.81,
+          "text": "This is Archive Keeper."
+        },
+        {
+          "start": 2.05,
+          "end": 6.94,
+          "text": "It reads a records officer's day and prepares the next step with the evidence attached."
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "start": 7.39,
+      "end": 33.03,
+      "sentences": [
+        {
+          "start": 7.39,
+          "end": 10.17,
+          "text": "Archive Keeper is built on LangChain Deep Agents."
+        },
+        {
+          "start": 10.41,
+          "end": 17.09,
+          "text": "From the profile, the record index and the day's events, the agent chooses and calls its own tools."
+        },
+        {
+          "start": 17.33,
+          "end": 22.07,
+          "text": "Sixteen tools are available, and the two that reach outside stop at an approval gate."
+        },
+        {
+          "start": 22.31,
+          "end": 25.6,
+          "text": "Everything on screen is actual output from replay mode."
+        },
+        {
+          "start": 25.84,
+          "end": 33.03,
+          "text": "Only the model responses follow a scenario, while tool calls, calculations, approval and records run in real code."
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "start": 33.48,
+      "end": 60.78,
+      "sentences": [
+        {
+          "start": 33.48,
+          "end": 36.92,
+          "text": "Seven events arrive in one day and are handled in order."
+        },
+        {
+          "start": 37.16,
+          "end": 45.07,
+          "text": "A revised quote over the limit gets an approval request, and a forwarded meeting change is checked against the confirmed notice to produce a corrected schedule."
+        },
+        {
+          "start": 45.31,
+          "end": 53.62,
+          "text": "Four contest notices are filtered by eligibility and deadline so one becomes a checklist, and a request to use training material gets a cited reply draft."
+        },
+        {
+          "start": 53.86,
+          "end": 60.78,
+          "text": "When the same quote arrives again, or a newsletter carries nothing new, nothing is created and only the reason is recorded."
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "start": 61.23,
+      "end": 75.43,
+      "sentences": [
+        {
+          "start": 61.23,
+          "end": 64.39,
+          "text": "Anything that leaves the organisation stops at the approval gate."
+        },
+        {
+          "start": 64.63,
+          "end": 71.45,
+          "text": "Approve and it is sent; reject and nothing is sent, with an alternative such as an approval request prepared instead."
+        },
+        {
+          "start": 71.69,
+          "end": 75.43,
+          "text": "What evidence was read and which tools were called stays in the run record."
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "start": 75.88,
+      "end": 102.35,
+      "sentences": [
+        {
+          "start": 75.88,
+          "end": 78.54,
+          "text": "Now one revised quote, from start to finish."
+        },
+        {
+          "start": 78.78,
+          "end": 84.25,
+          "text": "The print vendor raised the quote from 890,000 won to 1,240,000 won."
+        },
+        {
+          "start": 84.49,
+          "end": 88.65,
+          "text": "Archive Keeper reads the contract, the budget and the procurement rule."
+        },
+        {
+          "start": 88.89,
+          "end": 94.5,
+          "text": "Then it calculates that the amount exceeds the 1,000,000 won approval limit by 240,000 won."
+        },
+        {
+          "start": 94.74,
+          "end": 97.42,
+          "text": "It leaves the budget line for the increase to be confirmed."
+        },
+        {
+          "start": 97.66,
+          "end": 102.35,
+          "text": "Then it writes an approval request and a reply draft, and holds sending."
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "start": 102.8,
+      "end": 114.38,
+      "sentences": [
+        {
+          "start": 102.8,
+          "end": 107.29,
+          "text": "When a forwarded message says the meeting place has changed, it checks the confirmed notice."
+        },
+        {
+          "start": 107.53,
+          "end": 114.38,
+          "text": "The place is updated as the notice says, while the time change mentioned only in the message is left to be confirmed."
+        }
+      ]
+    },
+    {
+      "id": "n7",
+      "start": 114.83,
+      "end": 125.22,
+      "sentences": [
+        {
+          "start": 114.83,
+          "end": 117.99,
+          "text": "The same quote is handled differently for different people."
+        },
+        {
+          "start": 118.23,
+          "end": 125.22,
+          "text": "Raise the approval limit in the profile to 3,000,000 won, and the same quote produces a purchase order draft instead of an approval request."
+        }
+      ]
+    },
+    {
+      "id": "n8",
+      "start": 125.67,
+      "end": 136.54,
+      "sentences": [
+        {
+          "start": 125.67,
+          "end": 131.18,
+          "text": "Archive Keeper notices without being asked, attaches the evidence, and prepares the next step."
+        },
+        {
+          "start": 131.42,
+          "end": 135.57,
+          "text": "It is built with LangChain Deep Agents and traced with LangSmith."
+        },
+        {
+          "start": 135.81,
+          "end": 136.54,
+          "text": "Thank you."
+        }
+      ]
+    }
+  ]
+}

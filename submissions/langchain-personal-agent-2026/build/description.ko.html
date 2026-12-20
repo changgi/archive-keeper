@@ -1,0 +1,265 @@
+<!doctype html><html lang="ko" class="ko"><head><meta charset="utf-8"><title>Archive Keeper — description (ko)</title><style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Noto Sans KR", "Noto Sans CJK KR", "Liberation Sans", sans-serif; color: #1e293b;
+       font-size: 12px; line-height: 1.54; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 794px; height: 1123px; padding: 42px 54px 46px; position: relative; overflow: hidden;
+        page-break-after: always; background: #ffffff; }
+body.en { font-size: 11.2px; line-height: 1.48; }
+.page:last-child { page-break-after: auto; }
+.kicker { font-size: 11.5px; letter-spacing: .06em; color: #2563eb; font-weight: 700; margin-bottom: 4px; }
+h1.title { font-size: 25.5px; line-height: 1.22; margin: 0 0 7px; color: #0f172a; letter-spacing: -0.01em; }
+.lede { font-size: 12.5px; color: #334155; margin: 0 0 10px; }
+h2 { font-size: 14.2px; margin: 13px 0 5px; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 8px; }
+h3 { font-size: 12.2px; margin: 9px 0 3px; color: #1e3a8a; }
+p { margin: 0 0 7px; }
+ul, ol { margin: 3px 0 6px; padding-left: 19px; }
+li { margin-bottom: 2px; }
+table { width: 100%; border-collapse: collapse; margin: 4px 0 7px; font-size: 10.4px; line-height: 1.44; }
+th { background: #eff6ff; color: #1e3a8a; font-weight: 700; text-align: left; padding: 4px 7px; border-bottom: 1.5px solid #93c5fd; }
+td { padding: 4px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+tr:nth-child(even) td { background: #f8fafc; }
+table.kv td:first-child { width: 100px; }
+table.kv td:first-child b { color: #1e3a8a; }
+.chip { display: inline-block; padding: 1px 8px; border-radius: 99px; font-size: 10.3px; font-weight: 700;
+        background: #dcfce7; color: #166534; white-space: nowrap; }
+.chip.warn { background: #fef3c7; color: #92400e; }
+.chip.gray { background: #e2e8f0; color: #334155; }
+.chip.blue { background: #dbeafe; color: #1e40af; }
+.chip.red { background: #fee2e2; color: #991b1b; }
+.callout { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 11px; margin: 6px 0 7px; }
+.callout.blue { background: #eff6ff; border-color: #bfdbfe; }
+.callout.amber { background: #fffbeb; border-color: #fde68a; }
+.callout .q { font-weight: 700; color: #0f172a; font-size: 12.4px; margin-bottom: 4px; }
+.callout p { margin-bottom: 3px; }
+pre { background: #0f172a; color: #e2e8f0; border-radius: 8px; padding: 7px 10px; font-size: 9.8px; line-height: 1.48;
+      font-family: "Noto Sans Mono CJK KR", "Liberation Mono", monospace; white-space: pre-wrap; margin: 4px 0 7px; }
+pre.light { background: #f8fafc; color: #0f172a; border: 1px solid #cbd5e1; }
+code { font-family: "Noto Sans Mono CJK KR", "Liberation Mono", monospace; font-size: 10px; background: #f1f5f9; padding: 1px 3px; border-radius: 3px; }
+.foot { position: absolute; left: 54px; right: 54px; bottom: 18px; display: flex; justify-content: space-between;
+        font-size: 9.2px; color: #94a3b8; border-top: 1px solid #e2e8f0; padding-top: 6px; }
+.fig { margin: 4px 0 6px; text-align: center; }
+.fig svg, .fig img { width: 100%; height: auto; display: block; }
+.fig img { border-radius: 8px; border: 1px solid #cbd5e1; }
+.cap { font-size: 10px; color: #64748b; margin-top: 3px; text-align: left; }
+.cover h1 { font-size: 46px; margin: 4px 0 6px; color: #0f172a; letter-spacing: -0.02em; }
+.cover .sub { font-size: 15px; color: #334155; margin-bottom: 16px; line-height: 1.55; }
+.cover .shots { margin: 8px 0 14px; border-radius: 10px; overflow: hidden; border: 1px solid #cbd5e1; }
+.cover .shots img { width: 100%; display: block; }
+.cover table.kv td:first-child { width: 96px; }
+.statement { font-size: 10.6px; color: #64748b; margin-top: 12px; }
+.two { display: flex; gap: 14px; }
+.two > div { flex: 1; }
+.num { font-size: 22px; font-weight: 800; color: #1e40af; line-height: 1.1; }
+.stat { display: flex; gap: 8px; margin: 8px 0 10px; }
+.stat div { flex: 1; border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 9px; background: #f8fafc; }
+.stat .lb { font-size: 9.8px; color: #64748b; }
+.small { font-size: 10.4px; color: #64748b; }
+.checks { columns: 2; column-gap: 22px; font-size: 11px; }
+.checks div { break-inside: avoid; margin-bottom: 2px; }
+.ok { color: #166534; font-weight: 700; }
+</style></head><body class="ko"><section class="page cover">
+<div class="kicker">2026 LangChain Personal Agent Hackathon 제출작</div>
+<h1>기록지기</h1>
+<div class="sub">도착한 메일과 공지를 원문과 규정에 비추어 판단하고,<br>결재 요청서·일정표·체크리스트·회신 초안을 만들어 두는<br>Deep Agents 기반 개인 에이전트</div>
+<div class="shots"><img src="shots/cover-ko.png" alt="실제 실행 출력"></div>
+<table class="kv"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td><b>팀명</b></td><td>창기창기</td></tr><tr><td><b>대상</b></td><td>공공기관 기록물 담당 주무관 한 사람</td></tr><tr><td><b>핵심 기능</b></td><td>원문·근거 조회, 규칙 계산, 산출물 생성, 승인 관문, 실행 기록</td></tr><tr><td><b>기반</b></td><td>LangChain Deep Agents (Python), LangSmith, Python 3.12</td></tr><tr><td><b>저장소</b></td><td>github.com/changgi/archive-keeper</td></tr><tr><td><b>제출 자료</b></td><td>submissions/langchain-personal-agent-2026</td></tr></tbody></table>
+<div class="statement">본 산출물은 LangChain KR(랭체인코리아)이 주최하고 AIFactory(인공지능팩토리)가 주관하는 “2026 LangChain Personal Agent Hackathon”에 제출하기 위해 작성했습니다.</div>
+<div class="foot"><span>기록지기(창기창기), 2026 LangChain Personal Agent Hackathon 제출작</span><span>1 / 10</span></div></section><section class="page "><div class="kicker">기록지기 · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">개요</h1>
+<p>기록지기는 공공기관 기록물 담당 주무관 한 사람을 위한 개인 에이전트입니다. 하루 동안 도착한 메일, 전달 메시지, 공모 알림, 뉴스레터를 받아 원문과 기록물 색인, 사용자 프로필을 대조해 지금 필요한 행동이 있는지 판단합니다. 행동이 필요하면 결재 요청서, 변경점이 표시된 일정표, 제출 체크리스트, 근거 각주가 붙은 회신 초안을 실제 파일로 만들고, 필요 없으면 아무것도 만들지 않은 채 이유만 기록합니다. 예제는 합성 데이터(가상 기관 한빛기록원)로 2026년 12월 9일 하루치 이벤트 7건을 재현 모드로 실행한 결과입니다. 7건 중 4건은 산출물을 만들었고, 2건은 침묵했으며, 1건은 승인 거절을 반영했습니다.</p>
+<h2>서비스 개요</h2>
+<table class="kv"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td><b>주요 기능</b></td><td>하루 이벤트 재생, 원문·근거 조회, 중복·중요도 판단, 금액 한도·마감·자격 계산, 산출물 생성, 승인 관문, 실행 기록</td></tr><tr><td><b>입력</b></td><td>이벤트 7건, 기록물 색인 15건, 사용자 프로필 2종</td></tr><tr><td><b>판단</b></td><td>Deep Agents 도구 16개(읽기 8, 계산 3, 산출·기록 3, 외부 행동 2)와 policy.py 규칙</td></tr><tr><td><b>통제</b></td><td>send_email·confirm_calendar는 HumanInTheLoop 승인 뒤에만 실행. 거절하면 보내지 않고 대안 산출물로 전환</td></tr><tr><td><b>재현</b></td><td>API 키 없이 재현 모드(--mode replay)로 같은 판단 궤적과 산출물을 다시 만듦</td></tr><tr><td><b>대회</b></td><td>2026 LangChain Personal Agent Hackathon (aifactory.space/ko/competitions/9326)</td></tr></tbody></table>
+<div class="callout blue">
+  <div class="q">대회 주제: 내가 매번 묻지 않아도 무엇을 해야 하는지 알아차리고, 실제로 도움이 되는 다음 단계까지 준비할 수 있는가?</div>
+  <ul>
+    <li>알아차림: 이벤트 원문을 이전 결정(ledger.json)과 대조해 새 정보와 중요 변화만 처리하고, 중복과 뉴스레터는 이유를 남기고 침묵합니다.</li>
+    <li>다음 단계: 결재 요청서, 일정표(ICS), 제출 체크리스트, 회신 초안을 만들고 외부로 나가는 행동은 승인 관문 앞에서 멈춥니다.</li>
+  </ul>
+</div>
+<h2>요구 사항별 구현 내용</h2>
+<table class=""><thead><tr><th>요구 사항</th><th>구현 내용</th><th>쪽</th></tr></thead><tbody><tr><td>사용자</td><td>공공기관 기록물 담당 주무관 한 사람. 프로필의 한도·리드타임·자격·관심·문체·승인 원칙으로 개인화</td><td>7</td></tr><tr><td>입력</td><td>하루치 이벤트 7건과 기록물 색인 15건. 재현 모드는 scenarios/의 모델 응답 순서를 재생</td><td>3, 6</td></tr><tr><td>판단</td><td>Deep Agents가 도구 16개로 원문과 근거를 조회하고, 금액·마감·자격은 policy.py가 계산</td><td>4, 6</td></tr><tr><td>결과</td><td>결재 요청서, 변경점 표시 일정표와 ICS, 제출 체크리스트, 근거 각주가 붙은 회신 초안</td><td>5, 8</td></tr><tr><td>통제</td><td>외부 발송과 일정 확정은 승인 뒤에만 실행. 거절하면 대안 산출물로 전환</td><td>8</td></tr><tr><td>기록</td><td>ledger.json, trace.json(LangSmith run tree 형식), trace.md, records/ 8건</td><td>8, 9</td></tr></tbody></table>
+<h2>결과 요약</h2>
+<table class="kv"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td><b>하루 재생</b></td><td>이벤트 7건: 행동 4, 침묵 2, 승인 거절 1. 도구 호출 52회, 모델 호출 60회, 승인 중단 3건, 오류 0건</td></tr><tr><td><b>회귀 테스트</b></td><td>14건 통과, 실패 0건 (pytest, 2026-12-15)</td></tr><tr><td><b>도구</b></td><td>Deep Agents 도구 16개 (읽기 8, 계산 3, 산출·기록 3, 외부 행동 2)</td></tr><tr><td><b>근거 기록물</b></td><td>예제 기록물 15건 (계약·예산·규정·공지·공모·선례)</td></tr><tr><td><b>개인화</b></td><td>같은 수정 견적, 결재 한도 1,000,000원이면 결재 요청서 / 3,000,000원이면 발주 요청 초안</td></tr><tr><td><b>신뢰 라벨</b></td><td>AI-TFL 종합 등급 B (최저 E), claim 6건, 측정불가 3건, 철회·보류 3건</td></tr><tr><td><b>실행 기록</b></td><td>records/ 8건(하루 7건과 개인화 비교 1건), 모두 재현 모드</td></tr></tbody></table>
+<div class="foot"><span>기록지기(창기창기), 2026 LangChain Personal Agent Hackathon 제출작</span><span>2 / 10</span></div></section><section class="page "><div class="kicker">기록지기 · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">서비스 구성</h1>
+<p>기록지기는 Python 패키지 하나와 명령줄 실행기로 구성됩니다. create_deep_agent로 만든 에이전트 하나가 이벤트를 받아 도구를 스스로 고르고 호출합니다. 금액·마감·자격 같은 숫자는 LLM을 거치지 않고 policy.py가 계산하며, 외부로 나가는 두 도구는 HumanInTheLoop 승인 관문 뒤에 있습니다.</p>
+<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 590" width="1120" height="590" font-family="'Noto Sans KR','Noto Sans CJK KR',sans-serif">
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#64748b"/></marker></defs>
+<rect x="0" y="0" width="1120" height="590" fill="#f8fafc"/>
+<rect x="20" y="18" width="330" height="66" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="185" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">사용자 프로필</text>
+<text x="185" y="69" text-anchor="middle" font-size="14" fill="#475569">profile.yaml</text>
+<line x1="185" y1="84" x2="185" y2="110" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="395" y="18" width="330" height="66" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="560" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">기록물 색인</text>
+<text x="560" y="69" text-anchor="middle" font-size="14" fill="#475569">records/ 15건</text>
+<line x1="560" y1="84" x2="560" y2="110" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="770" y="18" width="330" height="66" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="935" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">이벤트</text>
+<text x="935" y="69" text-anchor="middle" font-size="14" fill="#475569">events/ 7건</text>
+<line x1="935" y1="84" x2="935" y2="110" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="20" y="112" width="1080" height="284" rx="14" fill="#ffffff" stroke="#1e40af" stroke-width="2"/>
+<rect x="20" y="112" width="1080" height="40" rx="14" fill="#1e40af"/>
+<text x="40" y="139" font-size="18" font-weight="700" fill="#ffffff">Deep Agents (create_deep_agent)</text>
+<text x="1070" y="139" text-anchor="end" font-size="15" fill="#dbeafe">계획  write_todos</text>
+<rect x="40" y="168" width="140" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="110" y="195" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">읽기 8</text>
+<text x="196" y="195" font-size="14.5" fill="#1e293b">read_event · list_inbox · check_materiality · search_archive · get_record · get_profile · get_memory_notes · read_calendar</text>
+<rect x="40" y="226" width="140" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="110" y="253" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">계산 3</text>
+<text x="196" y="253" font-size="14.5" fill="#1e293b">check_budget · check_deadline · check_eligibility</text>
+<rect x="40" y="284" width="140" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="110" y="311" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">산출·기록 3</text>
+<text x="196" y="311" font-size="14.5" fill="#1e293b">save_artifact · prepare_approval_doc · record_decision</text>
+<rect x="40" y="336" width="620" height="46" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="56" y="355" font-size="15" font-weight="700" fill="#92400e">HumanInTheLoop 승인 관문  interrupt</text>
+<text x="56" y="375" font-size="13" fill="#92400e">approve → 실행   reject → 실행 안 함, 대안 산출물</text>
+<rect x="676" y="336" width="404" height="46" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="692" y="355" font-size="14" font-weight="700" fill="#334155">외부 행동 2 (승인 관문 뒤)</text>
+<text x="692" y="375" font-size="13" fill="#475569">send_email · confirm_calendar</text>
+<line x1="185" y1="396" x2="185" y2="424" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="20" y="426" width="330" height="78" rx="10" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.5"/>
+<text x="185" y="458" text-anchor="middle" font-size="17" font-weight="700" fill="#14532d">산출물</text>
+<text x="185" y="484" text-anchor="middle" font-size="13" fill="#166534">결재 요청서 · 일정표(ICS) · 체크리스트 · 회신 초안</text>
+<line x1="560" y1="396" x2="560" y2="424" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="395" y="426" width="330" height="78" rx="10" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.5"/>
+<text x="560" y="458" text-anchor="middle" font-size="17" font-weight="700" fill="#14532d">ledger.json</text>
+<text x="560" y="484" text-anchor="middle" font-size="13" fill="#166534">스레드 상태 · 결정 · 승인</text>
+<line x1="935" y1="396" x2="935" y2="424" stroke="#64748b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="770" y="426" width="330" height="78" rx="10" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.5"/>
+<text x="935" y="458" text-anchor="middle" font-size="17" font-weight="700" fill="#14532d">trace.json · trace.md</text>
+<text x="935" y="484" text-anchor="middle" font-size="13" fill="#166534">LangSmith run tree 형식 실행 기록</text>
+<text x="560" y="546" text-anchor="middle" font-size="15" fill="#475569">재현 모드: 모델 응답만 시나리오대로 재생. 도구 실행·계산·승인 관문·산출물·기록은 실제 코드.</text>
+</svg><div class="cap">서비스 구성도. 재현 모드에서는 모델 응답만 시나리오를 따르고 나머지는 모두 실제 코드가 실행됩니다.</div></div>
+<h2>구성 요소</h2>
+<table class=""><thead><tr><th>구성 요소</th><th>역할</th><th>파일</th></tr></thead><tbody><tr><td>에이전트</td><td>Deep Agents 조립, 시스템 프롬프트, interrupt_on 승인 관문</td><td><code>src/archive_keeper/agent.py</code></td></tr><tr><td>정책 엔진</td><td>내용 지문, 중복·중요 변화, 한도·마감·자격 계산 (LLM 없는 결정 규칙)</td><td><code>src/archive_keeper/policy.py</code></td></tr><tr><td>도구 16개</td><td>읽기 8, 계산 3, 산출·기록 3, 외부 행동 2</td><td><code>src/archive_keeper/tools.py</code></td></tr><tr><td>실행기</td><td>하루 재생, 승인 중단과 재개, 결과 집계, 프로필 비교</td><td><code>runner.py</code>, <code>cli.py</code></td></tr><tr><td>상태 저장</td><td>스레드 상태·결정·승인·발송 이력(ledger.json) 원자적 저장</td><td><code>src/archive_keeper/store.py</code></td></tr><tr><td>추적</td><td>LangChain 콜백을 LangSmith run tree 형식의 trace.json·trace.md로 기록</td><td><code>src/archive_keeper/trace.py</code></td></tr><tr><td>데이터</td><td>프로필 2종, 기록물 15건, 이벤트 7건, 재현 시나리오 7건</td><td><code>data/</code>, <code>scenarios/</code></td></tr></tbody></table>
+<h2>처리 절차</h2>
+<ol>
+  <li>이벤트 수신: <code>data/events</code>의 하루치 이벤트 7건을 순서대로 읽습니다.</li>
+  <li>원문 확인: <code>read_event</code>로 원문을, <code>check_materiality</code>로 스레드 지문과 중요 변화를 확인합니다.</li>
+  <li>근거 조회: <code>search_archive</code>로 기록물 색인을 찾고 <code>get_record</code>로 계약·예산·규정·공지 원문을 읽습니다.</li>
+  <li>규칙 계산: <code>check_budget</code>(한도·증액 비율), <code>check_deadline</code>(마감·리드타임), <code>check_eligibility</code>(자격)로 숫자를 계산합니다.</li>
+  <li>산출물 생성: <code>prepare_approval_doc</code>으로 결재 요청서를, <code>save_artifact</code>로 일정표(ICS)·체크리스트·회신 초안을 실제 파일로 만듭니다.</li>
+  <li>승인 관문: <code>send_email</code>·<code>confirm_calendar</code>는 interrupt에서 멈추고, 승인하면 실행하며 거절하면 대안 산출물을 만듭니다.</li>
+  <li>기록: <code>record_decision</code>으로 판단과 이유를 남기고, ledger.json과 trace.json·trace.md에 실행 전체를 저장합니다.</li>
+</ol>
+<div class="foot"><span>기록지기(창기창기), 2026 LangChain Personal Agent Hackathon 제출작</span><span>3 / 10</span></div></section><section class="page "><div class="kicker">기록지기 · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">Deep Agents 활용</h1>
+<p>기록지기는 LangChain Deep Agents의 <code>create_deep_agent</code>로 에이전트를 만들고, 계획·도구·승인 관문·체크포인터를 그대로 사용합니다. 판단은 모델이 하되 숫자와 규칙은 <code>policy.py</code>가 계산하고, 외부로 나가는 두 도구만 <code>interrupt_on</code>으로 멈춥니다. 이 제출물의 실행 기록은 <code>--mode replay</code>로 만들었습니다. 모델 응답만 시나리오 파일에서 순서대로 재생되고, 도구 실행·계산·승인 관문·산출물·기록은 모두 실제 코드가 수행합니다.</p>
+<table class=""><thead><tr><th>기능</th><th>적용 내용</th><th>코드</th></tr></thead><tbody><tr><td>create_deep_agent</td><td>에이전트 이름 <code>archive-keeper</code>, 시스템 프롬프트, 도구 16개, <code>interrupt_on</code>, InMemorySaver 체크포인터</td><td><code>agent.py</code></td></tr><tr><td>계획</td><td>TodoListMiddleware로 실행마다 할 일 목록을 만들고 갱신 (<code>write_todos</code>)</td><td><code>agent.py</code></td></tr><tr><td>도구 — 읽기 8</td><td><code>read_event</code>, <code>list_inbox</code>, <code>check_materiality</code>, <code>search_archive</code>, <code>get_record</code>, <code>get_profile</code>, <code>get_memory_notes</code>, <code>read_calendar</code></td><td><code>tools.py</code></td></tr><tr><td>도구 — 계산 3</td><td><code>check_budget</code>, <code>check_deadline</code>, <code>check_eligibility</code></td><td><code>tools.py</code></td></tr><tr><td>도구 — 산출·기록 3</td><td><code>save_artifact</code>, <code>prepare_approval_doc</code>, <code>record_decision</code></td><td><code>tools.py</code></td></tr><tr><td>도구 — 외부 행동 2</td><td><code>send_email</code>, <code>confirm_calendar</code>. HumanInTheLoop 승인 관문 뒤에서만 실행</td><td><code>agent.py</code></td></tr><tr><td>HumanInTheLoop</td><td><code>interrupt_on</code>에 두 외부 도구를 지정. approve만 실행하고 reject는 실행하지 않음</td><td><code>agent.py</code></td></tr><tr><td>추적</td><td>LangChain 콜백(TraceRecorder)이 LangSmith run tree 형식으로 run마다 id·parent_id·run_type·inputs·outputs·status를 기록. LANGSMITH_API_KEY가 있으면 같은 실행이 LangSmith로 전송</td><td><code>trace.py</code></td></tr><tr><td>개인화</td><td>시스템 프롬프트의 조직·직책·이름·목표·문체를 <code>data/profile.yaml</code>에서 채움</td><td><code>agent.py</code>, <code>profile.py</code></td></tr></tbody></table>
+<h3>한 실행의 실제 도구 순서 (01번 실행, 12회 호출)</h3>
+<pre class="light">write_todos → get_profile → read_event → check_materiality → search_archive → get_record → get_record → get_record → check_budget → prepare_approval_doc → save_artifact → record_decision</pre>
+<p class="small">모든 호출의 입력·출력·시각은 <code>outputs/day-2026-12-09/01-evt-1209-001/trace.json</code>에 남습니다. <code>trace.md</code>에서 같은 내용을 사람이 읽는 타임라인으로 볼 수 있습니다.</p>
+<div class="callout">
+<p><b>서브에이전트를 두지 않은 이유.</b> 기록관 업무는 한 사람의 판단 흐름이 끊기지 않고 이어지는 것이 중요하고, 이 대회의 배점 기준에도 서브에이전트 수나 연동 채널 수 항목은 없습니다. 그래서 하나의 깊은 에이전트와 도구 16개, 결정적 규칙으로 구성했습니다. 대신 각 도구가 실제 원문 파일과 상태(ledger)를 다루고, 실행마다 그 흔적을 남깁니다.</p>
+</div>
+<div class="foot"><span>기록지기(창기창기), 2026 LangChain Personal Agent Hackathon 제출작</span><span>4 / 10</span></div></section><section class="page "><div class="kicker">기록지기 · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">하루 재생 결과</h1>
+<p>2026년 12월 9일 하루치 이벤트 7건을 <code>python -m archive_keeper.cli day --now 2026-12-09T12:00:00+09:00</code> 명령으로 재생한 결과입니다. 각 실행은 원문 확인, 근거 조회, 규칙 계산, 산출물, 기록의 순서를 따르고, 행동이 필요 없는 건은 이유만 남기고 침묵합니다. 4건은 산출물을 만들었고, 2건은 침묵했으며, 1건은 승인 거절을 반영했습니다.</p>
+<table class="day"><thead><tr><th>#</th><th>도착한 것</th><th>판단</th><th>결과</th></tr></thead><tbody><tr><td>1</td><td>수정 견적 1,240,000원 (원 계약 890,000원)</td><td><span class="chip ">행동</span></td><td>결재 요청서와 회신 초안을 만들고 발송은 보류</td></tr><tr><td>2</td><td>같은 견적 메일 재전송</td><td><span class="chip gray">침묵</span></td><td>같은 스레드·같은 지문 → 아무 것도 만들지 않고 이유만 기록</td></tr><tr><td>3</td><td>[전달] 회의 장소·시간 변경</td><td><span class="chip ">행동</span></td><td>확정 공지 R-1006과 대조해 장소만 변경. 공지에 없는 15시 변경설은 [확인 필요]. 일정표와 ICS</td></tr><tr><td>4</td><td>공모·교육 알림 4건</td><td><span class="chip ">행동</span></td><td>자격·마감 필터 → R-1008 1건만 체크리스트, 3건은 이유와 함께 제외</td></tr><tr><td>5</td><td>교육원 자료 사용 협조 요청</td><td><span class="chip ">행동</span></td><td>공공누리 제1유형(R-1010)과 선례(R-1011) 근거로 회신 초안 → 승인 후 발송 1통</td></tr><tr><td>6</td><td>외부기관 자료 제공 협조 요청</td><td><span class="chip warn">승인 거절</span></td><td>승인 거절을 반영해 보내지 않고 결재 요청서와 후속 할 일 생성</td></tr><tr><td>7</td><td>월간 뉴스레터</td><td><span class="chip gray">침묵</span></td><td>업무에 필요한 새 정보 없음 → 개입하지 않음</td></tr></tbody></table>
+<h2>실행 통계</h2>
+<table class=""><thead><tr><th>기록</th><th>도구 호출</th><th>모델 호출</th><th>승인 중단</th><th>오류</th><th>최종 행동</th></tr></thead><tbody><tr><td>01</td><td>12</td><td>13</td><td>0</td><td>0</td><td>handled</td></tr><tr><td>02</td><td>2</td><td>3</td><td>0</td><td>0</td><td>silent</td></tr><tr><td>03</td><td>9</td><td>10</td><td>1</td><td>0</td><td>handled</td></tr><tr><td>04</td><td>13</td><td>14</td><td>0</td><td>0</td><td>handled</td></tr><tr><td>05</td><td>8</td><td>9</td><td>1</td><td>0</td><td>handled</td></tr><tr><td>06</td><td>6</td><td>8</td><td>1</td><td>0</td><td>rejected</td></tr><tr><td>07</td><td>2</td><td>3</td><td>0</td><td>0</td><td>silent</td></tr><tr><td><b>합계</b></td><td><b>52</b></td><td><b>60</b></td><td><b>3</b></td><td><b>0</b></td><td><b>4 / 2 / 1</b></td></tr></tbody></table>
+<ul>
+  <li>침묵 2건은 모두 <code>record_decision(decision="silent")</code>으로 이유가 남아 있습니다.</li>
+  <li>승인 중단 3건(03 일정 확정, 05 메일 발송, 06 메일 발송)은 모두 응답 뒤 정상 종료됐습니다.</li>
+  <li>승인 뒤 <code>outbox</code>에 발송본(.eml)이 생긴 것은 05번 건 1통뿐이고, 06번의 outbox 폴더는 비어 있습니다.</li>
+  <li>모든 실행의 오류는 0건입니다.</li>
+</ul>
+<h2>산출물 예 — 변경점 표시 일정표 (03번 건)</h2>
+<pre class="light"># 일정 변경점 — 제4차 기록관리 교육 운영회의 (2026-12-11)
+
+| 항목 | 기존 일정표 | 확정 공지 기준 | 조치 |
+|---|---|---|---|
+| 장소 | 대전 본원 2동 대회의실 | **세종청사 3동 302호** | 변경 |
+| 시각 | 14:00~15:30 | **14:00~15:30** | 변경 없음 |
+| 안건 | 2027 교육과정 편성(안) 외 2건 | 동일 | - |
+
+근거
+- 확정 공지: R-1006 (문서관리시스템 제2026-412호, 2026-12-09 08:40 게시)
+- 기존 공지: R-1005 (2026-12-05)
+- 전달 메시지: evt-1209-003 — &quot;15시로 바뀐 것 같다&quot;는 내용은 공지에 없음
+  → [확인 필요: 시각 변경 여부, 교육운영팀 이지훈 주무관에게 확인]
+</pre>
+<div class="foot"><span>기록지기(창기창기), 2026 LangChain Personal Agent Hackathon 제출작</span><span>5 / 10</span></div></section><section class="page "><div class="kicker">기록지기 · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">판단 규칙</h1>
+<p>판단의 핵심은 이 건이 새로운지, 같은지, 무엇이 바뀌었는지입니다. 이 판단은 모델의 즉흥성에 맡기지 않고 <code>policy.py</code>의 결정 규칙으로 계산하며, <code>policy.py</code>의 공개 함수 14개 규칙을 회귀 테스트 14건으로 고정했습니다(2026-12-15, 실패 0건).</p>
+<h3>1. 내용 지문</h3>
+<p>제목의 Re:·[재]·Fwd:를 떼고 금액·날짜·장소·마감·자격 요건만 뽑아 정규화한 뒤 SHA-256 지문을 만듭니다. 메일 ID와 수신 시각처럼 재전송마다 달라지는 값은 제외합니다.</p>
+<table class=""><thead><tr><th>두 이벤트</th><th>지문</th><th>판단</th></tr></thead><tbody><tr><td>evt-1209-001 / evt-1209-002 «수정 견적 송부» vs «[재] 수정 견적 송부»</td><td>동일</td><td>duplicate — 아무것도 만들지 않음</td></tr><tr><td>같은 견적, 금액만 1,400,000원으로 변경</td><td>다름</td><td>changed — amounts 변화 감지 후 재판단</td></tr><tr><td>회의 장소만 대전에서 세종으로 변경</td><td>다름</td><td>changed — location 변화만 추출</td></tr></tbody></table>
+<h3>2. 세 가지 관문</h3>
+<table class=""><thead><tr><th>관문</th><th>규칙</th></tr></thead><tbody><tr><td>중복</td><td>스레드의 마지막 지문과 같거나, 다른 경로로 같은 지문이 이미 처리됐으면 duplicate</td></tr><tr><td>해결 완료</td><td>resolved_at이 있고 지문이 있으면 내용 변화가 없을 때만 resolved. 지문이 없으면 new로 봅니다(이슈 #1 수정)</td></tr><tr><td>중요 변화</td><td>금액·날짜·장소·마감·자격 중 하나라도 달라졌을 때만 changed로 다시 판단</td></tr></tbody></table>
+<h3>3. 공모 자격·마감·관심사 필터 (evt-1209-004)</h3>
+<table class=""><thead><tr><th>공모</th><th>마감</th><th>자격</th><th>결과</th></tr></thead><tbody><tr><td>2027 전국 대학생 공공기록 활용 아이디어 공모전</td><td>12-15 (6일)</td><td>대학생·대학원생</td><td>추천 안 함 — 자격 미달</td></tr><tr><td>2026 기록관리 교육 콘텐츠 공모전</td><td>12-18 (9일)</td><td>공공기관 재직자·전문요원</td><td>착수 — 자격 충족, 리드타임(7일) 안</td></tr><tr><td>AI 기반 기록물 정리 아이디어 공모</td><td>12-14 (5일)</td><td>기업·법인</td><td>추천 안 함 — 개인 참가 불가</td></tr><tr><td>2027 공공데이터 활용 경진대회</td><td>12-30 (21일)</td><td>제한 없음</td><td>보류 — 리드타임 밖</td></tr></tbody></table>
+<h3>4. 금액·마감·자격 계산과 확인 필요</h3>
+<ul>
+  <li><code>check_budget</code>: 금액과 기준 금액의 차이·비율을 계산하고, 프로필의 <code>approval_limit_krw</code>를 넘거나 증액이 10%를 넘으면 <code>needs_approval</code>로 표시합니다.</li>
+  <li><code>check_deadline</code>: 마감까지 남은 일수와 프로필의 <code>deadline_lead_days</code>를 비교합니다.</li>
+  <li><code>check_eligibility</code>: 공모의 자격 요건과 프로필의 <code>eligibility</code>를 맞춰 봅니다.</li>
+  <li>확인하지 못한 값은 지어내지 않고 <code>[확인 필요: 무엇을 누구에게]</code>로 남깁니다. 예: 일정 변경점 문서의 15시 변경설.</li>
+</ul>
+<div class="checks">
+  <div>· 제목 정규화</div><div>· 재전송 지문</div><div>· 금액 변경 지문</div><div>· 지문 없는 해결 완료 처리</div>
+  <div>· 해결 완료 판정</div><div>· 중복 판정</div><div>· 신규·변경 판정</div><div>· 한도 초과·이내</div>
+  <div>· 증액 비율</div><div>· 마감·리드타임</div><div>· 자격 관문</div><div>· 기록물 검색</div>
+  <div>· 처리 완료 스레드 후속 메일</div><div>· 실행 산출물 존재</div>
+</div>
+<div class="foot"><span>기록지기(창기창기), 2026 LangChain Personal Agent Hackathon 제출작</span><span>6 / 10</span></div></section><section class="page "><div class="kicker">기록지기 · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">개인화</h1>
+<p>개인화는 화면 문구가 아니라 행동의 분기로 보여 줍니다. 프로필 값 하나를 바꾸면 같은 수정 견적 이벤트에 대해 다른 산출물이 나옵니다. <code>python -m archive_keeper.cli compare</code>를 실행하면 같은 이벤트, 같은 도구, 같은 규칙으로 두 프로필을 비교하며, 분기는 시나리오가 아니라 <code>check_budget</code>의 실제 계산 결과를 읽어 일어납니다.</p>
+<table class=""><thead><tr><th>프로필</th><th>결재 한도</th><th>check_budget 결과</th><th>실제 행동</th><th>산출물</th></tr></thead><tbody><tr><td>A — 기본 설정<br><code>data/profile.yaml</code></td><td>1,000,000원</td><td>240,000원 초과 · needs_approval</td><td>결재 요청서 작성</td><td><code>artifacts/결재요청_…md</code></td></tr><tr><td>B — 위임전결 300만원<br><code>data/profile_limit300.yaml</code></td><td>3,000,000원</td><td>한도 내</td><td>발주 요청 초안 작성</td><td><code>drafts/발주요청초안_한빛인쇄.md</code></td></tr></tbody></table>
+<div class="fig"><img src="shots/compare-ko.png" alt="개인화 비교 실행 결과"><div class="cap">outputs/profile-compare/compare.json 의 두 실행과 B 프로필의 발주 요청 초안(실제 출력).</div></div>
+<h2>개인화에 쓰는 값</h2>
+<table class=""><thead><tr><th>프로필 항목</th><th>값(예시)</th><th>바뀌면 달라지는 것</th></tr></thead><tbody><tr><td><code>approval_limit_krw</code></td><td>1,000,000</td><td>결재 요청서와 발주 요청 초안 분기 (실행 기록 2건으로 확인)</td></tr><tr><td><code>deadline_lead_days</code></td><td>7</td><td>공모를 지금 착수할지 다음 주에 다시 볼지 (테스트로 확인)</td></tr><tr><td><code>eligibility</code></td><td>공공기관 재직자, 개인, 성인, 기록물관리 전문요원</td><td>자격 미달 공모를 추천할지</td></tr><tr><td><code>interests</code></td><td>기록관리 교육, 공공데이터, 고문서, 디지털 아카이브</td><td>알림 4건을 어떤 순서로 볼지</td></tr><tr><td><code>tone</code></td><td>간결한 공문체, 존댓말, 근거 각주</td><td>회신 초안의 문체</td></tr><tr><td><code>never_without_approval</code></td><td>대외 메일 발송, 일정 확정·변경 통보, 지출·계약 변경 집행</td><td>승인 관문이 걸리는 행동</td></tr><tr><td>개인 메모 <code>data/notes/2026-12.md</code></td><td>«대외 발송은 초안 → 결재 → 발송 순서»</td><td>과거 결정과 같은 순서를 따름</td></tr></tbody></table>
+<p class="small">이 가운데 실행 기록(compare.json)으로 분기를 확인한 축은 결재 한도입니다. 나머지 항목은 프로필과 프롬프트, 테스트에 반영되어 있으나 각 축의 실행 기록을 따로 남기지는 않았습니다.</p>
+<div class="foot"><span>기록지기(창기창기), 2026 LangChain Personal Agent Hackathon 제출작</span><span>7 / 10</span></div></section><section class="page "><div class="kicker">기록지기 · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">통제와 추적</h1>
+<p>외부로 나가는 두 행동(메일 발송, 일정 확정)은 HumanInTheLoop 승인 관문에서 멈춥니다. 승인 요청에는 받는 사람·제목·본문·도구 이름이 그대로 담기고, 승인자는 approve 또는 reject로 답합니다. 승인 전에는 도구가 실행되지 않으며, 거절하면 에이전트가 거절 사유를 읽고 대안 산출물을 만듭니다. 모든 run은 LangSmith run tree 형식으로 저장됩니다.</p>
+<h2>승인 관문 (실행 기록으로 확인)</h2>
+<table class=""><thead><tr><th>기록</th><th>요청</th><th>결정</th><th>결과</th></tr></thead><tbody><tr><td>03-act</td><td>장소 변경 일정표 → <code>confirm_calendar</code></td><td><span class="chip ">approve</span></td><td>일정 확정 반영, 변경점 문서와 ICS 생성</td></tr><tr><td>05-act</td><td>공공누리 회신 → <code>send_email</code></td><td><span class="chip ">approve</span></td><td>발송 실행, <code>outbox/*.eml</code> 1통 생성</td></tr><tr><td>06-rejected</td><td>자료 제공 회신 → <code>send_email</code></td><td><span class="chip warn">reject</span></td><td>실행하지 않음. 결재 요청서와 후속 할 일로 전환, outbox 폴더 비어 있음</td></tr></tbody></table>
+<h2>대표 사례 — evt-1209-001 수정 견적</h2>
+<div class="callout">
+<p>인쇄 업체가 890,000원이던 견적을 1,240,000원으로 올렸을 때, 기록지기는 계약 R-1001, 예산 R-1003, 규정 R-1004를 조회하고 <code>check_budget</code>으로 결재 한도 1,000,000원을 240,000원 넘는다고 계산했습니다(증액 39.3%). 결재 요청서와 회신 초안을 만들고 발송은 하지 않았습니다. 예산 잔액 110,000원으로 증액분을 채우지 못하는 부분은 <code>[확인 필요: 재배정 가능 세부항목]</code>으로 남겼습니다.</p>
+</div>
+<h2>한 건의 추적 예 — evt-1209-006 (승인 거절)</h2>
+<table class=""><thead><tr><th>단계</th><th>내용</th></tr></thead><tbody><tr><td>입력</td><td>한빛시기록관의 교육 운영 자료 협조 요청 (수신 10:05, 희망 수신 12-11)</td></tr><tr><td>읽은 근거</td><td>R-1014 업무분장 — 결재선 담당→과장→부서장, 대외 발송은 부서장 결재 후</td></tr><tr><td>도구 호출 (6회)</td><td><code>write_todos → read_event → get_record → save_artifact → save_artifact → record_decision</code></td></tr><tr><td>승인 결과</td><td>reject — «대외 발송은 부서장 결재 후. 만족도 조사 원자료의 개인정보 포함 여부를 먼저 확인해야 합니다.»</td></tr><tr><td>최종 행동</td><td>발송하지 않음. 결재 요청서(<code>artifacts/결재요청_한빛시기록관_자료제공.md</code>)와 보류 초안, 비식별 처리 후속 할 일</td></tr><tr><td>검증</td><td><code>outbox/</code> 폴더가 비어 있음 — 발송이 실제로 일어나지 않았음을 파일로 확인</td></tr></tbody></table>
+<h2>기록 형식</h2>
+<ul>
+  <li><code>trace.json</code>: run마다 <code>id</code>, <code>parent_id</code>, <code>run_type</code>(chain/llm/tool), <code>name</code>, <code>inputs</code>, <code>outputs</code>, <code>start_time</code>, <code>end_time</code>, <code>status</code></li>
+  <li><code>marks</code>: input, approval_request, approval_decision, final — 실행 중 사건을 시각과 함께 남김</li>
+  <li><code>ledger.json</code>: 스레드 상태, 내용 지문, 결정, 승인, 발송 이력 — 다음 이벤트의 중복·중요도 판정 근거</li>
+</ul>
+<div class="foot"><span>기록지기(창기창기), 2026 LangChain Personal Agent Hackathon 제출작</span><span>8 / 10</span></div></section><section class="page "><div class="kicker">기록지기 · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">실행 기록과 신뢰 라벨</h1>
+<p>요구된 핵심 실행 기록 5건 이상에 대해 <code>records/</code> 8건(하루 7건과 개인화 비교 1건)을 남겼습니다. 각 파일에는 입력 원문, 판단과 근거, 도구 호출 요약, 산출물 내용, 최종 메시지가 들어 있습니다. 모든 기록은 재현 모드(<code>--mode replay</code>)로 실행했으며, 실제 모델 호출(<code>--mode live</code>) 기록은 이 제출물에 포함하지 않았습니다.</p>
+<table class=""><thead><tr><th>파일</th><th>사건</th><th>판단</th><th>도구 호출</th><th>산출물</th></tr></thead><tbody><tr><td><code>01-act.json</code></td><td>한도 초과 수정 견적</td><td>handled</td><td>12</td><td>결재 요청서, 회신 초안</td></tr><tr><td><code>02-silent.json</code></td><td>같은 견적 재전송</td><td>silent</td><td>2</td><td>—</td></tr><tr><td><code>03-act.json</code></td><td>회의 장소·시간 변경 전달</td><td>handled</td><td>9</td><td>일정 변경점, ICS</td></tr><tr><td><code>04-act.json</code></td><td>공모·교육 알림 4건</td><td>handled</td><td>13</td><td>제출 체크리스트</td></tr><tr><td><code>05-act.json</code></td><td>교육자료 사용 협조 요청</td><td>handled</td><td>8</td><td>회신 초안, 발송본(.eml)</td></tr><tr><td><code>06-rejected.json</code></td><td>외부기관 자료 제공 요청</td><td>rejected</td><td>6</td><td>결재 요청서, 보류 초안</td></tr><tr><td><code>07-silent.json</code></td><td>월간 뉴스레터</td><td>silent</td><td>2</td><td>—</td></tr><tr><td><code>b1-act.json</code></td><td>한도 300만 프로필 비교</td><td>handled</td><td>7</td><td>발주 요청 초안</td></tr></tbody></table>
+<h2>신뢰 라벨 (AI-TFL)</h2>
+<p>영양성분표처럼 이 출품작의 주장을 등급으로 찍어 둡니다. <code>docs/claims.json</code>을 <code>tools/claims_measure.py</code>로 저장소에서 다시 세어 만들었고, 종합 등급은 <b>B</b>(최저 E), claim 6건, 측정불가 3건입니다.</p>
+<table class=""><thead><tr><th>ID</th><th>주장</th><th>값</th><th>등급</th><th>근거</th></tr></thead><tbody><tr><td><b>C01</b></td><td>Deep Agents 도구 16개로 원문 조회·계산·산출물·기록을 한 실행에 처리</td><td>16 개</td><td>L2/code · <b>B</b></td><td><code>src/archive_keeper/tools.py</code></td></tr><tr><td><b>C02</b></td><td>하루치 이벤트 7건을 중복·중요도·자격 규칙으로 갈라 처리(침묵 포함)</td><td>7 건</td><td>L2/measured · <b>B</b></td><td><code>data/events/2026-12-09.jsonl</code></td></tr><tr><td><b>C03</b></td><td>예제 기록물 15건을 근거로 원문 조회·금액 계산</td><td>15 건</td><td>L2/measured · <b>B</b></td><td><code>data/records</code></td></tr><tr><td><b>C04</b></td><td>회귀 테스트 14건 통과 · 실패 0건 (중복·중요도·승인·거절 포함)</td><td>14 건</td><td>L2/measured · <b>B</b></td><td><code>tests/test_policy.py</code></td></tr><tr><td><b>C05</b></td><td>외부 발송·일정 확정은 승인 전 실행되지 않고, 거절하면 대안 산출물로 바뀐다</td><td>—</td><td>L2/code · <b>C</b></td><td><code>src/archive_keeper/agent.py</code></td></tr><tr><td><b>C06</b></td><td>확인하지 못한 값은 지어내지 않고 [확인 필요: …] 로 남긴다</td><td>—</td><td>L1/ai · <b>E</b></td><td><code>—</code></td></tr></tbody></table>
+<h3>측정불가 (감점 없음)</h3>
+<ul class="small">
+  <li>실제 기관 데이터에서의 시간 절감(25~40분 → 30초) — 합성 시나리오 기준 추정, 실측하지 않음</li>
+  <li>실제 메일·캘린더 시스템 연동 성공률 — 샌드박스 어댑터만 있음, 연동 전</li>
+  <li>자유 추론 모드(--mode live)의 판단 정확도 — 표본 실행이 아직 없음</li>
+</ul>
+<h2>철회·보류 기록 (재검토 3건: 수정 2, 보류 1, 철회 0)</h2>
+<table class=""><thead><tr><th>항목</th><th>이전</th><th>현재</th><th>사유</th><th>확인일</th></tr></thead><tbody><tr><td>처리 완료 스레드의 후속 메일이 침묵으로 판정</td><td>확실(resolved — 처리 완료로 간주)</td><td><span class="chip ">수정</span></td><td>지문이 없으면 new로 보게 고침. 이슈 #1, 회귀 테스트 3건 추가</td><td>2026-12-09</td></tr><tr><td>README의 «11 passed»</td><td>확실(문서에 11건)</td><td><span class="chip ">수정</span></td><td>실제 실행은 14 passed — 문서를 실행 결과로 바꿈</td><td>2026-12-15</td></tr><tr><td>«25~40분 → 30초» 시간 절감</td><td>확실(README 1절 사용 전→후 표)</td><td><span class="chip warn">보류</span></td><td>합성 시나리오 추정 — 측정불가로 분리</td><td>2026-12-15</td></tr></tbody></table>
+<p class="small">외부에서 지적받아 고친 기록을 남깁니다 — 이슈 #1 (Matt Abate, LangChain). 원문: <code>docs/retracted.json</code>, <code>docs/retracted.md</code></p>
+<div class="foot"><span>기록지기(창기창기), 2026 LangChain Personal Agent Hackathon 제출작</span><span>9 / 10</span></div></section><section class="page "><div class="kicker">기록지기 · 2026 LangChain Personal Agent Hackathon</div><h1 class="title">재현 방법과 한계</h1>
+<p>API 키 없이 같은 결과를 재현할 수 있습니다. 재현 모드에서는 모델 응답만 <code>scenarios/</code>에 적힌 순서를 재생하고, 도구 실행·계산·승인 관문·산출물 생성은 실제 코드가 수행합니다. 검증하지 못한 부분은 아래 한계에 적었습니다.</p>
+<h2>실행 명령</h2>
+<pre>git clone https://github.com/changgi/archive-keeper &amp;&amp; cd archive-keeper
+pip install -r requirements.txt
+export PYTHONPATH=src
+python -m archive_keeper.cli day --now 2026-12-09T12:00:00+09:00      # 하루치 7건 재생
+python -m archive_keeper.cli compare --now 2026-12-09T12:00:00+09:00  # 프로필 비교
+python -m pytest -q tests                                             # 14 passed
+python submissions/langchain-personal-agent-2026/replay.py            # 제출 재현 검사
+
+# 실제 모델과 LangSmith 추적 (키 필요)
+cp .env.example .env    # ANTHROPIC_API_KEY 등 입력
+python -m archive_keeper.cli day --mode live --model anthropic:claude-sonnet-4-5</pre>
+<h2>저장소 구성</h2>
+<table class=""><thead><tr><th>경로</th><th>내용</th></tr></thead><tbody><tr><td><code>src/archive_keeper/agent.py</code> · <code>policy.py</code></td><td>Deep Agents 조립, 시스템 프롬프트, interrupt_on 승인 관문 · 지문·중복·중요 변화·한도·마감·자격 규칙</td></tr><tr><td><code>src/archive_keeper/tools.py</code> · <code>trace.py</code></td><td>도구 16개 (읽기 8, 계산 3, 산출·기록 3, 외부 2) · LangChain 콜백을 LangSmith run tree 형식으로 기록</td></tr><tr><td><code>data/profile.yaml</code> · <code>records/</code>(15) · <code>events</code>(7)</td><td>개인화 단일 출처 · 예제 기록물 · 하루치 이벤트</td></tr><tr><td><code>outputs/day-2026-12-09/</code></td><td>실행 산출물, trace와 result 7건, ledger, outbox</td></tr><tr><td><code>docs/claims.json</code> · <code>retracted.json</code></td><td>신뢰 라벨 · 철회·보류 기록</td></tr><tr><td><code>submissions/langchain-personal-agent-2026/</code></td><td>설명서, 시연 영상, 실행 기록, 재현 스크립트</td></tr></tbody></table>
+<h2>알려진 한계</h2>
+<table class=""><thead><tr><th>한계</th><th>내용</th></tr></thead><tbody><tr><td>예제 데이터는 합성</td><td>기관명·인물·문서번호는 모두 가상(한빛기록원)이며 실제 기록물이 아님</td></tr><tr><td>샌드박스 어댑터</td><td>발송은 outbox/*.eml, 일정 확정은 artifacts/*.ics 파일로 남음. 실제 메일·그룹웨어 연결은 어댑터 교체로 가능하지만 이 저장소에는 포함하지 않음</td></tr><tr><td>재현 모드의 판단 순서</td><td>모델 응답 순서는 시나리오 파일을 따름. 자유로운 추론은 --mode live에서만 일어나며, 이 제출물에는 live 실행 기록이 없음</td></tr><tr><td>첨부파일 본문</td><td>PDF·HWP 첨부는 파일명만 참조. 견적서 본문 파싱은 범위 밖</td></tr><tr><td>승인 UI</td><td>승인자는 시나리오 파일로 지정. 실제 앱·메신저 승인 버튼은 다음 단계</td></tr><tr><td>로컬 sLLM</td><td>OpenAI 호환 로컬 엔드포인트(ARCHIVE_KEEPER_BASE_URL) 코드 경로는 있고 docs/OFFLINE_LOCAL_SLLM.md에 적었으나 실제로 돌려 보지 못함</td></tr></tbody></table>
+<h2>다음 단계</h2>
+<ol>
+  <li>실제 연동: 문서관리시스템·메일·캘린더 어댑터를 기관 시스템으로 교체. 승인 관문과 ledger 형식은 유지.</li>
+  <li>승인 UI: 모바일 승인 카드에서 승인·거절·수정 후 실행. 거절 사유가 다음 판단의 근거가 됨.</li>
+  <li>첨부 파싱: 견적서 PDF·HWP에서 금액과 품목 추출.</li>
+</ol>
+<div class="foot"><span>기록지기(창기창기), 2026 LangChain Personal Agent Hackathon 제출작</span><span>10 / 10</span></div></section></body></html>

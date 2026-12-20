@@ -1,0 +1,100 @@
+{
+  "ko": {
+    "voice": "ko-kr-storyteller-9",
+    "lang": "ko-KR",
+    "rate": "+6%",
+    "tempo": 1.06,
+    "n1": [
+      "기록지기입니다.",
+      "기록관리 담당자의 하루를 대신 읽고, 근거를 붙여 다음 단계까지 준비하는 개인 에이전트입니다."
+    ],
+    "n2": [
+      "기록지기는 랭체인 딥 에이전트로 만들었습니다.",
+      "프로필, 기록물 색인, 이벤트를 입력으로 받아 에이전트가 도구를 스스로 고르고 호출합니다.",
+      "도구 열여섯 개 가운데 외부로 나가는 두 도구만 승인 관문 뒤에 있습니다.",
+      "화면에 보이는 결과는 모두 재현 모드로 실행한 실제 출력입니다.",
+      "모델 응답만 시나리오를 따르고, 도구 실행과 계산, 승인, 기록은 실제 코드가 수행합니다."
+    ],
+    "n3": [
+      "하루 동안 도착한 일곱 건을 순서대로 처리합니다.",
+      "한도를 넘은 수정 견적에는 결재 요청서를 만들고, 회의 장소 변경 전달에는 확정 공지와 대조한 일정표를 만듭니다.",
+      "공모 알림 네 건은 자격과 마감을 따져 한 건만 체크리스트로 만들고, 자료 사용 요청에는 근거를 붙인 회신 초안을 씁니다.",
+      "같은 견적이 다시 오거나 뉴스레터처럼 새 정보가 없으면 아무것도 만들지 않고 이유만 남깁니다."
+    ],
+    "n4": [
+      "외부로 나가는 일은 승인 관문에서 멈춥니다.",
+      "승인하면 보내고, 거절하면 보내지 않은 채 결재 요청서 같은 대안을 만들어 둡니다.",
+      "어떤 근거를 읽고 어떤 도구를 불렀는지는 실행 기록에 그대로 남습니다."
+    ],
+    "n5": [
+      "이제 수정 견적 한 건을 처음부터 끝까지 보겠습니다.",
+      "인쇄 업체가 팔십구만 원이던 견적을 백이십사만 원으로 올려 보냈습니다.",
+      "기록지기는 먼저 계약서와 예산 내역, 계약 규정을 조회합니다.",
+      "그리고 결재 한도 백만 원을 이십사만 원 넘는다고 계산합니다.",
+      "증액분의 예산 재배정 항목은 확인이 필요하다고 남깁니다.",
+      "결재 요청서와 회신 초안을 만든 뒤 발송은 하지 않습니다."
+    ],
+    "n6": [
+      "장소가 바뀌었다는 전달이 오면 확정 공지와 대조합니다.",
+      "장소는 공지대로 세종청사로 고치고, 전달에 있던 시각 변경은 공지에 없으므로 확인 필요로 남깁니다."
+    ],
+    "n7": [
+      "같은 수정 견적이라도 사람마다 다르게 처리합니다.",
+      "프로필의 결재 한도를 삼백만 원으로 바꾸면, 같은 견적에 결재 요청서 대신 발주 요청 초안을 만듭니다."
+    ],
+    "n8": [
+      "기록지기는 묻지 않아도 알아차리고, 근거를 붙여 다음 단계까지 준비합니다.",
+      "랭체인 딥 에이전트와 랭스미스 추적으로 만들었습니다.",
+      "감사합니다."
+    ]
+  },
+  "en": {
+    "voice": "Aoede",
+    "lang": "en-US",
+    "rate": "+4%",
+    "tempo": 1.04,
+    "n1": [
+      "This is Archive Keeper.",
+      "It reads a records officer's day and prepares the next step with the evidence attached."
+    ],
+    "n2": [
+      "Archive Keeper is built on LangChain Deep Agents.",
+      "From the profile, the record index and the day's events, the agent chooses and calls its own tools.",
+      "Sixteen tools are available, and the two that reach outside stop at an approval gate.",
+      "Everything on screen is actual output from replay mode.",
+      "Only the model responses follow a scenario, while tool calls, calculations, approval and records run in real code."
+    ],
+    "n3": [
+      "Seven events arrive in one day and are handled in order.",
+      "A revised quote over the limit gets an approval request, and a forwarded meeting change is checked against the confirmed notice to produce a corrected schedule.",
+      "Four contest notices are filtered by eligibility and deadline so one becomes a checklist, and a request to use training material gets a cited reply draft.",
+      "When the same quote arrives again, or a newsletter carries nothing new, nothing is created and only the reason is recorded."
+    ],
+    "n4": [
+      "Anything that leaves the organisation stops at the approval gate.",
+      "Approve and it is sent; reject and nothing is sent, with an alternative such as an approval request prepared instead.",
+      "What evidence was read and which tools were called stays in the run record."
+    ],
+    "n5": [
+      "Now one revised quote, from start to finish.",
+      "The print vendor raised the quote from 890,000 won to 1,240,000 won.",
+      "Archive Keeper reads the contract, the budget and the procurement rule.",
+      "Then it calculates that the amount exceeds the 1,000,000 won approval limit by 240,000 won.",
+      "It leaves the budget line for the increase to be confirmed.",
+      "Then it writes an approval request and a reply draft, and holds sending."
+    ],
+    "n6": [
+      "When a forwarded message says the meeting place has changed, it checks the confirmed notice.",
+      "The place is updated as the notice says, while the time change mentioned only in the message is left to be confirmed."
+    ],
+    "n7": [
+      "The same quote is handled differently for different people.",
+      "Raise the approval limit in the profile to 3,000,000 won, and the same quote produces a purchase order draft instead of an approval request."
+    ],
+    "n8": [
+      "Archive Keeper notices without being asked, attaches the evidence, and prepares the next step.",
+      "It is built with LangChain Deep Agents and traced with LangSmith.",
+      "Thank you."
+    ]
+  }
+}

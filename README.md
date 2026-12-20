@@ -4,6 +4,8 @@
 >
 > 2026 LangChain Personal Agent Hackathon 출품작 · LangChain **Deep Agents**(Python) + **LangSmith** 추적
 
+> **제출 자료** (공공기관 기록물 담당 주무관을 위한 개인 에이전트) — [`submissions/langchain-personal-agent-2026/`](submissions/langchain-personal-agent-2026/): 설명서 [`description.pdf`](submissions/langchain-personal-agent-2026/description.pdf) · [`description.en.pdf`](submissions/langchain-personal-agent-2026/description.en.pdf) (각 10쪽), 시연 영상 [`demo.mp4`](submissions/langchain-personal-agent-2026/demo.mp4) · [`demo.en.mp4`](submissions/langchain-personal-agent-2026/demo.en.mp4) (음성 해설·자막, 재현 모드 실제 출력), 실행 기록 [`records/`](submissions/langchain-personal-agent-2026/records) 8건, 재현 스크립트 [`replay.py`](submissions/langchain-personal-agent-2026/replay.py), 영어 README [`README.en.md`](submissions/langchain-personal-agent-2026/README.en.md). [`docs/기록지기_설명서.pdf`](docs/기록지기_설명서.pdf) · [`docs/기록지기_시연영상.mp4`](docs/기록지기_시연영상.mp4) 는 같은 내용으로 갱신했습니다.
+
 ---
 
 ---
@@ -62,7 +64,7 @@
 
 | 상황 | 사용 전 (사람이 하던 일) | 사용 후 (기록지기) |
 |---|---|---|
-| 수정 견적 1,240,000원 도착 | 원 계약서·예산·규정을 찾아 금액 계산, 결재 요청서 작성 (25~40분) | 30초: 근거 3건 조회 → 한도 초과 계산 → 결재 요청서·회신 초안 생성, 발송은 보류 |
+| 수정 견적 1,240,000원 도착 | 원 계약서·예산·규정을 찾아 금액 계산, 결재 요청서 작성 (사람이 하던 일) | 근거 3건 조회 → 한도 초과 계산 → 결재 요청서·회신 초안 생성, 발송은 보류 (소요 시간은 실측하지 않음) |
 | 같은 견적 메일 재전송 | "또 왔네" 하고 다시 열어봄 | 아무 것도 만들지 않고 침묵 이유만 기록 |
 | 회의 장소 변경 전달 | 공지 찾아 대조, 캘린더 수정, 참석자 통보 | 확정 공지 근거로 일정표 정정(변경점 표시) + 승인 후 ICS 반영, 공지에 없는 시각은 `[확인 필요]`로 남김 |
 | 공모 알림 4건 | 4건 공고를 각각 읽고 자격 확인 | 자격·마감·관심사 3단 필터 → 1건만 체크리스트 작성, 3건은 이유와 함께 넘김 |
@@ -70,7 +72,7 @@
 
 ---
 
-## 2. 30초 실행 (API 키 없이)
+## 2. 바로 실행 (API 키 없이)
 
 ```bash
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
@@ -157,13 +159,14 @@ API 키 없이 심사자가 같은 궤적을 재현할 수 있게 하려는 장�
 |---|---|
 | `src/archive_keeper/agent.py` | Deep Agents 조립, 시스템 프롬프트, `interrupt_on` 승인 관문 |
 | `src/archive_keeper/policy.py` | 중복 지문·중요 변화·한도·마감·자격 (LLM 없는 결정 규칙, 테스트로 고정) |
-| `src/archive_keeper/tools.py` | 읽기 9개 + 산출·기록 4개 + 외부 행동 2개 |
+| `src/archive_keeper/tools.py` | 도구 16개 — 읽기 8개 + 계산 3개 + 산출·기록 3개 + 외부 행동 2개 |
 | `src/archive_keeper/store.py` | ledger(스레드 상태) 원자적 저장 |
 | `src/archive_keeper/trace.py` | LangChain 콜백 → LangSmith run tree 형식 기록 |
 | `data/profile.yaml` | 개인화의 단일 출처(한도·리드타임·자격·관심·문체) |
 | `data/records/*.json` | 예제 기록물 15건(계약·예산·규정·공지·공모·선례) |
 | `data/events/2026-12-09.jsonl` | 하루치 이벤트 7건 |
 | `scenarios/day/*.json` | 재현 모드용 판단 궤적(7건) |
+| `submissions/langchain-personal-agent-2026/` | 제출 자료 — 한·영 설명서·시연 영상, 실행 기록 8건, 검증(eval/), 재현 스크립트 |
 
 ---
 
